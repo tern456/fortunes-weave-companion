@@ -1,6 +1,7 @@
 /**
  * App root: state provider, layout, and the switch from hash route to page.
  */
+import { AskDatabase } from './components/AskDatabase';
 import { Layout } from './components/Layout';
 import { PageHeader as EmptyState } from './components/ui';
 import { Link, useRoute } from './lib/router';
@@ -92,6 +93,12 @@ function CurrentPage() {
   }
 }
 
+/** "Ask the database" (rendered into document.body), given the spoiler-filtered data. */
+function AskDatabasePanel() {
+  const { data } = useApp();
+  return <AskDatabase data={data} />;
+}
+
 /** The whole application. */
 export function App() {
   return (
@@ -99,6 +106,7 @@ export function App() {
       <Layout>
         <CurrentPage />
       </Layout>
+      <AskDatabasePanel />
     </AppProvider>
   );
 }

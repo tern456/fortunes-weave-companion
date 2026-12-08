@@ -25,6 +25,9 @@ playthrough: roster, recruitment, deadlines, missables, supports and more.
   missables checklist, support and gift planner, route team builder, team analyzer, battle forecast calculator and a
   random team generator with shareable codes.
 - **Spoiler shield** that hides characters, classes and events past your current chapter.
+- **Ask the database:** a floating "Ask" panel where Claude answers questions using only the app's data (search,
+  record lookup, and a list of the records it used), with its own Part I/II/III spoiler setting and a built-in
+  accuracy check. Answering needs the claude.ai runtime.
 - **Your data stays local:** everything is stored in IndexedDB, with JSON backup/restore and optional GitHub Gist
   sync.
 
