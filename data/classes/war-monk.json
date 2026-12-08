@@ -1,0 +1,102 @@
+{
+  "id": "war-monk",
+  "name": "War Monk",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-war-monk/",
+    "https://fortunesweave.co.uk/classes/war-monk",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624171"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "spoiler": {
+    "part": 3
+  },
+  "note": null,
+  "tier": "master",
+  "group": "red",
+  "unitTypes": [
+    "infantry"
+  ],
+  "weaponSkills": {
+    "gauntlets": 4,
+    "whiteMagic": 2
+  },
+  "otherSkills": {
+    "infantry": 2
+  },
+  "abilities": [
+    {
+      "name": "Combat Arts +3",
+      "effect": "Unit can equip +3 combat arts."
+    },
+    {
+      "name": "White-Magic Seeker",
+      "effect": "Multiplies white magic uses by 2."
+    },
+    {
+      "name": "Brawl Avo +7",
+      "effect": null
+    }
+  ],
+  "mastery": {
+    "name": "Strike and Heal",
+    "effect": null,
+    "requires": null,
+    "note": "Name confirmed by turam.dev; effect not documented anywhere read. turam.dev also lists class abilities 'Combat Arts +3, White-Magic Seeker, Brawl Avo +7' and skill boosts Brawling +4, Faith +2, Infantry +2."
+  },
+  "growthModifiers": {
+    "hp": 15,
+    "str": 10,
+    "mag": 0,
+    "spd": 15,
+    "dex": 0,
+    "def": 5,
+    "res": 15,
+    "lck": 5,
+    "cha": 5
+  },
+  "statModifiers": {
+    "hp": 5,
+    "str": 2,
+    "mag": 0,
+    "spd": 5,
+    "dex": 2,
+    "def": 2,
+    "res": 4,
+    "lck": 0,
+    "cha": 0
+  },
+  "movementModifier": 1,
+  "exam": {
+    "license": "master",
+    "renown": null,
+    "recommendedLevel": 45,
+    "skillReqs": {
+      "allOf": {
+        "whiteMagic": "D",
+        "gauntlets": "B"
+      },
+      "anyOf": {}
+    },
+    "note": "Master tier available in Part III; no Renown level documented."
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": null
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": "Unlocks after Aurora's Temple Restoration in Part III. Part III: clear Aurora's sub-quest that appears on the last turn of Section 2 (or later sections). (Fire Emblem Wiki's unlock column names Eshmel.)"
+  },
+  "canMount": false,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": null
+}

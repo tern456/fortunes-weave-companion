@@ -1,0 +1,214 @@
+{
+  "id": "kiroc",
+  "name": "Kiroc",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Kiroc",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fortunesweave.co.uk/characters/kiroc",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Other factions",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 3,
+      "renown": 8,
+      "note": "Give 8 Pure Water"
+    },
+    "dietrich": {
+      "supportLevel": 1,
+      "renown": 4,
+      "note": "Give 3 Pure Water"
+    },
+    "theodora": {
+      "supportLevel": 3,
+      "renown": 10,
+      "note": "Give 8 Pure Water"
+    },
+    "leda": {
+      "supportLevel": 1,
+      "renown": 4,
+      "note": "Give 3 Pure Water"
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": null,
+  "startingClassName": null,
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 55,
+    "str": 40,
+    "mag": 15,
+    "spd": 55,
+    "dex": 50,
+    "def": 30,
+    "res": 15,
+    "lck": 30,
+    "cha": 25
+  },
+  "skills": {
+    "strengths": [
+      "bows"
+    ],
+    "weaknesses": [],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Tyranny",
+    "effect": "If foe has a status effect, grants Atk+3, Crit+10 to unit during combat"
+  },
+  "likes": [
+    "thievery",
+    "the open sea",
+    "ships",
+    "obedient underlings"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/1/1b/FEFW_Nintendo_Today_Kiroc_profile.webp",
+    "file": "FEFW_Nintendo_Today_Kiroc_profile.webp",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "thunder",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "blizzard",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "thoron",
+        "status": "unverified"
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "laia",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "nosferatu",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "torch",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "berserk",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "bows": [
+      {
+        "rank": "C",
+        "art": "breakaway-shot",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "art": "sneaky-shot",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "vital-shot",
+        "status": "unverified"
+      }
+    ],
+    "swords": [
+      {
+        "rank": null,
+        "art": "sunder",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Menace",
+      "level": 20,
+      "effect": "Halves foes' Ddg during combat. Trigger % = 10."
+    },
+    {
+      "name": "Menace+",
+      "level": 35,
+      "effect": "Halves foes' Ddg during combat. Trigger % = 20."
+    }
+  ],
+  "birthday": "3/31",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "hunter"
+      ],
+      "specialty": [
+        "archer"
+      ],
+      "advanced": [
+        "sniper"
+      ],
+      "master": [
+        "bow-knight"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: Only fortunesweave.co.uk lists a proficiency (Bow); no weaknesses documented.",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "swords-lv-1",
+    "threaten",
+    "steady-shot",
+    "bows-lv-3",
+    "steady-shot-plus",
+    "infantry-move",
+    "positioning"
+  ]
+}

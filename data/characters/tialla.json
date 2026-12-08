@@ -1,0 +1,262 @@
+{
+  "id": "tialla",
+  "name": "Tialla",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Tialla",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/tialla/",
+    "https://fortunesweave.co.uk/characters/tialla",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "female",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Ribeira Winds",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "auto": true
+    },
+    "dietrich": {
+      "supportLevel": 3,
+      "renown": 9,
+      "note": "Clear Cai's Paralogue, Pay 3,000G"
+    },
+    "theodora": {
+      "supportLevel": 3,
+      "renown": 10,
+      "note": "Clear Cai's Paralogue, Pay 3,000G"
+    },
+    "leda": {
+      "supportLevel": 3,
+      "renown": 8,
+      "note": "Clear Cai's Paralogue, Pay 3,000G"
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "commoner",
+  "startingClassName": "Commoner",
+  "startingLevel": 1,
+  "baseStats": {
+    "hp": 24,
+    "str": 5,
+    "mag": 8,
+    "spd": 6,
+    "dex": 6,
+    "def": 4,
+    "res": 6,
+    "lck": 7,
+    "cha": 5,
+    "bld": 1
+  },
+  "growths": {
+    "hp": 30,
+    "str": 25,
+    "mag": 45,
+    "spd": 35,
+    "dex": 40,
+    "def": 20,
+    "res": 40,
+    "lck": 50,
+    "cha": 45
+  },
+  "skills": {
+    "strengths": [
+      "authority",
+      "whiteMagic",
+      "blackMagic"
+    ],
+    "weaknesses": [
+      "swords"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Tactician's Wit",
+    "effect": "Grants Rng+1 to combat arts usable on allies"
+  },
+  "likes": [
+    "libraries",
+    "discussions about love",
+    "board games",
+    "alone time",
+    "her grandfather"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/1/1f/FEFW_Tialla_portrait.png",
+    "file": "FEFW_Tialla_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "fire",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "D",
+        "spell": "wind",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ],
+        "note": "Game8 lists rank C."
+      },
+      {
+        "rank": "B",
+        "spell": "bolganone",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "cutting-gale",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "S",
+        "spell": "excalibur",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "physic",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "recover",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "seraphim",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "S",
+        "spell": "aura",
+        "status": "unverified"
+      }
+    ],
+    "swords": [
+      {
+        "rank": "D",
+        "art": "wrath-strike",
+        "status": "unverified"
+      }
+    ],
+    "spears": [
+      {
+        "rank": "D",
+        "art": "flowing-spear",
+        "status": "unverified"
+      }
+    ],
+    "axes": [
+      {
+        "rank": "D",
+        "art": "half-spike",
+        "status": "unverified"
+      }
+    ],
+    "gauntlets": [
+      {
+        "rank": "D",
+        "art": "cautious-blow",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Tactician's Insight",
+      "level": 20,
+      "effect": "After combat, if unit attacked first, inflicts Avo-5 on foe through unit's next combat."
+    },
+    {
+      "name": "Tactician's Insight+",
+      "level": 35,
+      "effect": "After combat, if unit attacked first, inflicts Avo-10 on foe through unit's next combat."
+    }
+  ],
+  "birthday": "5/17",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "diviner"
+      ],
+      "specialty": [
+        "priest"
+      ],
+      "advanced": [
+        "troubadour"
+      ],
+      "master": [
+        "valkyrium"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: FE Wiki also marks Authority as a strength (gold) - Authority not in app skill list, omitted.",
+  "baseStatBonuses": null,
+  "skillRanksObserved": "Black Magic D, White Magic D, Authority D, others E",
+  "passives": [
+    "read-the-winds",
+    "knightly-senses",
+    "black-magic-lv-3",
+    "white-magic-lv-3"
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "id": "bonaventure",
+  "name": "Bonaventure",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Bonaventure",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/bonaventure/",
+    "https://fortunesweave.co.uk/characters/bonaventure",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Megaira's Beacon",
+  "routes": [
+    "theodora"
+  ],
+  "recruitment": {
+    "cai": null,
+    "dietrich": null,
+    "theodora": {
+      "auto": true
+    },
+    "leda": null
+  },
+  "laterRecruitment": null,
+  "startingClass": "noble",
+  "startingClassName": "Noble",
+  "startingLevel": null,
+  "baseStats": {
+    "hp": 26,
+    "str": 8,
+    "mag": 12,
+    "spd": 9,
+    "dex": 10,
+    "def": 7,
+    "res": 10,
+    "lck": 6,
+    "cha": 9,
+    "bld": null
+  },
+  "growths": {
+    "hp": 35,
+    "str": 35,
+    "mag": 45,
+    "spd": 40,
+    "dex": 50,
+    "def": 30,
+    "res": 40,
+    "lck": 35,
+    "cha": 40
+  },
+  "skills": {
+    "strengths": [
+      "authority",
+      "whiteMagic",
+      "blackMagic",
+      "riding",
+      "swords"
+    ],
+    "weaknesses": [
+      "flying",
+      "heavyArmor"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Sage Advice",
+    "effect": "Grants Def+3 to adjacent allies"
+  },
+  "likes": [
+    "memorizing information",
+    "dialogue with sages",
+    "reciting poetry"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/2/23/FEFW_Bonaventure_portrait.png",
+    "file": "FEFW_Bonaventure_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "wind",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "blizzard",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "cutting-gale",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "ice-blade",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "S",
+        "spell": "sagittae",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "torch",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "recover",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "silence",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Additional Intel",
+      "level": 20,
+      "effect": "Grants Hit+10 to adjacent allies during their combats. Trigger% = 30."
+    },
+    {
+      "name": "Additional Intel+",
+      "level": 35,
+      "effect": "Grants Hit+20 to adjacent allies during their combats. Trigger% = 30."
+    }
+  ],
+  "birthday": "4/8",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "diviner"
+      ],
+      "specialty": [
+        "shaman"
+      ],
+      "advanced": [
+        "ovate"
+      ],
+      "master": [
+        "druid"
+      ]
+    }
+  },
+  "skillConflicts": "strengths: Game8 authority,whiteMagic,blackMagic,riding,swords vs turam.dev/fortunesweave.co.uk/FE Wiki swords,blackMagic,whiteMagic",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "baseStatsAt": {
+    "level": 6,
+    "class": "Noble"
+  },
+  "passives": [
+    "vanguard",
+    "knightly-senses",
+    "steady-shot",
+    "sniper-evasion",
+    "vanguard-plus"
+  ]
+}

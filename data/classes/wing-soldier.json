@@ -1,0 +1,92 @@
+{
+  "id": "wing-soldier",
+  "name": "Wing Soldier",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-wing-soldier/",
+    "https://fortunesweave.co.uk/classes"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "note": null,
+  "tier": "specialty",
+  "group": "blue",
+  "unitTypes": [
+    "flying"
+  ],
+  "weaponSkills": {
+    "swords": 1,
+    "spears": 1
+  },
+  "otherSkills": {
+    "flying": 2
+  },
+  "abilities": [
+    {
+      "name": "Mount/Dismount",
+      "effect": "Allows use of Mount and Dismount commands."
+    }
+  ],
+  "mastery": {
+    "name": "Protecting Wings",
+    "effect": "Grants +3 resistance.",
+    "requires": null,
+    "note": "Name conflict: 'Protecting Wings' (class list) vs 'Protective Wings' (ability list)."
+  },
+  "growthModifiers": {
+    "hp": 10,
+    "str": 0,
+    "mag": 5,
+    "spd": 0,
+    "dex": 5,
+    "def": 5,
+    "res": 5,
+    "lck": 5,
+    "cha": 10
+  },
+  "statModifiers": {
+    "hp": 0,
+    "str": 0,
+    "mag": 0,
+    "spd": 4,
+    "dex": 1,
+    "def": 1,
+    "res": 2,
+    "lck": 0,
+    "cha": 1
+  },
+  "movementModifier": 2,
+  "exam": {
+    "license": "specialty",
+    "renown": 4,
+    "recommendedLevel": 20,
+    "skillReqs": {
+      "allOf": {
+        "flying": "D"
+      },
+      "anyOf": {
+        "spears": "C",
+        "swords": "C"
+      }
+    },
+    "note": "Spear C or Sword C per two sources (turam.dev contradicts itself; it once listed Spear or Axe)."
+  },
+  "restrictions": {
+    "gender": "female",
+    "size": null,
+    "singleHolder": false,
+    "note": "Goliath cannot take this class: his personal ability 'Heavyweight Class' says 'Unit cannot change to cavalry or flying.'"
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": "Available to all once Renown/License requirements met."
+  },
+  "canMount": true,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": null
+}

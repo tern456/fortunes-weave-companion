@@ -1,0 +1,159 @@
+{
+  "id": "fireemblemfortunesweave-wiki-2026-09-28",
+  "site": "fireemblemfortunesweave.wiki",
+  "url": "https://fireemblemfortunesweave.wiki/classes/tier-list/",
+  "date": "2026-09-28",
+  "kind": "class",
+  "focus": "overall",
+  "weight": 0.5,
+  "enabled": false,
+  "difficulty": null,
+  "phase": null,
+  "gameVersion": "1.0.1",
+  "notes": "Several B/C entries are class LINES, not single classes, recorded verbatim; consumer must decide how to map (e.g. 'Diviner or Shaman to Ovate or Bishop split' covers both Ovate and Bishop). Low-quality-looking content (references a 'Summoner' class and 'Ornius Rider' as Beginner).",
+  "entries": [
+    {
+      "name": "Charioteer",
+      "ids": [
+        "charioteer"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Cataphract",
+      "ids": [
+        "cataphract"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Guardian",
+      "ids": [
+        "guardian"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Ornius Rider",
+      "ids": [
+        "ornius-rider"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Wing Soldier",
+      "ids": [
+        "wing-soldier"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Elephant Rider",
+      "ids": [
+        "elephant-rider"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Armored Knight",
+      "ids": [
+        "armored-knight"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Myrmidon to Swordmaster line",
+      "ids": [
+        "myrmidon",
+        "swordmaster"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Hunter to Sniper",
+      "ids": [
+        "hunter",
+        "sniper"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Diviner or Shaman to Ovate or Bishop split",
+      "ids": [
+        "diviner",
+        "shaman",
+        "ovate",
+        "bishop"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Dreadnought",
+      "ids": [
+        "dreadnought"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Bardinger",
+      "ids": [
+        "bardinger"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Noble or Commoner",
+      "ids": [
+        "noble",
+        "commoner"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Dragoon",
+      "ids": [
+        "dragoon"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Unnamed Specialty fillers",
+      "ids": [],
+      "letter": "F"
+    }
+  ],
+  "bestClassVotes": [
+    {
+      "character": "cai",
+      "classes": [
+        "charioteer",
+        "cataphract"
+      ],
+      "text": "Charioteer to Cataphract"
+    },
+    {
+      "character": "dietrich",
+      "classes": [
+        "ornius-rider",
+        "wing-soldier",
+        "dragoon"
+      ],
+      "text": "Ornius Rider to Wing Soldier to Dragoon"
+    },
+    {
+      "character": "theodora",
+      "classes": [
+        "guardian",
+        "dreadnought"
+      ],
+      "text": "Guardian to Dreadnought"
+    },
+    {
+      "character": "leda",
+      "classes": [
+        "bishop"
+      ],
+      "text": "Bishop to Summoner"
+    }
+  ]
+}

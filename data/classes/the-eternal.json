@@ -1,0 +1,110 @@
+{
+  "id": "the-eternal",
+  "name": "The Eternal",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-the-eternal/",
+    "https://fortunesweave.co.uk/classes/the-eternal",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624172"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "spoiler": {
+    "part": 3
+  },
+  "note": null,
+  "tier": "divine",
+  "group": "red",
+  "unitTypes": [
+    "infantry"
+  ],
+  "weaponSkills": {
+    "swords": 3,
+    "axes": 5,
+    "gauntlets": 3
+  },
+  "otherSkills": {
+    "infantry": 1
+  },
+  "abilities": [
+    {
+      "name": "Combat Arts +3",
+      "effect": "Unit can equip +3 combat arts."
+    },
+    {
+      "name": "Axe Hit +10",
+      "effect": null
+    },
+    {
+      "name": "Brawl Hit +10",
+      "effect": null
+    }
+  ],
+  "mastery": {
+    "name": "Divine Might",
+    "effect": "Grants Str +10.",
+    "requires": null,
+    "note": null
+  },
+  "growthModifiers": {
+    "hp": 30,
+    "str": 30,
+    "mag": 0,
+    "spd": 10,
+    "dex": 0,
+    "def": 15,
+    "res": 0,
+    "lck": 0,
+    "cha": 10
+  },
+  "statModifiers": {
+    "hp": 12,
+    "str": 6,
+    "mag": 0,
+    "spd": 2,
+    "dex": 1,
+    "def": 5,
+    "res": 0,
+    "lck": 0,
+    "cha": 2
+  },
+  "movementModifier": 2,
+  "exam": {
+    "license": null,
+    "renown": null,
+    "recommendedLevel": null,
+    "skillReqs": {
+      "allOf": {},
+      "anyOf": {
+        "gauntlets": "S",
+        "axes": "S",
+        "swords": "S"
+      }
+    },
+    "note": "co.uk lists Gauntlet S, Axe S, Sword S; all-vs-any unclear. Requires unique item 'Scales of Judgement' from the Temple of the Diadem (Prophet's Chambers), Part III Section 4, opened with a Key of the Diadem. Exam success 100% when requirements are met."
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": true,
+    "note": "Only one unit may hold it at a time; Return Classification (return the item/certification to the Exam Proctor) frees it for another unit."
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": "Needs the Scales of Judgement, found in The Prophet's Chambers, Temple of the Diadem (opens Part III Section 4). One holder at a time; Return Certification frees it."
+  },
+  "canMount": false,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": {
+    "cha": {
+      "serenesforest": 10,
+      "keengamer": 0
+    }
+  },
+  "unlockItem": "Scales of Judgement"
+}

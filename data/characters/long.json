@@ -1,0 +1,82 @@
+{
+  "id": "long",
+  "name": "Long",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Long",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": "Guest in Theodora's Path Chapter 9 ('Battle vs. The Digammas'); FE Wiki list says Chapter 3 or 9.",
+  "gender": "male",
+  "size": null,
+  "isGuest": true,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Guest Only",
+  "routes": [],
+  "recruitment": null,
+  "laterRecruitment": null,
+  "startingClass": "pugilist",
+  "startingClassName": "Pugilist",
+  "startingLevel": 30,
+  "baseStats": {
+    "hp": 41,
+    "str": 21,
+    "mag": 20,
+    "spd": 22,
+    "dex": 24,
+    "def": 18,
+    "res": 16,
+    "lck": 11,
+    "cha": 20,
+    "bld": 4
+  },
+  "growths": {
+    "hp": 50,
+    "str": 45,
+    "mag": 50,
+    "spd": 50,
+    "dex": 60,
+    "def": 40,
+    "res": 40,
+    "lck": 30,
+    "cha": 40
+  },
+  "skills": {
+    "strengths": [
+      "authority",
+      "gauntlets",
+      "infantry"
+    ],
+    "weaknesses": null,
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Qi Mastery",
+    "effect": "Grants Avo+40 when attacked. Trigger % = Dex"
+  },
+  "likes": [
+    "the people of Kunlun",
+    "nature and space"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/e/e9/Ss_fe18_portrait_long.png",
+    "file": "Ss_fe18_portrait_long.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Guest combatant",
+  "conflicts": "Guest chapters: FE Wiki character page says Theodora Ch9; list page says Ch3 or Ch9.",
+  "learnset": {},
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "baseStatsAt": {
+    "level": 30,
+    "class": "Pugilist"
+  }
+}

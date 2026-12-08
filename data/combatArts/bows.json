@@ -1,0 +1,366 @@
+[
+  {
+    "id": "breakaway-shot",
+    "name": "Breakaway Shot",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "bows",
+    "might": -5,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "2",
+    "durabilityCost": 10,
+    "effect": "After combat, unit can move up to 1 space.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "calamitous-shot",
+    "name": "Calamitous Shot",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "bows",
+    "might": 0,
+    "hit": -50,
+    "avoid": null,
+    "crit": 0,
+    "range": "2",
+    "durabilityCost": 5,
+    "effect": "If unit's attack hits, foe cannot use magic and cannot move. Cannot make a follow-up.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "curved-shot",
+    "name": "Curved Shot",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells",
+      "https://fireemblemwiki.org/wiki/Category:Combat_arts_of_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "bows",
+    "might": 4,
+    "hit": 10,
+    "avoid": null,
+    "crit": 0,
+    "range": "2",
+    "durabilityCost": 2,
+    "effect": "High Hit.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "deadeye",
+    "name": "Deadeye",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells",
+      "https://fireemblemwiki.org/wiki/Category:Combat_arts_of_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "bows",
+    "might": 0,
+    "hit": -30,
+    "avoid": null,
+    "crit": 0,
+    "range": "3-5",
+    "durabilityCost": 5,
+    "effect": "Long Rng. Cannot make a follow-up.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "encloser",
+    "name": "Encloser",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells",
+      "https://fireemblemwiki.org/wiki/Category:Combat_arts_of_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "bows",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "2",
+    "durabilityCost": 3,
+    "effect": "If unit's attack hits, inflicts Mov-3 on foe until unit's next phase.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "hidden-truesnipe",
+    "name": "Hidden Truesnipe",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "bows",
+    "might": 0,
+    "hit": -20,
+    "avoid": null,
+    "crit": 0,
+    "range": "3-5",
+    "durabilityCost": 30,
+    "effect": "Long Rng. Very high durability cost. Cannot make a follow-up.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "holy-flash",
+    "name": "Holy Flash",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "bows",
+    "might": 3,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "2",
+    "durabilityCost": 1,
+    "effect": "After defeating a foe, restores some HP to unit.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "leaden-draw",
+    "name": "Leaden Draw",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "bows",
+    "might": 12,
+    "hit": 10,
+    "avoid": null,
+    "crit": 0,
+    "range": "2",
+    "durabilityCost": 8,
+    "effect": "High Mt/Hit.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "leg-shot",
+    "name": "Leg Shot",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "bows",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "2",
+    "durabilityCost": 2,
+    "effect": "If unit's attack hits, inflicts Avo-20 on foe through their next combat. Cannot make a follow-up.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "magic-arrow",
+    "name": "Magic Arrow",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "bows",
+    "might": 7,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "2",
+    "durabilityCost": 5,
+    "effect": "Treated as a magical attack.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "mighty-shot",
+    "name": "Mighty Shot",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "bows",
+    "might": 12,
+    "hit": -30,
+    "avoid": null,
+    "crit": 0,
+    "range": "2",
+    "durabilityCost": 4,
+    "effect": "Low Hit, very high Mt.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "poisoners-talent",
+    "name": "Poisoner's Talent",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "bows",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "2",
+    "durabilityCost": 2,
+    "effect": "If foe is Poisoned, grants Atk+8, Hit+20 to unit.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "sneaky-shot",
+    "name": "Sneaky Shot",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "bows",
+    "might": 5,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "2",
+    "durabilityCost": 4,
+    "effect": "If unit is on favorable terrain, grants Atk+5, Hit/Crit +10.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "snipe",
+    "name": "Snipe",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "bows",
+    "might": 5,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "2",
+    "durabilityCost": 4,
+    "effect": "If foe's HP is less than or equal to 50%, grants Atk+3, Hit+10.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "spiral-shot",
+    "name": "Spiral Shot",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "bows",
+    "might": 7,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "2",
+    "durabilityCost": 5,
+    "effect": "Grants Atk+5 for the attack. Trigger % = Dex / 2.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "spirit-bow",
+    "name": "Spirit Bow",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "bows",
+    "might": 8,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "2",
+    "durabilityCost": 6,
+    "effect": "Grants Rsl+7 during combat.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "surprise-shot",
+    "name": "Surprise Shot",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "bows",
+    "might": 3,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "2",
+    "durabilityCost": 2,
+    "effect": "If foe's HP = 100%, grants Atk+5. Trigger = 30%",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "vital-shot",
+    "name": "Vital Shot",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "bows",
+    "might": 4,
+    "hit": 0,
+    "avoid": null,
+    "crit": 5,
+    "range": "2",
+    "durabilityCost": 2,
+    "effect": "High Crit.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "warning-shot",
+    "name": "Warning Shot",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "bows",
+    "might": 3,
+    "hit": 0,
+    "avoid": 10,
+    "crit": 0,
+    "range": "2",
+    "durabilityCost": 2,
+    "effect": "Grants Avo+10 during combat.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  }
+]

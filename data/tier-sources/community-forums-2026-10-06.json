@@ -1,0 +1,131 @@
+{
+  "id": "community-forums-2026-10-06",
+  "site": "GameFAQs and Serenes Forest forums",
+  "url": "https://gamefaqs.gamespot.com/boards/559193-fire-emblem-fortunes-weave",
+  "date": "2026-10-06",
+  "kind": "class",
+  "focus": "overall",
+  "weight": 0.5,
+  "enabled": true,
+  "difficulty": null,
+  "phase": null,
+  "gameVersion": "1.0.1",
+  "notes": "Player picks gathered from GameFAQs 'best class for X' threads and the Serenes Forest class discussion (Sept 18 – Oct 6). Not a letter-graded list, so it only nudges best-class scores. Serenes Forest also notes the game's own exam menu rates classes (Dancer 205, Bishop 201, Ovate 200, Ranger 198) and that Castle Knight's mastery (flat damage reduction) is a must-master.",
+  "entries": [],
+  "bestClassVotes": [
+    {
+      "character": "nuzzuo",
+      "classes": [
+        "ranger",
+        "charioteer"
+      ],
+      "text": "Ranger or Charioteer (GameFAQs 81196017)"
+    },
+    {
+      "character": "buccar",
+      "classes": [
+        "dreadnought",
+        "castle-knight"
+      ],
+      "text": "Armor line; armored units get +1/+2 Mov (GameFAQs 81195500)"
+    },
+    {
+      "character": "ultand",
+      "classes": [
+        "shaman",
+        "caladrius",
+        "wing-soldier"
+      ],
+      "text": "Shaman, Caladrius or Wing Soldier (GameFAQs 81195367, 81197685)"
+    },
+    {
+      "character": "theodora",
+      "classes": [
+        "dragoon",
+        "cataphract",
+        "guardian",
+        "sentinel"
+      ],
+      "text": "Dragoon, Cataphract or Guardian into Sentinel (GameFAQs 81195266, 81197113)"
+    },
+    {
+      "character": "esmeralda",
+      "classes": [
+        "armored-ornius-rider",
+        "bardinger"
+      ],
+      "text": "Ornius line to patch Spd, or Bardinger (GameFAQs 81192967)"
+    },
+    {
+      "character": "nydine",
+      "classes": [
+        "armored-ornius-rider",
+        "caladrius",
+        "dragoon",
+        "charioteer"
+      ],
+      "text": "Mounted classes for Barge Through; Caladrius on Cai's route (GameFAQs 81197685)"
+    },
+    {
+      "character": "alexandra",
+      "classes": [
+        "dragoon",
+        "celestial-trooper"
+      ],
+      "text": "Dragoon into Celestial Trooper (GameFAQs 81199176)"
+    },
+    {
+      "character": "cai",
+      "classes": [
+        "the-cavalier",
+        "cataphract",
+        "great-knight",
+        "caladrius"
+      ],
+      "text": "The Cavalier; Cataphract into Great Knight on later routes; Caladrius (GameFAQs 81198320)"
+    },
+    {
+      "character": "dietrich",
+      "classes": [
+        "the-blade"
+      ],
+      "text": "The Blade (GameFAQs 81198320)"
+    },
+    {
+      "character": "leda",
+      "classes": [
+        "the-apsara"
+      ],
+      "text": "The Apsara (GameFAQs 81198320)"
+    },
+    {
+      "character": "bertrand",
+      "classes": [
+        "the-eternal"
+      ],
+      "text": "The Eternal (GameFAQs 81198320)"
+    },
+    {
+      "character": "orchel",
+      "classes": [
+        "the-avatar"
+      ],
+      "text": "The Avatar (GameFAQs 81198320)"
+    },
+    {
+      "character": "talimun",
+      "classes": [
+        "the-avatar"
+      ],
+      "text": "The Avatar (GameFAQs 81198320)"
+    },
+    {
+      "character": "anatolia",
+      "classes": [
+        "the-godhand",
+        "the-avatar"
+      ],
+      "text": "The Godhand or The Avatar (GameFAQs 81198320; Serenes Forest class thread)"
+    }
+  ]
+}

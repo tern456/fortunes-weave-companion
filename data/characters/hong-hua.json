@@ -1,0 +1,170 @@
+{
+  "id": "hong-hua",
+  "name": "Hong Hua",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Hong_Hua",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/hong-hua/",
+    "https://fortunesweave.co.uk/characters/hong-hua",
+    "https://serenesforest.net/2026/07/30/fortunes-weave-japanese-twitter-information-part-5/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "female",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Promised One's Army",
+  "routes": [],
+  "recruitment": null,
+  "laterRecruitment": {
+    "part": 3,
+    "text": "Prologue / Part III - joins automatically (Prologue: Descent Chapter 1)."
+  },
+  "startingClass": "ovate",
+  "startingClassName": "Ovate",
+  "startingLevel": 40,
+  "baseStats": {
+    "hp": 46,
+    "str": 15,
+    "mag": 38,
+    "spd": 29,
+    "dex": 34,
+    "def": 21,
+    "res": 34,
+    "lck": 18,
+    "cha": 22,
+    "bld": 3
+  },
+  "growths": {
+    "hp": 40,
+    "str": 30,
+    "mag": 45,
+    "spd": 45,
+    "dex": 45,
+    "def": 30,
+    "res": 45,
+    "lck": 30,
+    "cha": 40
+  },
+  "skills": {
+    "strengths": [
+      "whiteMagic",
+      "blackMagic"
+    ],
+    "weaknesses": [
+      "axes",
+      "heavyArmor"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Zhu Ming",
+    "effect": "When equipped with magic, grants Hit+10"
+  },
+  "likes": [
+    "Memories of happier times"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/1/12/FEFW_Hong_Hua_portrait.png",
+    "file": "FEFW_Hong_Hua_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Joins outside the Part I recruitment table",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "bolganone",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "wandering-wall",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "glass-wheel",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "thoron",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "S",
+        "spell": "bolting",
+        "status": "unverified"
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "B",
+        "spell": "rescue",
+        "status": "unverified"
+      },
+      {
+        "rank": "S",
+        "spell": "warp",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Amplify Magic",
+      "level": 50,
+      "effect": "After combat, grants Atk+7 through unit's next combat. Trigger % = Mag ÷ 2"
+    },
+    {
+      "name": "Amplify Magic+",
+      "level": 60,
+      "effect": "After combat, grants Atk+7 through unit's next combat. Trigger % = Mag / 2"
+    }
+  ],
+  "birthday": "4/13",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "advanced": [
+        "ovate"
+      ],
+      "master": [
+        "druid"
+      ]
+    }
+  },
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "black-magic-lv-5",
+    "fists-lv-1"
+  ]
+}

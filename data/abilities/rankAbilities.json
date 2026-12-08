@@ -1,0 +1,1568 @@
+[
+  {
+    "id": "absolute-defense",
+    "name": "Absolute Defense",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "(Armored) Grants Shld+10 when attacked. Triggered % = 10.",
+    "kind": "skill",
+    "group": "heavyArmor",
+    "groupInferred": false,
+    "unitType": "armored"
+  },
+  {
+    "id": "absolute-defense-plus",
+    "name": "Absolute Defense+",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "(Armored) Grants Shld+10 when attacked. Trigger % = 20.",
+    "kind": "skill",
+    "group": "heavyArmor",
+    "groupInferred": false,
+    "unitType": "armored"
+  },
+  {
+    "id": "airfighter",
+    "name": "Airfighter",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "(Flying) If unit attacks first, grants Hit +5 during combat.",
+    "kind": "skill",
+    "group": "flying",
+    "groupInferred": false,
+    "unitType": "flying"
+  },
+  {
+    "id": "airfighter-plus",
+    "name": "Airfighter+",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "(Flying) If unit attacks first, grants Hit +10 during combat.",
+    "kind": "skill",
+    "group": "flying",
+    "groupInferred": false,
+    "unitType": "flying"
+  },
+  {
+    "id": "armored-combat",
+    "name": "Armored Combat",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "(Armored) Grants Dex +5",
+    "kind": "skill",
+    "group": "heavyArmor",
+    "groupInferred": false,
+    "unitType": "armored"
+  },
+  {
+    "id": "armored-move",
+    "name": "Armored Move",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "Grants Mov+1.",
+    "kind": "skill",
+    "group": "heavyArmor",
+    "groupInferred": true,
+    "unitType": null
+  },
+  {
+    "id": "armored-move-plus",
+    "name": "Armored Move+",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "Grants Mov+2.",
+    "kind": "skill",
+    "group": "heavyArmor",
+    "groupInferred": true,
+    "unitType": null
+  },
+  {
+    "id": "attack-formation",
+    "name": "Attack Formation",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "Grants Atk+1 to adjacent allies.",
+    "kind": "skill",
+    "group": "authority",
+    "groupInferred": true,
+    "unitType": null
+  },
+  {
+    "id": "attack-formation-plus",
+    "name": "Attack Formation+",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "Grants Atk+2 to adjacent allies.",
+    "kind": "skill",
+    "group": "authority",
+    "groupInferred": true,
+    "unitType": null
+  },
+  {
+    "id": "avoid-fatality",
+    "name": "Avoid Fatality",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "(Infantry) Grants Ddg+10.",
+    "kind": "skill",
+    "group": "infantry",
+    "groupInferred": false,
+    "unitType": "infantry"
+  },
+  {
+    "id": "avoid-fatality-plus",
+    "name": "Avoid Fatality+",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "(Infantry) Grants Ddg+20.",
+    "kind": "skill",
+    "group": "infantry",
+    "groupInferred": false,
+    "unitType": "infantry"
+  },
+  {
+    "id": "axefaire",
+    "name": "Axefaire",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "rank": "S+",
+    "effect": "When equipped with an axe, grants Hit/Avo+10, Atk+3.",
+    "kind": "skill",
+    "group": "axes",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "axes-lv-1",
+    "name": "Axes Lv. 1",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/abilities",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "rank": "D+",
+    "effect": "When equipped with an axe, grants Hit+3.",
+    "kind": "skill",
+    "group": "axes",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "axes-lv-2",
+    "name": "Axes Lv. 2",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/abilities",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "rank": "C+",
+    "effect": "When equipped with an axe, grants Hit+5.",
+    "kind": "skill",
+    "group": "axes",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "axes-lv-3",
+    "name": "Axes Lv. 3",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/abilities",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "rank": "B+",
+    "effect": "When equipped with an axe, grants Hit/Avo+5.",
+    "kind": "skill",
+    "group": "axes",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "axes-lv-4",
+    "name": "Axes Lv. 4",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/abilities",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "rank": "A+",
+    "effect": "When equipped with an axe, grants Hit/Avo+7.",
+    "kind": "skill",
+    "group": "axes",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "axes-lv-5",
+    "name": "Axes Lv. 5",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "rank": "S",
+    "effect": "When equipped with an axe, grants Hit/Avo+10.",
+    "kind": "skill",
+    "group": "axes",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "black-magic-lv-1",
+    "name": "Black Magic Lv. 1",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/abilities",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "blackMagic",
+    "rank": "D+",
+    "effect": "When equipped with black magic, grants Hit+3.",
+    "kind": "skill",
+    "group": "blackMagic",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "black-magic-lv-2",
+    "name": "Black Magic Lv. 2",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/abilities",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "blackMagic",
+    "rank": "C+",
+    "effect": "When equipped with black magic, grants Hit+5.",
+    "kind": "skill",
+    "group": "blackMagic",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "black-magic-lv-3",
+    "name": "Black Magic Lv. 3",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/abilities",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "blackMagic",
+    "rank": "B+",
+    "effect": "When equipped with black magic, grants Hit/Avo +5.",
+    "kind": "skill",
+    "group": "blackMagic",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "black-magic-lv-4",
+    "name": "Black Magic Lv. 4",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/abilities",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "blackMagic",
+    "rank": "A+",
+    "effect": "When equipped with black magic, grants Hit/Avo+7.",
+    "kind": "skill",
+    "group": "blackMagic",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "black-magic-lv-5",
+    "name": "Black Magic Lv. 5",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/abilities",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "blackMagic",
+    "rank": "S",
+    "effect": "When equipped with black magic, grants Hit/Avo +10.",
+    "kind": "skill",
+    "group": "blackMagic",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "black-magic-mastery",
+    "name": "Black-Magic Mastery",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "blackMagic",
+    "rank": "S+",
+    "effect": "When equipped with black magic, grants Hit/Avo+10, Atk+3.",
+    "kind": "skill",
+    "group": "blackMagic",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "bowblock",
+    "name": "Bowblock",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "(Armored) If foe uses a bow, grants Shld+5 to unit during combat.",
+    "kind": "skill",
+    "group": "heavyArmor",
+    "groupInferred": false,
+    "unitType": "armored"
+  },
+  {
+    "id": "bowfaire",
+    "name": "Bowfaire",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "bows",
+    "rank": "S+",
+    "effect": "When equipped with a bow, grants Hit/Avo+10, Atk+3.",
+    "kind": "skill",
+    "group": "bows",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "bows-lv-1",
+    "name": "Bows Lv. 1",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/abilities",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "bows",
+    "rank": "D+",
+    "effect": "When equipped with a bow, grants Hit+3.",
+    "kind": "skill",
+    "group": "bows",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "bows-lv-2",
+    "name": "Bows Lv. 2",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/abilities",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "bows",
+    "rank": "C+",
+    "effect": "When equipped with a bow, grants Hit+5.",
+    "kind": "skill",
+    "group": "bows",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "bows-lv-3",
+    "name": "Bows Lv. 3",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/abilities",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "bows",
+    "rank": "B+",
+    "effect": "When equipped with a bow, grants Hit/Avo+5.",
+    "kind": "skill",
+    "group": "bows",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "bows-lv-4",
+    "name": "Bows Lv. 4",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "bows",
+    "rank": "A+",
+    "effect": "When equipped with a bow, grants Hit/Avo+7.",
+    "kind": "skill",
+    "group": "bows",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "bows-lv-5",
+    "name": "Bows Lv. 5",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "bows",
+    "rank": "S",
+    "effect": "When equipped with a bow, grants Hit/Avo+10.",
+    "kind": "skill",
+    "group": "bows",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "build-plus5",
+    "name": "Build+5",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "Grants Bld +5.",
+    "kind": "skill",
+    "group": "general",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "cavalry-move",
+    "name": "Cavalry Move",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "Applies -1 to movement cost for terrain (cannot be reduced below 1).",
+    "kind": "skill",
+    "group": "riding",
+    "groupInferred": true,
+    "unitType": null
+  },
+  {
+    "id": "close-quarters",
+    "name": "Close Quarters",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "(Infantry) Inflicts Mov-1 on adjacent foes.",
+    "kind": "skill",
+    "group": "infantry",
+    "groupInferred": false,
+    "unitType": "infantry"
+  },
+  {
+    "id": "close-quarters-plus",
+    "name": "Close Quarters+",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "(Infantry) Inflicts Mov-2 on adjacent foes.",
+    "kind": "skill",
+    "group": "infantry",
+    "groupInferred": false,
+    "unitType": "infantry"
+  },
+  {
+    "id": "close-call-evasion",
+    "name": "Close-Call Evasion",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "(Infantry) If unit's HP is less than or equal to 50%, grants Avo+20 during combat.",
+    "kind": "skill",
+    "group": "infantry",
+    "groupInferred": false,
+    "unitType": "infantry"
+  },
+  {
+    "id": "counter-cavalry",
+    "name": "Counter Cavalry",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "Inflicts Hit/Avo-5 on cavalry foes within 2 spaces.",
+    "kind": "skill",
+    "group": "authority",
+    "groupInferred": true,
+    "unitType": null
+  },
+  {
+    "id": "counter-mages",
+    "name": "Counter Mages",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "Inflicts Hit/Avo-5 on magic foes within 2 spaces.",
+    "kind": "skill",
+    "group": "authority",
+    "groupInferred": true,
+    "unitType": null
+  },
+  {
+    "id": "counter-snipers",
+    "name": "Counter Snipers",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "Inflicts Hit/Avo-5 on bow foes within 2 spaces.",
+    "kind": "skill",
+    "group": "authority",
+    "groupInferred": true,
+    "unitType": null
+  },
+  {
+    "id": "crit-defense",
+    "name": "Crit Defense",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "Unit takes half damage when attacked with a critical. Trigger % = 30.",
+    "kind": "skill",
+    "group": "general",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "defense-formation",
+    "name": "Defense Formation",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "Grants Shld+1 to adjacent allies.",
+    "kind": "skill",
+    "group": "authority",
+    "groupInferred": true,
+    "unitType": null
+  },
+  {
+    "id": "defense-formation-plus",
+    "name": "Defense Formation+",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "Grants Shld+2 to adjacent allies.",
+    "kind": "skill",
+    "group": "authority",
+    "groupInferred": true,
+    "unitType": null
+  },
+  {
+    "id": "distraction",
+    "name": "Distraction",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "Inflicts Hit-3 on adjacent foes.",
+    "kind": "skill",
+    "group": "authority",
+    "groupInferred": true,
+    "unitType": null
+  },
+  {
+    "id": "distraction-plus",
+    "name": "Distraction+",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "Inflicts Hit-5 on adjacent foes.",
+    "kind": "skill",
+    "group": "authority",
+    "groupInferred": true,
+    "unitType": null
+  },
+  {
+    "id": "dodge",
+    "name": "Dodge",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "(Infantry) If foe uses a bow or magic, grants Avo +5 to unit during combat.",
+    "kind": "skill",
+    "group": "infantry",
+    "groupInferred": false,
+    "unitType": "infantry"
+  },
+  {
+    "id": "dodge-plus",
+    "name": "Dodge+",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "(Infantry) If foe uses a bow or magic, grants Avo +10 to unit during combat.",
+    "kind": "skill",
+    "group": "infantry",
+    "groupInferred": false,
+    "unitType": "infantry"
+  },
+  {
+    "id": "evasion",
+    "name": "Evasion",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "(Infantry) Grants Avo+100 when attacked. Trigger % = 3.",
+    "kind": "skill",
+    "group": "infantry",
+    "groupInferred": false,
+    "unitType": "infantry"
+  },
+  {
+    "id": "evasion-plus",
+    "name": "Evasion+",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "(Infantry) Grants Avo+100 when attacked. Trigger % = 5.",
+    "kind": "skill",
+    "group": "infantry",
+    "groupInferred": false,
+    "unitType": "infantry"
+  },
+  {
+    "id": "fistfaire",
+    "name": "Fistfaire",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "gauntlets",
+    "rank": "S+",
+    "effect": "When equipped with gauntlets, grants Hit/Avo+10, Atk+3.",
+    "kind": "skill",
+    "group": "gauntlets",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "fists-lv-1",
+    "name": "Fists Lv. 1",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/abilities",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "gauntlets",
+    "rank": "D+",
+    "effect": "When equipped with gauntlets, grants Hit+3.",
+    "kind": "skill",
+    "group": "gauntlets",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "fists-lv-2",
+    "name": "Fists Lv. 2",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/abilities",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "gauntlets",
+    "rank": "C+",
+    "effect": "When equipped with gauntlets, grants Hit+5.",
+    "kind": "skill",
+    "group": "gauntlets",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "fists-lv-3",
+    "name": "Fists Lv. 3",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "gauntlets",
+    "rank": "B+",
+    "effect": "When equipped with gauntlets, grants Hit/Avo+5.",
+    "kind": "skill",
+    "group": "gauntlets",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "fists-lv-4",
+    "name": "Fists Lv. 4",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "gauntlets",
+    "rank": "A+",
+    "effect": "When equipped with gauntlets, grants Hit/Avo+7.",
+    "kind": "skill",
+    "group": "gauntlets",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "fists-lv-5",
+    "name": "Fists Lv. 5",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/abilities",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "gauntlets",
+    "rank": "S",
+    "effect": "When equipped with gauntlets, grants Hit/Avo +10.",
+    "kind": "skill",
+    "group": "gauntlets",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "flitting-flier",
+    "name": "Flitting Flier",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "(Flying) If unit attacks first, grants AS+2 during combat.",
+    "kind": "skill",
+    "group": "flying",
+    "groupInferred": false,
+    "unitType": "flying"
+  },
+  {
+    "id": "flitting-flier-plus",
+    "name": "Flitting Flier+",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Game8 omits the (Flying) tag on this one; taken from Flitting Flier.",
+    "skill": null,
+    "rank": null,
+    "effect": "If unit attacks first, grants AS+4 during combat.",
+    "kind": "skill",
+    "group": "flying",
+    "groupInferred": false,
+    "unitType": "flying"
+  },
+  {
+    "id": "frontline-gambit",
+    "name": "Frontline Gambit",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "After using an offensive gambit, grants Atk +5 until unit's next phase.",
+    "kind": "skill",
+    "group": "authority",
+    "groupInferred": true,
+    "unitType": null
+  },
+  {
+    "id": "heavy-break",
+    "name": "Heavy Break",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "(Armored) Multiplies damage by 1.5 when attacking. Trigger % = Def÷2.",
+    "kind": "skill",
+    "group": "heavyArmor",
+    "groupInferred": false,
+    "unitType": "armored"
+  },
+  {
+    "id": "heavy-break-plus",
+    "name": "Heavy Break+",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Game8 omits the (Armored) tag on this one; taken from Heavy Break.",
+    "skill": null,
+    "rank": null,
+    "effect": "Multiplies damage by 2 when attacking. Trigger % = Def ÷ 2.",
+    "kind": "skill",
+    "group": "heavyArmor",
+    "groupInferred": false,
+    "unitType": "armored"
+  },
+  {
+    "id": "infantry-move",
+    "name": "Infantry Move",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "(Infantry) Applies -1 to movement cost for terrain. (Cannot be reduced below 1.)",
+    "kind": "skill",
+    "group": "infantry",
+    "groupInferred": false,
+    "unitType": "infantry"
+  },
+  {
+    "id": "infantry-move-plus",
+    "name": "Infantry Move+",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "(Infantry) Applies -2 to movement cost for terrain. (Cannot be reduced below 1.)",
+    "kind": "skill",
+    "group": "infantry",
+    "groupInferred": false,
+    "unitType": "infantry"
+  },
+  {
+    "id": "knightly-senses",
+    "name": "Knightly Senses",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": "D",
+    "effect": "If a foe uses a spear, grants Avo+10 to unit during combat.",
+    "kind": "skill",
+    "group": "general",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "meridian-expansion",
+    "name": "Meridian Expansion",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "After defeating a foe, grants max HP +2 until the end of the map. (Max +10)",
+    "kind": "skill",
+    "group": "general",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "narrow-defense",
+    "name": "Narrow Defense",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "Grants Shld+3 when attacked. Trigger % = 25.",
+    "kind": "skill",
+    "group": "general",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "pass",
+    "name": "Pass",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "(Infantry) Unit can move through foe's space.",
+    "kind": "skill",
+    "group": "infantry",
+    "groupInferred": false,
+    "unitType": "infantry"
+  },
+  {
+    "id": "positioning",
+    "name": "Positioning",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "(Infantry) If unit is on favorable terrain, grants Avo+10 during combat.",
+    "kind": "skill",
+    "group": "infantry",
+    "groupInferred": false,
+    "unitType": "infantry"
+  },
+  {
+    "id": "pursuit-defense",
+    "name": "Pursuit Defense",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "Unit takes half damage when attacked with a critical. Trigger % = 50.",
+    "kind": "skill",
+    "group": "general",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "read-the-winds",
+    "name": "Read the Winds",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": "D",
+    "effect": "If foe uses a bow, grants Avo +10 to unit during combat.",
+    "kind": "skill",
+    "group": "general",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "rein",
+    "name": "Rein",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "authority",
+    "rank": "D",
+    "effect": "Inflicts Avo-3 on adjacent foes.",
+    "kind": "skill",
+    "group": "authority",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "rein-plus",
+    "name": "Rein+",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "Inflicts Avo-5 on adjacent foes.",
+    "kind": "skill",
+    "group": "authority",
+    "groupInferred": true,
+    "unitType": null
+  },
+  {
+    "id": "resistant-armor",
+    "name": "Resistant Armor",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "Grants Res+5",
+    "kind": "skill",
+    "group": "heavyArmor",
+    "groupInferred": true,
+    "unitType": null
+  },
+  {
+    "id": "sniper-evasion",
+    "name": "Sniper Evasion",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "(Infantry) Grants Avo+10 against a foe 3+ spaces away.",
+    "kind": "skill",
+    "group": "infantry",
+    "groupInferred": false,
+    "unitType": "infantry"
+  },
+  {
+    "id": "spearblock",
+    "name": "Spearblock",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "If foe uses a spear, grants Shld+5 to unit during combat.",
+    "kind": "skill",
+    "group": "general",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "spearfaire",
+    "name": "Spearfaire",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "rank": "S+",
+    "effect": "When equipped with a spear, grants Hit/Avo+10, Atk+3.",
+    "kind": "skill",
+    "group": "spears",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "spears-lv-1",
+    "name": "Spears Lv. 1",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/abilities",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "rank": "D+",
+    "effect": "When equipped with a spear, grants Hit+3.",
+    "kind": "skill",
+    "group": "spears",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "spears-lv-2",
+    "name": "Spears Lv. 2",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/abilities",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "rank": "C+",
+    "effect": "When equipped with a spear, grants Hit +5.",
+    "kind": "skill",
+    "group": "spears",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "spears-lv-3",
+    "name": "Spears Lv. 3",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/abilities",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "rank": "B+",
+    "effect": "When equipped with a spear, grants Hit/Avo+5.",
+    "kind": "skill",
+    "group": "spears",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "spears-lv-4",
+    "name": "Spears Lv. 4",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "rank": "A+",
+    "effect": "When equipped with a spear, grants Hit/Avo+7.",
+    "kind": "skill",
+    "group": "spears",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "spears-lv-5",
+    "name": "Spears Lv. 5",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/abilities",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "rank": "S",
+    "effect": "When equipped with a spear, grants Hit/Avo+10.",
+    "kind": "skill",
+    "group": "spears",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "steady-shot",
+    "name": "Steady Shot",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "(Infantry) When unit is equipped with a bow or magic, grants Hit+5.",
+    "kind": "skill",
+    "group": "infantry",
+    "groupInferred": false,
+    "unitType": "infantry"
+  },
+  {
+    "id": "steady-shot-plus",
+    "name": "Steady Shot+",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "(Infantry) When unit is equipped with a bow or magic, grants Hit+10.",
+    "kind": "skill",
+    "group": "infantry",
+    "groupInferred": false,
+    "unitType": "infantry"
+  },
+  {
+    "id": "swordfaire",
+    "name": "Swordfaire",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "rank": "S+",
+    "effect": "When equipped with a sword, grants Hit/Avo+10, Atk+3.",
+    "kind": "skill",
+    "group": "swords",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "swords-lv-1",
+    "name": "Swords Lv. 1",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/abilities",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "rank": "D+",
+    "effect": "When equipped with a sword, grants Hit+3.",
+    "kind": "skill",
+    "group": "swords",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "swords-lv-2",
+    "name": "Swords Lv. 2",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/abilities",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "rank": "C+",
+    "effect": "When equipped with a sword, grants Hit+5.",
+    "kind": "skill",
+    "group": "swords",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "swords-lv-3",
+    "name": "Swords Lv. 3",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/abilities",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Game8 gives B+; fortunesweave.co.uk listed C+ (marked unverified there).",
+    "skill": "swords",
+    "rank": "B+",
+    "effect": "When equipped with a sword, grants Hit/Avo+5.",
+    "kind": "skill",
+    "group": "swords",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "swords-lv-4",
+    "name": "Swords Lv. 4",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "rank": "A+",
+    "effect": "When equipped with a sword, grants Hit/Avo+7.",
+    "kind": "skill",
+    "group": "swords",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "swords-lv-5",
+    "name": "Swords Lv. 5",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "rank": "S",
+    "effect": "When equipped with a sword, grants Hit/Avo +10.",
+    "kind": "skill",
+    "group": "swords",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "threaten",
+    "name": "Threaten",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "Inflicts Crit -5 on adjacent foes.",
+    "kind": "skill",
+    "group": "authority",
+    "groupInferred": true,
+    "unitType": null
+  },
+  {
+    "id": "threaten-plus",
+    "name": "Threaten+",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "Inflicts Crit -10 on adjacent foes.",
+    "kind": "skill",
+    "group": "authority",
+    "groupInferred": true,
+    "unitType": null
+  },
+  {
+    "id": "vanguard",
+    "name": "Vanguard",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": null,
+    "rank": null,
+    "effect": "(Cavalry) If unit attacks first, grants Shld+2 during combat.",
+    "kind": "skill",
+    "group": "riding",
+    "groupInferred": false,
+    "unitType": "cavalry"
+  },
+  {
+    "id": "vanguard-plus",
+    "name": "Vanguard+",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Game8 omits the (Cavalry) tag on this one; taken from Vanguard.",
+    "skill": null,
+    "rank": null,
+    "effect": "If unit attacks first, grants Shld+4 during combat.",
+    "kind": "skill",
+    "group": "riding",
+    "groupInferred": false,
+    "unitType": "cavalry"
+  },
+  {
+    "id": "white-magic-lv-1",
+    "name": "White Magic Lv. 1",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/abilities",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "whiteMagic",
+    "rank": "D+",
+    "effect": "When equipped with white magic, grants Hit+3.",
+    "kind": "skill",
+    "group": "whiteMagic",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "white-magic-lv-2",
+    "name": "White Magic Lv. 2",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/abilities",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "whiteMagic",
+    "rank": "C+",
+    "effect": "When equipped with white magic, grants Hit+5.",
+    "kind": "skill",
+    "group": "whiteMagic",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "white-magic-lv-3",
+    "name": "White Magic Lv. 3",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/abilities",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "whiteMagic",
+    "rank": "B+",
+    "effect": "When equipped with White Magic, grants Hit/Avo+5.",
+    "kind": "skill",
+    "group": "whiteMagic",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "white-magic-lv-4",
+    "name": "White Magic Lv. 4",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "whiteMagic",
+    "rank": "A+",
+    "effect": "When equipped with White Magic, grants Hit/Avo+7.",
+    "kind": "skill",
+    "group": "whiteMagic",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "white-magic-lv-5",
+    "name": "White Magic Lv. 5",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/abilities",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "whiteMagic",
+    "rank": "S",
+    "effect": "When equipped with white magic, grants Hit/Avo +10.",
+    "kind": "skill",
+    "group": "whiteMagic",
+    "groupInferred": false,
+    "unitType": null
+  },
+  {
+    "id": "white-magic-mastery",
+    "name": "White-Magic Mastery",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "whiteMagic",
+    "rank": "S+",
+    "effect": "When equipped with white magic, grants Hit/Avo+10, Atk+3.",
+    "kind": "skill",
+    "group": "whiteMagic",
+    "groupInferred": false,
+    "unitType": null
+  }
+]

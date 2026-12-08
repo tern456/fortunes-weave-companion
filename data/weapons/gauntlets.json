@@ -1,0 +1,601 @@
+[
+  {
+    "id": "wooden-gauntlets",
+    "name": "Wooden Gauntlets",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://nightlygamingbinge.com/fire-emblem-fortunes-weave-shop-items-guide/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "gauntlets",
+    "rank": "E",
+    "might": 2,
+    "hit": 90,
+    "crit": 0,
+    "weight": 1,
+    "range": "1",
+    "uses": 10,
+    "price": 300,
+    "curse": null,
+    "effects": [],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Daimon (Lambath) Armory x3"
+      }
+    ]
+  },
+  {
+    "id": "bronze-gauntlets",
+    "name": "Bronze Gauntlets",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://nightlygamingbinge.com/fire-emblem-fortunes-weave-shop-items-guide/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "gauntlets",
+    "rank": "E",
+    "might": 3,
+    "hit": 90,
+    "crit": 0,
+    "weight": 2,
+    "range": "1",
+    "uses": 15,
+    "price": 500,
+    "curse": null,
+    "effects": [],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Mons (Braxithea) Armory x3"
+      },
+      {
+        "type": "shop",
+        "where": "Daimon (Lambath) Armory x2"
+      },
+      {
+        "type": "shop",
+        "where": "Niiza Port (Soldius) Armory x3"
+      }
+    ]
+  },
+  {
+    "id": "iron-gauntlets",
+    "name": "Iron Gauntlets",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://nightlygamingbinge.com/fire-emblem-fortunes-weave-shop-items-guide/",
+      "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/iron-gauntlets/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "FE Wiki lists 300, which is below Bronze Gauntlets; every other iron weapon is 1500.",
+    "type": "gauntlets",
+    "rank": "D",
+    "might": 8,
+    "hit": 90,
+    "crit": 0,
+    "weight": 3,
+    "range": "1",
+    "uses": 20,
+    "price": 1500,
+    "curse": null,
+    "effects": [],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Mons (Braxithea) Armory x2"
+      },
+      {
+        "type": "shop",
+        "where": "Breston (Pasithea) Armory"
+      },
+      {
+        "type": "shop",
+        "where": "Niiza Port (Soldius) Armory x3"
+      },
+      {
+        "type": "exchange",
+        "where": "Dagsion Vandhal Trading Co.: Melara x6"
+      }
+    ]
+  },
+  {
+    "id": "da-mina-gauntlets",
+    "name": "Da Mina Gauntlets",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-ledas-path-walkthrough",
+      "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/",
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune%27s_Weave",
+      "https://serenesforest.net/fortunes-weave/weapons-items/gauntlets/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "gauntlets",
+    "rank": "C",
+    "might": 11,
+    "hit": 90,
+    "crit": 0,
+    "weight": 4,
+    "range": "1",
+    "uses": 25,
+    "price": 4000,
+    "curse": null,
+    "effects": [
+      "+10 hit when using a combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Shops from Ch.9 (Leda's Path)"
+      },
+      {
+        "type": "other",
+        "where": "Vandhal Trading Co. Zeet Lake (Almamet x5)"
+      }
+    ]
+  },
+  {
+    "id": "silver-gauntlets",
+    "name": "Silver Gauntlets",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://fireemblemwiki.org/wiki/Silver_Gauntlets",
+      "https://fortunesweave.co.uk/characters/troy"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "FE Wiki item page says brave effect.",
+    "type": "gauntlets",
+    "rank": "B",
+    "might": 18,
+    "hit": 90,
+    "crit": 0,
+    "weight": 5,
+    "range": "1",
+    "uses": 20,
+    "price": 10000,
+    "curse": null,
+    "effects": [
+      "Strikes twice consecutively when initiating combat (brave)"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "other",
+        "where": "Troy's starting inventory"
+      }
+    ]
+  },
+  {
+    "id": "dodge-gauntlets",
+    "name": "Dodge Gauntlets",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://nightlygamingbinge.com/fire-emblem-fortunes-weave-shop-items-guide/",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/dodge-gauntlets/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620255"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "gauntlets",
+    "rank": null,
+    "might": 11,
+    "hit": null,
+    "crit": null,
+    "weight": 3,
+    "range": "1",
+    "uses": 20,
+    "price": 3000,
+    "curse": null,
+    "effects": [],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Daimon (Lambath) Armory"
+      },
+      {
+        "type": "shop",
+        "where": "Weapon shop, 3000G, stock 1 (turam.dev 'Demonik village', from Game8 JP; nightlygamingbinge lists it at Daimon (Lambath) Armory)"
+      }
+    ]
+  },
+  {
+    "id": "resistant-gauntlets",
+    "name": "Resistant Gauntlets",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://nightlygamingbinge.com/fire-emblem-fortunes-weave-shop-items-guide/",
+      "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "gauntlets",
+    "rank": "C",
+    "might": 12,
+    "hit": 80,
+    "crit": 0,
+    "weight": 5,
+    "range": "1",
+    "uses": 20,
+    "price": 3000,
+    "curse": null,
+    "effects": [
+      "Res+3"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Niiza Port (Soldius) Armory"
+      },
+      {
+        "type": "exchange",
+        "where": "Dagsion Vandhal Trading Co.: Roca x5, Dates x5"
+      }
+    ]
+  },
+  {
+    "id": "counter-gauntlets",
+    "name": "Counter Gauntlets",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://nightlygamingbinge.com/fire-emblem-fortunes-weave-shop-items-guide/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "gauntlets",
+    "rank": "C",
+    "might": 11,
+    "hit": 70,
+    "crit": 0,
+    "weight": 4,
+    "range": "1",
+    "uses": 20,
+    "price": null,
+    "curse": null,
+    "effects": [
+      "Atk+5 if foe attacks first"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Mons (Braxithea) Armory"
+      }
+    ]
+  },
+  {
+    "id": "jamadhars",
+    "name": "Jamadhars",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://fortunesweave.co.uk/missables",
+      "https://serenesforest.net/fortunes-weave/weapons-items/gauntlets/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "gauntlets",
+    "rank": "D",
+    "might": 12,
+    "hit": 90,
+    "crit": 5,
+    "weight": 5,
+    "range": "1",
+    "uses": 20,
+    "price": null,
+    "curse": null,
+    "effects": [
+      "Grants Deadly Gauntlet combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "drop",
+        "where": "Part II Ch.5 (Dietrich), Golem (+1)"
+      }
+    ],
+    "secondaryRank": "Sword D"
+  },
+  {
+    "id": "qiankun-circles",
+    "name": "Qiankun Circles",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://nightlygamingbinge.com/fire-emblem-fortunes-weave-shop-items-guide/",
+      "https://serenesforest.net/fortunes-weave/weapons-items/gauntlets/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "gauntlets",
+    "rank": "C",
+    "might": 10,
+    "hit": 70,
+    "crit": 0,
+    "weight": 4,
+    "range": "1-2",
+    "uses": 20,
+    "price": 5000,
+    "curse": null,
+    "effects": [],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Alecto (Saveilon) Armory"
+      }
+    ],
+    "secondaryRank": "Sword D"
+  },
+  {
+    "id": "ursas-right-claw",
+    "name": "Ursa's Right Claw",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/ursas-right-claw/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "gauntlets",
+    "rank": "B",
+    "might": 15,
+    "hit": 75,
+    "crit": 0,
+    "weight": 1,
+    "range": "1",
+    "uses": 20,
+    "price": 50,
+    "curse": 1,
+    "effects": [
+      "Grants Violent Claw combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "other",
+        "where": "Reported: scout/recruit Noctula at Intermediate class or higher (Cai or Theodora route); unverified per source"
+      }
+    ]
+  },
+  {
+    "id": "smyrnoss-channels",
+    "name": "Smyrnos's Channels",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21433-fire-emblem-fortunes-weave-part-iii-salvation-walkthrough",
+      "https://serenesforest.net/fortunes-weave/weapons-items/gauntlets/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "gauntlets",
+    "rank": "A",
+    "might": 7,
+    "hit": 85,
+    "crit": 0,
+    "weight": 1,
+    "range": "1",
+    "uses": 20,
+    "price": null,
+    "curse": null,
+    "effects": [
+      "Grants Thoron Gauntlet combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "quest",
+        "where": "Part III: Smyrnos Request trial reward"
+      }
+    ]
+  },
+  {
+    "id": "windfire-rings",
+    "name": "Windfire Rings",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://serenesforest.net/fortunes-weave/weapons-items/gauntlets/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "gauntlets",
+    "rank": "B",
+    "might": 17,
+    "hit": 65,
+    "crit": 0,
+    "weight": 6,
+    "range": "1-2",
+    "uses": 15,
+    "price": null,
+    "curse": null,
+    "effects": [
+      "Grants Flame Wheel combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Dione Fort (Part III)"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Dione Fort dungeon"
+      }
+    ],
+    "secondaryRank": "Sword D"
+  },
+  {
+    "id": "salamander",
+    "name": "Salamander",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21324-fire-emblem-fortunes-weave-prologue-walkthrough",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://fortunesweave.co.uk/missables",
+      "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/weapons"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "thegameswiki lists Mt 15 and 5 uses (maybe an upgraded version); FE Wiki gives the values shown.",
+    "type": "gauntlets",
+    "rank": "E",
+    "might": 2,
+    "hit": 80,
+    "crit": 0,
+    "weight": 3,
+    "range": "1-2",
+    "uses": 3,
+    "price": null,
+    "curse": null,
+    "effects": [
+      "Deals magic damage",
+      "Grants Compressed Laser combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Prologue Ch.2 exploration (Salamander +3)"
+      },
+      {
+        "type": "chest",
+        "where": "Southern Passage dungeon (Part I)"
+      },
+      {
+        "type": "quest",
+        "where": "Dietrich's Paralogue 'Sealed-Off Past' (Theodora/Leda Ch.11-12)"
+      },
+      {
+        "type": "chest",
+        "where": "Palace of Sand dungeon (Part III)"
+      }
+    ]
+  },
+  {
+    "id": "zerberus",
+    "name": "Zerberus",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://fireemblemwiki.org/wiki/Zerberus",
+      "https://fortunesweave.co.uk/characters/troy"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "FE Wiki: handheld firearm made for Troy (exclusive).",
+    "type": "gauntlets",
+    "rank": "A",
+    "might": 9,
+    "hit": 80,
+    "crit": 0,
+    "weight": 5,
+    "range": "1-2",
+    "uses": 5,
+    "price": null,
+    "curse": null,
+    "effects": [
+      "Deals magic damage",
+      "Grants Compressed Laser combat art"
+    ],
+    "prf": "troy",
+    "obtain": [
+      {
+        "type": "other",
+        "where": "Troy's starting inventory (personal weapon)"
+      }
+    ]
+  },
+  {
+    "id": "breidablik",
+    "name": "Breidablik",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/news/21404-fire-emblem-fortunes-weave-day-one-patch-notes-version-1-0-1-download-size",
+      "https://www.gamesradar.com/games/rpg/fire-emblem-fortunes-weave-is-getting-an-infamous-gacha-gun-from-one-of-the-series-mobile-games-and-i-have-questions/",
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune%27s_Weave",
+      "https://serenesforest.net/fortunes-weave/weapons-items/gauntlets/",
+      "https://nintendoeverything.com/fire-emblem-fortunes-weave-1-0-1-update-out-now-patch-notes/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620255"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Game8 lists 20 uses. FE Wiki matches the values shown.",
+    "type": "gauntlets",
+    "rank": "E",
+    "might": 2,
+    "hit": 85,
+    "crit": 0,
+    "weight": 4,
+    "range": "1-2",
+    "uses": 30,
+    "price": null,
+    "curse": null,
+    "effects": [
+      "Deals magic damage",
+      "Grants Light of Bonds combat art",
+      "boosts support"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "patch",
+        "where": "Ver 1.0.1 (day-one) - received as story progresses, e.g. at Dagsion (imperial capital)"
+      },
+      {
+        "type": "crossGame",
+        "where": "Fire Emblem Heroes collaboration weapon (Alfonse / Fjorm / the Summoner)"
+      },
+      {
+        "type": "patch",
+        "where": "Ver. 1.0.1 day-one update bonus: received as the story progresses, in locations such as Dagsion"
+      }
+    ]
+  },
+  {
+    "id": "dark-zagreia",
+    "name": "Dark Zagreia",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://serenesforest.net/fortunes-weave/weapons-items/gauntlets/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likely enemy-only 'dark' variant (inferred from name/curse; not confirmed).",
+    "note": "Serenes Forest: '(Curse: 1, enemy only?)' - tentative",
+    "type": "gauntlets",
+    "rank": "A",
+    "might": 12,
+    "hit": null,
+    "crit": 0,
+    "weight": null,
+    "range": "1",
+    "uses": 25,
+    "price": null,
+    "curse": 1,
+    "effects": [
+      "Grants Mirage combat art"
+    ],
+    "prf": null,
+    "obtain": [],
+    "enemyOnly": true
+  }
+]

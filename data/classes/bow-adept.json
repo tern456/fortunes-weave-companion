@@ -1,0 +1,96 @@
+{
+  "id": "bow-adept",
+  "name": "Bow Adept",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-bow-adept/",
+    "https://fortunesweave.co.uk/classes/bow-adept",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624171"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "spoiler": {
+    "part": 3
+  },
+  "note": null,
+  "tier": "master",
+  "group": "yellow",
+  "unitTypes": [
+    "infantry"
+  ],
+  "weaponSkills": {
+    "bows": 4
+  },
+  "otherSkills": {
+    "infantry": 2
+  },
+  "abilities": [
+    {
+      "name": "Combat Arts +3",
+      "effect": "Unit can equip +3 combat arts."
+    },
+    {
+      "name": "Bow Hit +15",
+      "effect": "When equipped with a bow, grants Hit+15."
+    }
+  ],
+  "mastery": {
+    "name": "Sky Hunter",
+    "effect": "If foe is flying, grants Hit +50.",
+    "requires": null,
+    "note": null
+  },
+  "growthModifiers": {
+    "hp": 15,
+    "str": 5,
+    "mag": 0,
+    "spd": 15,
+    "dex": 20,
+    "def": 5,
+    "res": 5,
+    "lck": 5,
+    "cha": 5
+  },
+  "statModifiers": {
+    "hp": 4,
+    "str": 2,
+    "mag": 0,
+    "spd": 5,
+    "dex": 9,
+    "def": 0,
+    "res": 0,
+    "lck": 0,
+    "cha": 0
+  },
+  "movementModifier": 1,
+  "exam": {
+    "license": "master",
+    "renown": null,
+    "recommendedLevel": 45,
+    "skillReqs": {
+      "allOf": {
+        "bows": "A"
+      },
+      "anyOf": {}
+    },
+    "note": "Master tier available in Part III; no Renown level documented."
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": null
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": "Part III; 'additional quest requirements' (temple restorations) per fortunesweave.co.uk, specifics undocumented. Pocket Tactics: restoring Smyrnos' Temple requires completing Jurah's Temple first."
+  },
+  "canMount": false,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": null
+}

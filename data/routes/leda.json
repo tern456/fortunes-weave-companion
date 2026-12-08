@@ -1,0 +1,102 @@
+{
+  "id": "leda",
+  "name": "Leda's Path",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Fire_Emblem:_Fortune%27s_Weave",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://fortunesweave.co.uk/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "lord": "leda",
+  "obelisk": "Eagle Obelisk",
+  "chapters": [
+    {
+      "part": 1,
+      "n": 1,
+      "name": "The Vengeful Dancer"
+    },
+    {
+      "part": 1,
+      "n": 2,
+      "name": "Battle at Coris Mine"
+    },
+    {
+      "part": 1,
+      "n": 3,
+      "name": "The Rose of Caelus"
+    },
+    {
+      "part": 1,
+      "n": 4,
+      "name": "The Indelible Past"
+    },
+    {
+      "part": 1,
+      "n": 5,
+      "name": "Women at Battle"
+    },
+    {
+      "part": 1,
+      "n": 6,
+      "name": "The Soaring Maiden"
+    },
+    {
+      "part": 1,
+      "n": 7,
+      "name": "Rose of Retribution"
+    },
+    {
+      "part": 1,
+      "n": 8,
+      "name": "Shape of the Conspiracy"
+    },
+    {
+      "part": 1,
+      "n": 9,
+      "name": "Discordance"
+    },
+    {
+      "part": 1,
+      "n": 10,
+      "name": "A Father's Request and a Daughter's Wish"
+    },
+    {
+      "part": 1,
+      "n": 11,
+      "name": "Banquet of the Risen Dead"
+    },
+    {
+      "part": 1,
+      "n": 12,
+      "name": "Revenge's End"
+    }
+  ],
+  "perks": [
+    "Perform Quests in towns/venues; tavern shows unlock new Blaze Arts; performances reveal secret map spots (KeenGamer)",
+    "Mixology stat-boosting drinks (tonic-like) (KeenGamer)",
+    "Song of Passion buff ability (KeenGamer)"
+  ],
+  "routeLockedClasses": [
+    "dancer"
+  ],
+  "alsoUnlockable": [
+    "ranger",
+    "troubadour"
+  ],
+  "paralogues": [
+    "Queen of the Erased",
+    "Great Escape",
+    "Sealed-Off Past",
+    "Orchel's Regret"
+  ],
+  "deployment": {
+    "part1Chapter1": null,
+    "part2": 13,
+    "part2Confirmed": true
+  },
+  "part2Recruits": [
+    "creek",
+    "nathan"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "mobalytics-healer-2026-10-05",
+  "site": "Mobalytics",
+  "url": "https://mobalytics.gg/gamebase/guides/fire-emblem-fortunes-weave-healer-tier-list",
+  "date": "2026-10-05",
+  "kind": "character",
+  "focus": "overall",
+  "weight": 0.5,
+  "enabled": false,
+  "difficulty": null,
+  "phase": "part1-2",
+  "gameVersion": "1.0.1",
+  "notes": "Role-specific (healer). Unlettered groups: 'Mage DPS / Sub Healer' Olympia, Bonaventure, Fabio; 'Act 2' Orchel, Anatolia, Talimun; 'Healer + Buffer' Leda (called 'best buffer in the game'), Tialla, Dante, Sha Lan; 'Alternative' Sirocco, Ninae (Ninae can go Bishop). Classes discussed generally: Priest, Shaman, Ovata, Bishop, Caladrius, Troubadour.",
+  "entries": [
+    {
+      "name": "Sofia",
+      "ids": [
+        "sofia"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Ultand",
+      "ids": [
+        "ultand"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Fianna",
+      "ids": [
+        "fianna"
+      ],
+      "letter": "A"
+    }
+  ],
+  "bestClassVotes": []
+}

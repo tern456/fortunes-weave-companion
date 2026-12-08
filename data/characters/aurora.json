@@ -1,0 +1,67 @@
+{
+  "id": "aurora",
+  "name": "Aurora",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Aurora",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/aurora/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": "Guest combatant; chapters not documented on FE Wiki.",
+  "gender": "female",
+  "size": null,
+  "isGuest": true,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": null,
+  "routes": [],
+  "recruitment": null,
+  "laterRecruitment": null,
+  "startingClass": "the-trident",
+  "startingClassName": null,
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 35,
+    "str": 40,
+    "mag": 20,
+    "spd": 35,
+    "dex": 35,
+    "def": 35,
+    "res": 35,
+    "lck": 30,
+    "cha": 20
+  },
+  "skills": {
+    "strengths": null,
+    "weaknesses": null,
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Blinking Star",
+    "effect": "If foe is undead, grants Shld+5 during combat"
+  },
+  "likes": [
+    "family",
+    "discussions about the outside world",
+    "stargazing",
+    "reading",
+    "daydreaming"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/0/0d/FEFW_Nintendo_Today_Aurora_profile.webp",
+    "file": "FEFW_Nintendo_Today_Aurora_profile.webp",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Guest combatant",
+  "conflicts": null,
+  "learnset": {},
+  "baseStatBonuses": null,
+  "skillRanksObserved": null
+}

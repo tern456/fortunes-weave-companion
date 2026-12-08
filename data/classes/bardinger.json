@@ -1,0 +1,103 @@
+{
+  "id": "bardinger",
+  "name": "Bardinger",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-bardinger/",
+    "https://fortunesweave.co.uk/classes"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": "fortunesweave.co.uk lists Spear C for the exam; other sources say B.",
+  "note": null,
+  "tier": "advanced",
+  "group": "green",
+  "unitTypes": [
+    "cavalry"
+  ],
+  "weaponSkills": {
+    "swords": 2,
+    "spears": 2,
+    "axes": 1
+  },
+  "otherSkills": {
+    "riding": 3
+  },
+  "abilities": [
+    {
+      "name": "Mount/Dismount",
+      "effect": "Allows use of Mount and Dismount commands."
+    },
+    {
+      "name": "Combat Arts +2",
+      "effect": "Unit can equip +2 combat arts."
+    }
+  ],
+  "mastery": {
+    "name": "Aegis",
+    "effect": "Unit takes half damage when attacked with a magical attack. Trigger % = 20.",
+    "requires": null,
+    "note": null
+  },
+  "growthModifiers": {
+    "hp": 10,
+    "str": 10,
+    "mag": -5,
+    "spd": 0,
+    "dex": 0,
+    "def": 5,
+    "res": 10,
+    "lck": 5,
+    "cha": 10
+  },
+  "statModifiers": {
+    "hp": 3,
+    "str": 0,
+    "mag": 0,
+    "spd": 1,
+    "dex": 0,
+    "def": 1,
+    "res": 0,
+    "lck": 0,
+    "cha": 3
+  },
+  "movementModifier": 2,
+  "exam": {
+    "license": "advanced",
+    "renown": 8,
+    "recommendedLevel": 35,
+    "skillReqs": {
+      "allOf": {
+        "riding": "C"
+      },
+      "anyOf": {
+        "swords": "B",
+        "spears": "B"
+      }
+    },
+    "note": null
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": "Goliath cannot take this class: his personal ability 'Heavyweight Class' says 'Unit cannot change to cavalry or flying.'"
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": "Available to all once Renown/License requirements met."
+  },
+  "canMount": true,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": {
+    "dex": {
+      "app": 0,
+      "turam.dev": 5
+    }
+  }
+}

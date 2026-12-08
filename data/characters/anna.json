@@ -1,0 +1,76 @@
+{
+  "id": "anna",
+  "name": "Anna",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Anna",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/anna/",
+    "https://serenesforest.net/2026/09/14/fortunes-weave-combined-social-media-info-part-10/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": "Personal ability references elephant rider class. Guest; FE Wiki list says joins via quest participation.",
+  "gender": "female",
+  "size": null,
+  "isGuest": true,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Guest Only",
+  "routes": [],
+  "recruitment": null,
+  "laterRecruitment": null,
+  "startingClass": "elephant-rider",
+  "startingClassName": "Elephant Rider",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 35,
+    "str": 35,
+    "mag": 35,
+    "spd": 40,
+    "dex": 40,
+    "def": 30,
+    "res": 35,
+    "lck": 50,
+    "cha": 35
+  },
+  "skills": {
+    "strengths": null,
+    "weaknesses": null,
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Elephant Rush",
+    "effect": "If unit is an elephant rider, grants +1 use to staggering blows"
+  },
+  "likes": [
+    "Gossip",
+    "making sales",
+    "getting good deals",
+    "studying new trends",
+    "collecting curios"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/0/03/FEFW_Anna_portrait.png",
+    "file": "FEFW_Anna_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Guest combatant",
+  "conflicts": null,
+  "learnset": {},
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "bloodmarks": [
+    {
+      "name": "Diadem of the Fanatic",
+      "crest": "Ernest",
+      "effect": "Grants Atk+5, Hit+5 when attacking. Trigger % = 3."
+    }
+  ]
+}

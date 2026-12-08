@@ -1,0 +1,101 @@
+{
+  "id": "bau-lord",
+  "name": "Bau Lord",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-bau-lord/",
+    "https://fortunesweave.co.uk/classes/bau-lord",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624171"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "spoiler": {
+    "part": 3
+  },
+  "note": null,
+  "tier": "master",
+  "group": "blue",
+  "unitTypes": [
+    "flying"
+  ],
+  "weaponSkills": {
+    "swords": 1,
+    "spears": 2,
+    "axes": 3
+  },
+  "otherSkills": {
+    "flying": 4
+  },
+  "abilities": [
+    {
+      "name": "Mount/Dismount",
+      "effect": "Allows use of Mount and Dismount commands."
+    },
+    {
+      "name": "Combat Arts +2",
+      "effect": "Unit can equip +2 combat arts."
+    }
+  ],
+  "mastery": {
+    "name": "Ambush",
+    "effect": "If unit is on inaccessible terrain, grants Atk +4.",
+    "requires": null,
+    "note": null
+  },
+  "growthModifiers": {
+    "hp": 15,
+    "str": 5,
+    "mag": 0,
+    "spd": 5,
+    "dex": 0,
+    "def": 10,
+    "res": 10,
+    "lck": 10,
+    "cha": 5
+  },
+  "statModifiers": {
+    "hp": 5,
+    "str": 2,
+    "mag": 0,
+    "spd": 3,
+    "dex": 3,
+    "def": 3,
+    "res": 0,
+    "lck": 0,
+    "cha": 0
+  },
+  "movementModifier": 3,
+  "exam": {
+    "license": "master",
+    "renown": null,
+    "recommendedLevel": 45,
+    "skillReqs": {
+      "allOf": {
+        "flying": "C"
+      },
+      "anyOf": {
+        "axes": "A",
+        "spears": "A"
+      }
+    },
+    "note": "Master tier available in Part III; no Renown level documented."
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": "Goliath cannot take this class: his personal ability 'Heavyweight Class' says 'Unit cannot change to cavalry or flying.'"
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": "Part III; 'additional quest requirements' (temple restorations) per fortunesweave.co.uk, specifics undocumented. Pocket Tactics: restoring Smyrnos' Temple requires completing Jurah's Temple first."
+  },
+  "canMount": true,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": null
+}

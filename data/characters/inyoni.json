@@ -1,0 +1,200 @@
+{
+  "id": "inyoni",
+  "name": "Inyoni",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Inyoni",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/inyoni/",
+    "https://fortunesweave.co.uk/characters/inyoni",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "female",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Other factions",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 3,
+      "renown": 8,
+      "note": "Pay 6,000G"
+    },
+    "dietrich": {
+      "supportLevel": 3,
+      "renown": 8,
+      "note": "Pay 6,000G"
+    },
+    "theodora": {
+      "supportLevel": 1,
+      "renown": 9,
+      "note": "Pay 4,000G"
+    },
+    "leda": {
+      "supportLevel": 1,
+      "renown": 7,
+      "note": "Pay 3,000G"
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": null,
+  "startingClassName": null,
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 40,
+    "str": 50,
+    "mag": 20,
+    "spd": 35,
+    "dex": 40,
+    "def": 40,
+    "res": 30,
+    "lck": 40,
+    "cha": 30
+  },
+  "skills": {
+    "strengths": [
+      "axes",
+      "bows"
+    ],
+    "weaknesses": [
+      "whiteMagic",
+      "blackMagic"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Heavy-Bow User",
+    "effect": "When equipped with a bow, grants Str +3"
+  },
+  "likes": [
+    "Family",
+    "her hometown",
+    "hunting",
+    "working the fields",
+    "maintaining bows",
+    "bow training"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/7/76/FEFW_Nintendo_Today_Inyoni_profile.webp",
+    "file": "FEFW_Nintendo_Today_Inyoni_profile.webp",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "blizzard",
+        "status": "unverified"
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "laia",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "berserk",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      },
+      {
+        "rank": "A",
+        "spell": "ward",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "bows": [
+      {
+        "rank": null,
+        "art": "vital-shot",
+        "status": "verified"
+      },
+      {
+        "rank": null,
+        "art": "surprise-shot",
+        "status": "verified"
+      }
+    ],
+    "swords": [
+      {
+        "rank": null,
+        "art": "sunder",
+        "status": "verified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Pierce",
+      "level": 20,
+      "effect": "Grants Atk+2, Crit+5 when attacking with a bow combat art."
+    },
+    {
+      "name": "Pierce+",
+      "level": 35,
+      "effect": "Grants Atk+4, Crit+10 when attacking with a bow combat art."
+    }
+  ],
+  "birthday": "5/5",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "hunter"
+      ],
+      "specialty": [
+        "archer"
+      ],
+      "advanced": [
+        "sniper"
+      ],
+      "master": [
+        "bow-knight"
+      ],
+      "divine": [
+        "the-calamity"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: Sources differ (union used): turam strengths ['axes', 'bows'] weaknesses []; fortunesweave.co.uk strengths ['axes', 'bows'] weaknesses ['whiteMagic', 'blackMagic'].",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "attack-formation",
+    "steady-shot"
+  ]
+}

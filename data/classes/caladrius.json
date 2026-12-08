@@ -1,0 +1,114 @@
+{
+  "id": "caladrius",
+  "name": "Caladrius",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-caladrius/",
+    "https://fortunesweave.co.uk/classes/caladrius"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "note": null,
+  "tier": "advanced",
+  "group": "blue",
+  "unitTypes": [
+    "cavalry"
+  ],
+  "weaponSkills": {
+    "swords": 1,
+    "spears": 2,
+    "axes": 2,
+    "blackMagic": 2
+  },
+  "otherSkills": {
+    "riding": 1,
+    "flying": 1
+  },
+  "abilities": [
+    {
+      "name": "Mount/Dismount",
+      "effect": "Allows use of Mount and Dismount commands."
+    },
+    {
+      "name": "Black-Magic Seeker",
+      "effect": "Multiplies black magic uses by 2."
+    },
+    {
+      "name": "Combat Arts +1",
+      "effect": "Unit can equip +1 combat arts."
+    }
+  ],
+  "mastery": {
+    "name": "Overtake",
+    "effect": "After defeating a foe, grants Mov+1 through the end of the next turn. (Max +3)",
+    "requires": null,
+    "note": null
+  },
+  "growthModifiers": {
+    "hp": 15,
+    "str": 0,
+    "mag": 10,
+    "spd": 10,
+    "dex": 5,
+    "def": 10,
+    "res": 10,
+    "lck": 5,
+    "cha": 5
+  },
+  "statModifiers": {
+    "hp": 2,
+    "str": 0,
+    "mag": 1,
+    "spd": 3,
+    "dex": 0,
+    "def": 1,
+    "res": 2,
+    "lck": 0,
+    "cha": 0
+  },
+  "movementModifier": 2,
+  "exam": {
+    "license": "advanced",
+    "renown": 8,
+    "recommendedLevel": 35,
+    "skillReqs": {
+      "allOf": {
+        "riding": "D",
+        "blackMagic": "B"
+      },
+      "anyOf": {}
+    },
+    "note": null
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": "Goliath cannot take this class: his personal ability 'Heavyweight Class' says 'Unit cannot change to cavalry or flying.'"
+  },
+  "unlock": {
+    "routes": [
+      "cai"
+    ],
+    "quests": [
+      "mentor-castor"
+    ],
+    "note": "Cai route: complete Castor's mentoring/lesson (turam.dev: at Renown 7)."
+  },
+  "canMount": true,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": {
+    "spd": {
+      "serenesforest": 10,
+      "keengamer": 5
+    },
+    "dex": {
+      "serenesforest": 5,
+      "keengamer": 10
+    }
+  }
+}

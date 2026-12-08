@@ -1,0 +1,170 @@
+[
+  {
+    "id": "dietrich-ch1",
+    "name": "Dietrich chapter 1",
+    "sources": [
+      "https://www.rpgsite.net/guide/21212-fire-emblem-fortunes-weave-part-i-dietrichs-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "No free time listed (story battle); Battle: Battle vs. Bandits (tutorial).",
+    "route": "dietrich",
+    "chapter": 1,
+    "freeFrom": null,
+    "date": null
+  },
+  {
+    "id": "dietrich-ch2",
+    "name": "Dietrich chapter 2",
+    "sources": [
+      "https://www.rpgsite.net/guide/21212-fire-emblem-fortunes-weave-part-i-dietrichs-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "No free time listed (story battle); Battle: Battle vs. Sea Beasts.",
+    "route": "dietrich",
+    "chapter": 2,
+    "freeFrom": null,
+    "date": null
+  },
+  {
+    "id": "dietrich-ch3",
+    "name": "Dietrich chapter 3",
+    "sources": [
+      "https://www.rpgsite.net/guide/21212-fire-emblem-fortunes-weave-part-i-dietrichs-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "No free time listed (story battle); Battle: Battle vs. Saint Katarina.",
+    "route": "dietrich",
+    "chapter": 3,
+    "freeFrom": null,
+    "date": null
+  },
+  {
+    "id": "dietrich-ch4",
+    "name": "Dietrich chapter 4",
+    "sources": [
+      "https://www.rpgsite.net/guide/21212-fire-emblem-fortunes-weave-part-i-dietrichs-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Free time 3/27-4/10; main battle follows end of free time; Battle: Qualifier: Thundercloud Knights.",
+    "route": "dietrich",
+    "chapter": 4,
+    "freeFrom": "3/27",
+    "date": "4/10"
+  },
+  {
+    "id": "dietrich-ch5",
+    "name": "Dietrich chapter 5",
+    "sources": [
+      "https://www.rpgsite.net/guide/21212-fire-emblem-fortunes-weave-part-i-dietrichs-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Free time 4/11-4/30; main battle follows end of free time; Battle: Hannibal's Trial.",
+    "route": "dietrich",
+    "chapter": 5,
+    "freeFrom": "4/11",
+    "date": "4/30"
+  },
+  {
+    "id": "dietrich-ch6",
+    "name": "Dietrich chapter 6",
+    "sources": [
+      "https://www.rpgsite.net/guide/21212-fire-emblem-fortunes-weave-part-i-dietrichs-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Free time 5/4-5/28; main battle follows end of free time; Battle: Qualifier: Silver Knights of Tellus.",
+    "route": "dietrich",
+    "chapter": 6,
+    "freeFrom": "5/4",
+    "date": "5/28"
+  },
+  {
+    "id": "dietrich-ch7",
+    "name": "Dietrich chapter 7",
+    "sources": [
+      "https://www.rpgsite.net/guide/21212-fire-emblem-fortunes-weave-part-i-dietrichs-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Free time 5/30-6/15; main battle follows end of free time; Battle: Qualifier: Twin Jewels of Arago.",
+    "route": "dietrich",
+    "chapter": 7,
+    "freeFrom": "5/30",
+    "date": "6/15"
+  },
+  {
+    "id": "dietrich-ch8",
+    "name": "Dietrich chapter 8",
+    "sources": [
+      "https://www.rpgsite.net/guide/21212-fire-emblem-fortunes-weave-part-i-dietrichs-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Free time 6/15-7/31; main battle follows end of free time; Battle: Battle vs. the Sea Tyrant; Free time 6/15-7/21, then 'Begin the Hunt' 7/21-7/31.",
+    "route": "dietrich",
+    "chapter": 8,
+    "freeFrom": "6/15",
+    "date": "7/31"
+  },
+  {
+    "id": "dietrich-ch9",
+    "name": "Dietrich chapter 9",
+    "sources": [
+      "https://www.rpgsite.net/guide/21212-fire-emblem-fortunes-weave-part-i-dietrichs-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Free time 8/10-9/19; main battle follows end of free time; Battle: Battle at Kunlun.",
+    "route": "dietrich",
+    "chapter": 9,
+    "freeFrom": "8/10",
+    "date": "9/19"
+  },
+  {
+    "id": "dietrich-ch10",
+    "name": "Dietrich chapter 10",
+    "sources": [
+      "https://www.rpgsite.net/guide/21212-fire-emblem-fortunes-weave-part-i-dietrichs-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Free time 9/29-10/4; main battle follows end of free time; Battle: Main Match: Battle vs. Anatolia.",
+    "route": "dietrich",
+    "chapter": 10,
+    "freeFrom": "9/29",
+    "date": "10/4"
+  },
+  {
+    "id": "dietrich-ch11",
+    "name": "Dietrich chapter 11",
+    "sources": [
+      "https://www.rpgsite.net/guide/21212-fire-emblem-fortunes-weave-part-i-dietrichs-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Free time 10/5-11/3; main battle follows end of free time; Battle: Main Match: Battle vs. Bertrand.",
+    "route": "dietrich",
+    "chapter": 11,
+    "freeFrom": "10/5",
+    "date": "11/3"
+  },
+  {
+    "id": "dietrich-ch12",
+    "name": "Dietrich chapter 12",
+    "sources": [
+      "https://www.rpgsite.net/guide/21212-fire-emblem-fortunes-weave-part-i-dietrichs-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Free time 11/4-11/27; main battle follows end of free time; Battle: Exhibition: Battle vs. Mars.",
+    "route": "dietrich",
+    "chapter": 12,
+    "freeFrom": "11/4",
+    "date": "11/27"
+  }
+]

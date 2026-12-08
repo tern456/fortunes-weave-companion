@@ -1,0 +1,108 @@
+{
+  "id": "great-knight",
+  "name": "Great Knight",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-great-knight/",
+    "https://fortunesweave.co.uk/classes/great-knight",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624171"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "spoiler": {
+    "part": 3
+  },
+  "note": null,
+  "tier": "master",
+  "group": "green",
+  "unitTypes": [
+    "armored",
+    "cavalry"
+  ],
+  "weaponSkills": {
+    "swords": 1,
+    "spears": 2,
+    "axes": 3
+  },
+  "otherSkills": {
+    "riding": 2,
+    "heavyArmor": 2
+  },
+  "abilities": [
+    {
+      "name": "Mount/Dismount",
+      "effect": "Allows use of Mount and Dismount commands."
+    },
+    {
+      "name": "Combat Arts +2",
+      "effect": "Unit can equip +2 combat arts."
+    },
+    {
+      "name": "Strike-Last Def +5",
+      "effect": "If foe attacks first, grants Prt+5 to unit during combat."
+    }
+  ],
+  "mastery": {
+    "name": "Fierce Shield",
+    "effect": "If unit attacks first, unit takes half damage during combat. Trigger % = 50.",
+    "requires": null,
+    "note": null
+  },
+  "growthModifiers": {
+    "hp": 20,
+    "str": 20,
+    "mag": -5,
+    "spd": -10,
+    "dex": 0,
+    "def": 15,
+    "res": -10,
+    "lck": 0,
+    "cha": 5
+  },
+  "statModifiers": {
+    "hp": 12,
+    "str": 5,
+    "mag": 0,
+    "spd": -4,
+    "dex": 2,
+    "def": 5,
+    "res": 0,
+    "lck": 0,
+    "cha": 0
+  },
+  "movementModifier": 2,
+  "exam": {
+    "license": "master",
+    "renown": null,
+    "recommendedLevel": 45,
+    "skillReqs": {
+      "allOf": {
+        "heavyArmor": "D",
+        "riding": "D"
+      },
+      "anyOf": {
+        "axes": "A",
+        "spears": "A"
+      }
+    },
+    "note": "Master tier available in Part III; no Renown level documented."
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": "Goliath cannot take this class: his personal ability 'Heavyweight Class' says 'Unit cannot change to cavalry or flying.'"
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": "Unlocks after Credna's Temple Restoration in Part III. FEWiki lists 'Eshmel' in unlock column; fortunesweave.co.uk: 'Level 45 recommended, Part 3+, additional quest requirements'. (Fire Emblem Wiki's unlock column names Eshmel.)"
+  },
+  "canMount": true,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": null
+}

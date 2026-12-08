@@ -1,0 +1,262 @@
+{
+  "id": "nuzzuo",
+  "name": "Nuzzuo",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Nuzzuo",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/nuzzuo/",
+    "https://fortunesweave.co.uk/characters/nuzzuo",
+    "https://nightlygamingbinge.com/fire-emblem-fortunes-weave-nuzzuo-guide/",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Mercenaries/Unaffiliated",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 2,
+      "renown": 6,
+      "note": "Give 3 Iron Bows"
+    },
+    "dietrich": {
+      "supportLevel": 1,
+      "renown": 9,
+      "note": "Give 2 Iron Bows"
+    },
+    "theodora": {
+      "supportLevel": 1,
+      "renown": 6,
+      "note": "Give 3 Iron Bows"
+    },
+    "leda": {
+      "supportLevel": 3,
+      "renown": 9,
+      "note": "Give 3 Iron Bows"
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "rogue",
+  "startingClassName": "Rogue",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 50,
+    "str": 50,
+    "mag": 15,
+    "spd": 55,
+    "dex": 45,
+    "def": 20,
+    "res": 15,
+    "lck": 25,
+    "cha": 35
+  },
+  "skills": {
+    "strengths": [
+      "bows",
+      "gauntlets",
+      "swords"
+    ],
+    "weaknesses": [],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Har Hali Wisdom",
+    "effect": "If unit is effective against foe, grants Atk+3 during combat"
+  },
+  "likes": [
+    "Tradition",
+    "honor",
+    "tribe worship of great power",
+    "conversing with forest spirits",
+    "demon god Balor"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/a/a3/FEFW_Nuzzuo_portrait.png",
+    "file": "FEFW_Nuzzuo_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "thunder",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "spell": "wind",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "thoron",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      },
+      {
+        "rank": "A",
+        "spell": "cutting-gale",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "laia",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "spell": "nosferatu",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "silence",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      },
+      {
+        "rank": "A",
+        "spell": "berserk",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "axes": [
+      {
+        "rank": "D",
+        "art": "smash",
+        "status": "verified"
+      },
+      {
+        "rank": null,
+        "art": "discerning-blow",
+        "status": "verified"
+      }
+    ],
+    "bows": [
+      {
+        "rank": null,
+        "art": "vital-shot",
+        "status": "verified"
+      },
+      {
+        "rank": null,
+        "art": "surprise-shot",
+        "status": "verified"
+      }
+    ],
+    "gauntlets": [
+      {
+        "rank": "D",
+        "art": "deal-death",
+        "status": "verified"
+      },
+      {
+        "rank": null,
+        "art": "fading-blow",
+        "status": "verified"
+      }
+    ],
+    "swords": [
+      {
+        "rank": "B",
+        "art": "flash-blow",
+        "status": "verified"
+      },
+      {
+        "rank": null,
+        "art": "deadly-blade",
+        "status": "verified"
+      },
+      {
+        "rank": null,
+        "art": "grounder",
+        "status": "verified"
+      },
+      {
+        "rank": null,
+        "art": "destreza",
+        "status": "verified"
+      },
+      {
+        "rank": null,
+        "art": "poison-harvest",
+        "status": "verified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Precision Strike",
+      "level": 20,
+      "effect": "If unit is effective against foe, grants Hit+10 during combat."
+    },
+    {
+      "name": "Precision Strike+",
+      "level": 35,
+      "effect": "If unit is effective against foe, grants Hit+20 during combat."
+    }
+  ],
+  "birthday": "4/12",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "hunter"
+      ],
+      "specialty": [
+        "rogue"
+      ],
+      "advanced": [
+        "forest-knight"
+      ],
+      "master": [
+        "bow-knight"
+      ],
+      "divine": [
+        "the-calamity"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: fortunesweave.co.uk preferred: Bow, Brawling, Sword; turam.dev preferred: Bow, Sword (no Brawling). Used co.uk (superset). startingClass 'Rogue' from a single source (nightlygamingbinge.com); turam.dev, co.uk and FE Wiki give none - verify.",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null
+}

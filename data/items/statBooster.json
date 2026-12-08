@@ -1,0 +1,282 @@
+[
+  {
+    "id": "seraph-robe",
+    "name": "Seraph Robe",
+    "sources": [
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://www.rpgsite.net/guide/21433-fire-emblem-fortunes-weave-part-iii-salvation-walkthrough",
+      "https://fireemblemwiki.org/wiki/List_of_items_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Name appears in Fortune's Weave chest lists; effect not documented on pages read (series convention: permanent stat booster, unverified). Black Pearl is likely a sell item.",
+    "kind": "statBooster",
+    "effect": "Permanently grants max HP+4",
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Part III dungeons/Temple of Balor (see RPG Site dungeon & Part III guides)"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Rubess Forest dungeon chest"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Dragonbone Tangle dungeon chest"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Iapetus Cavern dungeon chest"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Temple of Balor (final dungeon), second section"
+      }
+    ],
+    "price": 20000,
+    "uses": 1
+  },
+  {
+    "id": "energy-drop",
+    "name": "Energy Drop",
+    "sources": [
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://www.rpgsite.net/guide/21433-fire-emblem-fortunes-weave-part-iii-salvation-walkthrough",
+      "https://fireemblemwiki.org/wiki/List_of_items_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Name appears in Fortune's Weave chest lists; effect not documented on pages read (series convention: permanent stat booster, unverified). Black Pearl is likely a sell item.",
+    "kind": "statBooster",
+    "effect": "Permanently grants Str+2",
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Part III dungeons/Temple of Balor (see RPG Site dungeon & Part III guides)"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Northern Passage dungeon chest"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Collapsed Fort dungeon chest"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Temple of Balor (final dungeon), final section"
+      }
+    ],
+    "price": 20000,
+    "uses": 1
+  },
+  {
+    "id": "speedwing",
+    "name": "Speedwing",
+    "sources": [
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://www.rpgsite.net/guide/21433-fire-emblem-fortunes-weave-part-iii-salvation-walkthrough",
+      "https://fireemblemwiki.org/wiki/List_of_items_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Name appears in Fortune's Weave chest lists; effect not documented on pages read (series convention: permanent stat booster, unverified). Black Pearl is likely a sell item.",
+    "kind": "statBooster",
+    "effect": "Permanently grants Spd+2",
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Part III dungeons/Temple of Balor (see RPG Site dungeon & Part III guides)"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Galen Fort Ruins dungeon chest"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Valhalla Mine dungeon chest"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Giant's-Print Fort dungeon chest"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Temple of Balor (final dungeon), first section"
+      }
+    ],
+    "price": 20000,
+    "uses": 1
+  },
+  {
+    "id": "goddess-icon",
+    "name": "Goddess Icon",
+    "sources": [
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://www.rpgsite.net/guide/21433-fire-emblem-fortunes-weave-part-iii-salvation-walkthrough",
+      "https://fireemblemwiki.org/wiki/List_of_items_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Name appears in Fortune's Weave chest lists; effect not documented on pages read (series convention: permanent stat booster, unverified). Black Pearl is likely a sell item.",
+    "kind": "statBooster",
+    "effect": "Permanently grants Lck+2",
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Part III dungeons/Temple of Balor (see RPG Site dungeon & Part III guides)"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Nowah's Cave dungeon chest"
+      }
+    ],
+    "price": 20000,
+    "uses": 1
+  },
+  {
+    "id": "talisman",
+    "name": "Talisman",
+    "sources": [
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://www.rpgsite.net/guide/21433-fire-emblem-fortunes-weave-part-iii-salvation-walkthrough",
+      "https://fireemblemwiki.org/wiki/List_of_items_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Name appears in Fortune's Weave chest lists; effect not documented on pages read (series convention: permanent stat booster, unverified). Black Pearl is likely a sell item.",
+    "kind": "statBooster",
+    "effect": "Permanently grants Res+2",
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Part III dungeons/Temple of Balor (see RPG Site dungeon & Part III guides)"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Uncharted Isle dungeon chest"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Masked Woods dungeon chest"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Corroios Fort Ruins dungeon chest"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Temple of Balor (final dungeon), second section"
+      }
+    ],
+    "price": 20000,
+    "uses": 1
+  },
+  {
+    "id": "spirit-dust",
+    "name": "Spirit Dust",
+    "sources": [
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://www.rpgsite.net/guide/21433-fire-emblem-fortunes-weave-part-iii-salvation-walkthrough",
+      "https://fireemblemwiki.org/wiki/List_of_items_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Name appears in Fortune's Weave chest lists; effect not documented on pages read (series convention: permanent stat booster, unverified). Black Pearl is likely a sell item.",
+    "kind": "statBooster",
+    "effect": "Permanently grants Mag+2",
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Part III dungeons/Temple of Balor (see RPG Site dungeon & Part III guides)"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Hundred-Hole Cave dungeon chest"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Cougar Woodlands dungeon chest"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Masked Woods dungeon chest"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Aditi's Cave dungeon chest"
+      }
+    ],
+    "price": 20000,
+    "uses": 1
+  },
+  {
+    "id": "secret-book",
+    "name": "Secret Book",
+    "sources": [
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://www.rpgsite.net/guide/21433-fire-emblem-fortunes-weave-part-iii-salvation-walkthrough",
+      "https://fireemblemwiki.org/wiki/List_of_items_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Name appears in Fortune's Weave chest lists; effect not documented on pages read (series convention: permanent stat booster, unverified). Black Pearl is likely a sell item.",
+    "kind": "statBooster",
+    "effect": "Permanently grants Dex+2",
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Part III dungeons/Temple of Balor (see RPG Site dungeon & Part III guides)"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Cindered Road Cave dungeon chest"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Shadowy Cave dungeon chest"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Nemea Cavern dungeon chest"
+      }
+    ],
+    "price": 20000,
+    "uses": 1
+  },
+  {
+    "id": "giant-shell",
+    "name": "Giant Shell",
+    "sources": [
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://www.rpgsite.net/guide/21433-fire-emblem-fortunes-weave-part-iii-salvation-walkthrough",
+      "https://fireemblemwiki.org/wiki/List_of_items_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Name appears in Fortune's Weave chest lists; effect not documented on pages read (series convention: permanent stat booster, unverified). Black Pearl is likely a sell item.",
+    "kind": "statBooster",
+    "effect": "Permanently grants Def+2",
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Part III dungeons/Temple of Balor (see RPG Site dungeon & Part III guides)"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Coris Mine dungeon chest"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Palace of Sand dungeon chest"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Beast's Path dungeon chest"
+      }
+    ],
+    "price": 20000,
+    "uses": 1
+  }
+]

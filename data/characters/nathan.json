@@ -1,0 +1,136 @@
+{
+  "id": "nathan",
+  "name": "Nathan",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Nathan",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/nathan/",
+    "https://fortunesweave.co.uk/characters/nathan",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "spoiler": {
+    "part": 2
+  },
+  "notes": null,
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Post Heroic Games Recruits",
+  "routes": [],
+  "recruitment": null,
+  "laterRecruitment": {
+    "part": 2,
+    "text": "Part II: War, Chapter 3 - Recruit Creek first, then have Creek land the killing blow on Nathan."
+  },
+  "startingClass": "bardinger",
+  "startingClassName": "Bardinger",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 55,
+    "str": 60,
+    "mag": 15,
+    "spd": 25,
+    "dex": 60,
+    "def": 45,
+    "res": 15,
+    "lck": 25,
+    "cha": 30
+  },
+  "skills": {
+    "strengths": [
+      "heavyArmor",
+      "riding",
+      "spears"
+    ],
+    "weaknesses": [],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Headlong Rush",
+    "effect": "If unit attacks first, grants AS+3, Hit+10 during combat"
+  },
+  "likes": [
+    "loyalty",
+    "martial arts training",
+    "the red armor bestowed by the King of Arago"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/a/a8/FEFW_Nathan_portrait.png",
+    "file": "FEFW_Nathan_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Joins outside the Part I recruitment table",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "B",
+        "spell": "bolganone",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      },
+      {
+        "rank": "A",
+        "spell": "thoron",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "A",
+        "spell": "warp",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ]
+  },
+  "birthday": "5/20",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "advanced": [
+        "bardinger"
+      ],
+      "master": [
+        "great-knight"
+      ],
+      "divine": [
+        "the-cavalier"
+      ]
+    }
+  },
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "knightly-senses",
+    "attack-formation",
+    "narrow-defense",
+    "spears-lv-2",
+    "spearblock"
+  ]
+}

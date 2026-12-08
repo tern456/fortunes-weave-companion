@@ -1,0 +1,77 @@
+[
+  {
+    "id": "collapsing-curse",
+    "name": "Collapsing Curse",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "talimun",
+    "blazeCost": 1,
+    "requiredGauge": null,
+    "range": "0-10",
+    "effect": "Inflicts Numb (halves Hit) on foes for 1 combat or 1 turn.",
+    "unlock": "Default"
+  },
+  {
+    "id": "slowing-curse",
+    "name": "Slowing Curse",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "talimun",
+    "blazeCost": 1,
+    "requiredGauge": null,
+    "range": "0-10",
+    "effect": "Inflicts Slow (halves AS) on foes for 1 combat or 1 turn.",
+    "unlock": "Default"
+  },
+  {
+    "id": "unlucky-curse",
+    "name": "Unlucky Curse",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "talimun",
+    "blazeCost": 1,
+    "requiredGauge": null,
+    "range": "0-10",
+    "effect": "Inflicts Jinx (halves Lck) on foes for 1 combat or 1 turn.",
+    "unlock": "Default"
+  },
+  {
+    "id": "str-mag-curse",
+    "name": "Str/Mag Curse",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "talimun",
+    "blazeCost": 1,
+    "requiredGauge": null,
+    "range": "0-10",
+    "effect": "Inflicts Str/Mag Shift (swaps Str and Mag) on foes for 1 combat or 1 turn.",
+    "unlock": "Default"
+  },
+  {
+    "id": "def-res-curse",
+    "name": "Def/Res Curse",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "talimun",
+    "blazeCost": 1,
+    "requiredGauge": null,
+    "range": "0-10",
+    "effect": "Inflicts Def/Res Shift (swaps Def and Res) on foes for 1 combat or 1 turn.",
+    "unlock": "Default"
+  }
+]

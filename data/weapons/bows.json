@@ -1,0 +1,555 @@
+[
+  {
+    "id": "wooden-bow",
+    "name": "Wooden Bow",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://nightlygamingbinge.com/fire-emblem-fortunes-weave-shop-items-guide/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620255"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Game8 lists Wt 4. FE Wiki matches the values shown.",
+    "type": "bows",
+    "rank": "E",
+    "might": 2,
+    "hit": 75,
+    "crit": 0,
+    "weight": 2,
+    "range": "2",
+    "uses": 10,
+    "price": 300,
+    "curse": null,
+    "effects": [
+      "Effective+ vs flying"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Yaaman (Amalthea) Armory x5"
+      },
+      {
+        "type": "shop",
+        "where": "Orens (Idyia) Armory x5"
+      }
+    ]
+  },
+  {
+    "id": "bronze-bow",
+    "name": "Bronze Bow",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://nightlygamingbinge.com/fire-emblem-fortunes-weave-shop-items-guide/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "bows",
+    "rank": "E",
+    "might": 4,
+    "hit": 75,
+    "crit": 0,
+    "weight": 6,
+    "range": "2",
+    "uses": 15,
+    "price": 500,
+    "curse": null,
+    "effects": [
+      "Effective+ vs flying"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Yaaman (Amalthea) Armory x3"
+      },
+      {
+        "type": "shop",
+        "where": "Orens (Idyia) Armory x3"
+      }
+    ]
+  },
+  {
+    "id": "iron-bow",
+    "name": "Iron Bow",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://nightlygamingbinge.com/fire-emblem-fortunes-weave-shop-items-guide/",
+      "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620255"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Game8 lists Wt 7. FE Wiki matches the values shown.",
+    "type": "bows",
+    "rank": "D",
+    "might": 9,
+    "hit": 75,
+    "crit": 0,
+    "weight": 6,
+    "range": "2",
+    "uses": 20,
+    "price": 1500,
+    "curse": null,
+    "effects": [
+      "Effective+ vs flying"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Orens (Idyia) Armory x2"
+      },
+      {
+        "type": "shop",
+        "where": "Breston (Pasithea) Armory"
+      },
+      {
+        "type": "exchange",
+        "where": "Dagsion Vandhal Trading Co.: Caltrop Flower x6"
+      }
+    ]
+  },
+  {
+    "id": "da-mina-bow",
+    "name": "Da Mina Bow",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-ledas-path-walkthrough",
+      "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "bows",
+    "rank": "C",
+    "might": 12,
+    "hit": 70,
+    "crit": 0,
+    "weight": 6,
+    "range": "2",
+    "uses": 25,
+    "price": 4000,
+    "curse": null,
+    "effects": [
+      "+10 hit when using a combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Shops from Ch.9 (Leda's Path)"
+      },
+      {
+        "type": "other",
+        "where": "Vandhal Trading Co. Valley of Black Wings (Ninokka x1, Caltrop Flower x20)"
+      }
+    ]
+  },
+  {
+    "id": "silver-bow",
+    "name": "Silver Bow",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "bows",
+    "rank": "B",
+    "might": 18,
+    "hit": 75,
+    "crit": 0,
+    "weight": 5,
+    "range": "2",
+    "uses": 20,
+    "price": 10000,
+    "curse": null,
+    "effects": [
+      "Effective+ vs flying"
+    ],
+    "prf": null,
+    "obtain": []
+  },
+  {
+    "id": "hunters-bow",
+    "name": "Hunter's Bow",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "bows",
+    "rank": "D",
+    "might": 6,
+    "hit": 70,
+    "crit": 0,
+    "weight": 7,
+    "range": "2",
+    "uses": 20,
+    "price": null,
+    "curse": null,
+    "effects": [
+      "Effective+ vs flying",
+      "Effective vs beasts"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Galen Fort Ruins (Part I)"
+      },
+      {
+        "type": "chest",
+        "where": "Aditi's Cave (Part III, +3)"
+      }
+    ]
+  },
+  {
+    "id": "longbow",
+    "name": "Longbow",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://fortunesweave.co.uk/missables",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "bows",
+    "rank": "C",
+    "might": 12,
+    "hit": 60,
+    "crit": 0,
+    "weight": 13,
+    "range": "2",
+    "uses": 20,
+    "price": 2000,
+    "curse": null,
+    "effects": [
+      "Grants Deadeye combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "drop",
+        "where": "Part II Ch.5 (Dietrich), Golem (+1)"
+      },
+      {
+        "type": "chest",
+        "where": "Cave Behind the Falls (Part III, +3)"
+      }
+    ]
+  },
+  {
+    "id": "mini-bow",
+    "name": "Mini Bow",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune%27s_Weave",
+      "https://serenesforest.net/fortunes-weave/weapons-items/bows/",
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-ledas-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "bows",
+    "rank": "D",
+    "might": 5,
+    "hit": 75,
+    "crit": 0,
+    "weight": 5,
+    "range": "1-2",
+    "uses": 20,
+    "price": 900,
+    "curse": null,
+    "effects": [
+      "Effective+ vs flying"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Part I Leda's Path Ch.2 Battle at Coris Mine: chest (an archer near it drops a chest key); open before defeating Balboa"
+      }
+    ]
+  },
+  {
+    "id": "horsekiller-bow",
+    "name": "Horsekiller Bow",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://fortunesweave.co.uk/missables",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "bows",
+    "rank": "C",
+    "might": 10,
+    "hit": 70,
+    "crit": 0,
+    "weight": 8,
+    "range": "2",
+    "uses": 20,
+    "price": 3000,
+    "curse": null,
+    "effects": [
+      "Effective+ vs flying",
+      "Effective vs cavalry"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "drop",
+        "where": "Part II Ch.2 (Dietrich), west Ranger, Turn 8 deadline (+1)"
+      },
+      {
+        "type": "chest",
+        "where": "Corroios Fort Ruins (Part III, +2)"
+      }
+    ]
+  },
+  {
+    "id": "war-bow",
+    "name": "War Bow",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "bows",
+    "rank": "C",
+    "might": 14,
+    "hit": 50,
+    "crit": 0,
+    "weight": 14,
+    "range": "2",
+    "uses": 25,
+    "price": 4000,
+    "curse": null,
+    "effects": [
+      "Effective+ vs flying"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Sand-Shadow Fort (Part III, +3)"
+      }
+    ]
+  },
+  {
+    "id": "tempest-bow",
+    "name": "Tempest Bow",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://nightlygamingbinge.com/fire-emblem-fortunes-weave-shop-items-guide/",
+      "https://www.rpgsite.net/guide/21392-fire-emblem-fortunes-weave-part-1-subquest-guide-how-subquests-work-where-to-find"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "bows",
+    "rank": "C",
+    "might": 9,
+    "hit": 80,
+    "crit": 0,
+    "weight": 5,
+    "range": "2",
+    "uses": 20,
+    "price": 4000,
+    "curse": null,
+    "effects": [
+      "Effective+ vs flying",
+      "Avo+10"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Orens (Idyia) Armory"
+      },
+      {
+        "type": "quest",
+        "where": "Part I Ch.7 subquest 'Rare Stone Hunting' (Cougar Woodlands): deliver Ouranotite x3"
+      }
+    ]
+  },
+  {
+    "id": "venin-bow",
+    "name": "Venin Bow",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/venin-bow/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "bows",
+    "rank": "D",
+    "might": 3,
+    "hit": 75,
+    "crit": 0,
+    "weight": 4,
+    "range": "2",
+    "uses": 20,
+    "price": 2800,
+    "curse": null,
+    "effects": [
+      "Effective+ vs flying"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Masked Woods (Part I)"
+      }
+    ]
+  },
+  {
+    "id": "azagas-bow",
+    "name": "Azaga's Bow",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "bows",
+    "rank": "A",
+    "might": 10,
+    "hit": 65,
+    "crit": 0,
+    "weight": 10,
+    "range": "2",
+    "uses": 20,
+    "price": 50,
+    "curse": 2,
+    "effects": [
+      "Grants Calamitous Shot combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Valhalla Mine (Part I)"
+      }
+    ]
+  },
+  {
+    "id": "idahs-bow",
+    "name": "Idah's Bow",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "bows",
+    "rank": "B",
+    "might": 18,
+    "hit": 80,
+    "crit": 0,
+    "weight": 8,
+    "range": "2",
+    "uses": 20,
+    "price": null,
+    "curse": null,
+    "effects": [],
+    "prf": null,
+    "obtain": []
+  },
+  {
+    "id": "kallas-bow",
+    "name": "Kalla's Bow",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-ledas-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "bows",
+    "rank": "A",
+    "might": 13,
+    "hit": 70,
+    "crit": 0,
+    "weight": 6,
+    "range": "2",
+    "uses": 30,
+    "price": null,
+    "curse": null,
+    "effects": [
+      "Effective+ vs flying"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "quest",
+        "where": "Leda's Path Ch.10 Trial Battle reward"
+      }
+    ]
+  },
+  {
+    "id": "hedaggs-bow",
+    "name": "Hedagg's Bow",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "bows",
+    "rank": null,
+    "might": null,
+    "hit": null,
+    "crit": null,
+    "weight": null,
+    "range": null,
+    "uses": null,
+    "price": null,
+    "curse": null,
+    "effects": [
+      "Effective+ vs flying"
+    ],
+    "prf": null,
+    "obtain": []
+  },
+  {
+    "id": "hedaggs-dark-bow",
+    "name": "Hedagg's Dark Bow",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://serenesforest.net/fortunes-weave/weapons-items/bows/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likely enemy-only 'dark' variant (inferred from name/curse; not confirmed).",
+    "note": "Serenes Forest: '(Curse: 1, enemy only?)' - tentative",
+    "type": "bows",
+    "rank": "A",
+    "might": 7,
+    "hit": null,
+    "crit": 0,
+    "weight": null,
+    "range": "1-2",
+    "uses": 30,
+    "price": null,
+    "curse": 1,
+    "effects": [
+      "Grants Lightning Star combat art"
+    ],
+    "prf": null,
+    "obtain": [],
+    "enemyOnly": true
+  }
+]

@@ -1,0 +1,287 @@
+{
+  "id": "mu",
+  "name": "Mu",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Mu",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/mu/",
+    "https://fortunesweave.co.uk/characters/mu",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": "Daughter of Mikaela. Growths listed twice by Serenes Forest: base and with Signs of Growth (hp50 str50 mag25 spd50 dex50 def40 res30 lck30 cha40).",
+  "gender": "female",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Rose Tempest",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 3,
+      "renown": 9,
+      "note": "Give 3 Glirmosa"
+    },
+    "dietrich": {
+      "supportLevel": 3,
+      "renown": 7,
+      "note": "Give 3 Glirmosa"
+    },
+    "theodora": {
+      "supportLevel": 3,
+      "renown": 9,
+      "note": "Give 3 Glirmosa"
+    },
+    "leda": {
+      "auto": true
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "commoner",
+  "startingClassName": "Commoner",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 30,
+    "str": 30,
+    "mag": 5,
+    "spd": 30,
+    "dex": 30,
+    "def": 20,
+    "res": 10,
+    "lck": 10,
+    "cha": 20
+  },
+  "skills": {
+    "strengths": [
+      "axes",
+      "gauntlets",
+      "whiteMagic",
+      "swords"
+    ],
+    "weaknesses": [],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Signs of Growth",
+    "effect": "When unit levels up, gains enhanced basic stat growth"
+  },
+  "likes": [
+    "Father",
+    "mother",
+    "sweet confections"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/9/98/FEFW_Mu_portrait.png",
+    "file": "FEFW_Mu_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": true
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "wind",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "fire",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "cutting-gale",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "bolganone",
+        "status": "unverified"
+      },
+      {
+        "rank": "S",
+        "spell": "excalibur",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "nosferatu",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "regenera",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "warp",
+        "status": "unverified"
+      },
+      {
+        "rank": "S",
+        "spell": "aura",
+        "status": "unverified"
+      }
+    ],
+    "gauntlets": [
+      {
+        "rank": "D",
+        "art": "deal-death",
+        "status": "unverified"
+      },
+      {
+        "rank": "D",
+        "art": "mighty-fist",
+        "status": "verified"
+      },
+      {
+        "rank": "C",
+        "art": "feint",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "art": "battle-rush",
+        "status": "verified"
+      }
+    ],
+    "axes": [
+      {
+        "rank": "D",
+        "art": "spike",
+        "status": "verified"
+      },
+      {
+        "rank": "C",
+        "art": "enrage",
+        "status": "verified"
+      },
+      {
+        "rank": "B",
+        "art": "riot",
+        "status": "verified"
+      },
+      {
+        "rank": "B",
+        "art": "power-spike",
+        "status": "verified"
+      }
+    ],
+    "spears": [
+      {
+        "rank": "D",
+        "art": "tempest-spear",
+        "status": "verified"
+      }
+    ],
+    "swords": [
+      {
+        "rank": "D",
+        "art": "wrath-strike",
+        "status": "verified"
+      },
+      {
+        "rank": "C",
+        "art": "shadow-gambit",
+        "status": "verified"
+      },
+      {
+        "rank": "B",
+        "art": "gale-blow",
+        "status": "verified"
+      },
+      {
+        "rank": "A",
+        "art": "twin-blades",
+        "status": "verified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Warrior's Blood",
+      "level": 20,
+      "effect": "Grants stat increase based on equipped weapon type."
+    },
+    {
+      "name": "Warrior's Blood+",
+      "level": 35,
+      "effect": "Grants a large stat increase based on equipped weapon type."
+    }
+  ],
+  "birthday": "6/25",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "gladiator"
+      ],
+      "specialty": [
+        "brigand"
+      ],
+      "advanced": [
+        "warrior"
+      ],
+      "master": [
+        "battlemaster"
+      ],
+      "divine": [
+        "the-eternal"
+      ]
+    }
+  },
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "white-magic-lv-1",
+    "dodge",
+    "axes-lv-1",
+    "swords-lv-1",
+    "evasion",
+    "spears-lv-1",
+    "fists-lv-2",
+    "distraction",
+    "dodge-plus",
+    "fistfaire"
+  ]
+}

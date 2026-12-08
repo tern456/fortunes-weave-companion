@@ -1,0 +1,150 @@
+{
+  "id": "troy",
+  "name": "Troy",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Troy",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/troy/",
+    "https://fortunesweave.co.uk/characters/troy",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "female",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Promised One's Army",
+  "routes": [],
+  "recruitment": null,
+  "laterRecruitment": {
+    "part": 3,
+    "text": "Prologue / Part III - joins automatically (Prologue: Descent Chapter 2, upon reaching Alcineus Span)."
+  },
+  "startingClass": "war-monk",
+  "startingClassName": "War Monk",
+  "startingLevel": 40,
+  "baseStats": {
+    "hp": 57,
+    "str": 33,
+    "mag": 32,
+    "spd": 38,
+    "dex": 30,
+    "def": 25,
+    "res": 32,
+    "lck": 24,
+    "cha": 21,
+    "bld": 5
+  },
+  "growths": {
+    "hp": 40,
+    "str": 45,
+    "mag": 45,
+    "spd": 50,
+    "dex": 40,
+    "def": 30,
+    "res": 30,
+    "lck": 30,
+    "cha": 30
+  },
+  "skills": {
+    "strengths": [
+      "gauntlets",
+      "whiteMagic",
+      "blackMagic"
+    ],
+    "weaknesses": [],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Yun Shou",
+    "effect": "When equipped with gauntlets, grants Hit+10"
+  },
+  "likes": [
+    "her companions",
+    "abundant nature",
+    "maintaining weaponry"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/4/4e/FEFW_Troy_portrait.png",
+    "file": "FEFW_Troy_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Joins outside the Part I recruitment table",
+  "conflicts": null,
+  "learnset": {
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ],
+        "note": "Game8 lists rank A."
+      },
+      {
+        "rank": "C",
+        "spell": "physic",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ],
+        "note": "Game8 lists rank A."
+      },
+      {
+        "rank": "B",
+        "spell": "restore",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ],
+        "note": "Game8 lists rank A."
+      }
+    ],
+    "gauntlets": [
+      {
+        "rank": null,
+        "art": "mighty-fist",
+        "status": "verified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Modified Weapon+",
+      "level": 60,
+      "effect": "When equipped with Zerberus, attacks are effective+ vs. flying."
+    }
+  ],
+  "birthday": "11/6",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "master": [
+        "war-monk"
+      ],
+      "divine": [
+        "the-godhand"
+      ]
+    }
+  },
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "white-magic-lv-5",
+    "fists-lv-5",
+    "steady-shot"
+  ]
+}

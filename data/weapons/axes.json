@@ -1,0 +1,738 @@
+[
+  {
+    "id": "wooden-axe",
+    "name": "Wooden Axe",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://nightlygamingbinge.com/fire-emblem-fortunes-weave-shop-items-guide/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "axes",
+    "rank": "E",
+    "might": 5,
+    "hit": 70,
+    "crit": 0,
+    "weight": 7,
+    "range": "1",
+    "uses": 15,
+    "price": 300,
+    "curse": null,
+    "effects": [],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Twalinn (Lambath) Armory x5"
+      },
+      {
+        "type": "shop",
+        "where": "Benetnasch (Ogmios) Armory x5"
+      }
+    ]
+  },
+  {
+    "id": "bronze-axe",
+    "name": "Bronze Axe",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://nightlygamingbinge.com/fire-emblem-fortunes-weave-shop-items-guide/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "axes",
+    "rank": "E",
+    "might": 7,
+    "hit": 70,
+    "crit": 0,
+    "weight": 9,
+    "range": "1",
+    "uses": 20,
+    "price": 500,
+    "curse": null,
+    "effects": [],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Raivo Port (Melias) Armory x3"
+      },
+      {
+        "type": "shop",
+        "where": "Alecto (Saveilon) Armory x3"
+      },
+      {
+        "type": "shop",
+        "where": "Megaira (Saveilon) Armory x3"
+      },
+      {
+        "type": "shop",
+        "where": "Mahon Castle Town (Soldius) Armory x3"
+      },
+      {
+        "type": "shop",
+        "where": "Grand Aragon (Thaleia) Armory x5"
+      }
+    ]
+  },
+  {
+    "id": "iron-axe",
+    "name": "Iron Axe",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://nightlygamingbinge.com/fire-emblem-fortunes-weave-shop-items-guide/",
+      "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/",
+      "https://www.rpgsite.net/guide/21392-fire-emblem-fortunes-weave-part-1-subquest-guide-how-subquests-work-where-to-find"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "axes",
+    "rank": "D",
+    "might": 13,
+    "hit": 65,
+    "crit": 0,
+    "weight": 10,
+    "range": "1",
+    "uses": 25,
+    "price": 1500,
+    "curse": null,
+    "effects": [],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Raivo Port (Melias) Armory"
+      },
+      {
+        "type": "shop",
+        "where": "Breston (Pasithea) Armory"
+      },
+      {
+        "type": "shop",
+        "where": "Alecto (Saveilon) Armory"
+      },
+      {
+        "type": "shop",
+        "where": "Megaira (Saveilon) Armory x2"
+      },
+      {
+        "type": "shop",
+        "where": "Mahon Castle Town (Soldius) Armory"
+      },
+      {
+        "type": "shop",
+        "where": "Grand Aragon (Thaleia) Armory x2"
+      },
+      {
+        "type": "exchange",
+        "where": "Dagsion Vandhal Trading Co.: Bakul x6"
+      },
+      {
+        "type": "quest",
+        "where": "Part I Ch.7 subquest 'A Sword of Deadly Renown' (Regia): deliver a Killing Edge"
+      }
+    ]
+  },
+  {
+    "id": "da-mina-axe",
+    "name": "Da Mina Axe",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-ledas-path-walkthrough",
+      "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "axes",
+    "rank": "C",
+    "might": 16,
+    "hit": 65,
+    "crit": 0,
+    "weight": 10,
+    "range": "1",
+    "uses": 30,
+    "price": 4000,
+    "curse": null,
+    "effects": [
+      "+10 hit when using a combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Shops from Ch.9 (Leda's Path)"
+      },
+      {
+        "type": "other",
+        "where": "Vandhal Trading Co. Alecto (Oda Monja x3, Cadam x20)"
+      }
+    ]
+  },
+  {
+    "id": "silver-axe",
+    "name": "Silver Axe",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "axes",
+    "rank": "B",
+    "might": 23,
+    "hit": 70,
+    "crit": 0,
+    "weight": 9,
+    "range": "1",
+    "uses": 25,
+    "price": 10000,
+    "curse": null,
+    "effects": [],
+    "prf": null,
+    "obtain": []
+  },
+  {
+    "id": "hand-axe",
+    "name": "Hand Axe",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-ledas-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "axes",
+    "rank": "D",
+    "might": 5,
+    "hit": 65,
+    "crit": 0,
+    "weight": 10,
+    "range": "1-2",
+    "uses": 25,
+    "price": 1500,
+    "curse": null,
+    "effects": [],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Shop from Ch.5 (Leda) / Ch.8 (Theodora)"
+      }
+    ]
+  },
+  {
+    "id": "short-axe",
+    "name": "Short Axe",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-ledas-path-walkthrough",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "axes",
+    "rank": "C",
+    "might": 9,
+    "hit": 60,
+    "crit": 0,
+    "weight": 12,
+    "range": "1-2",
+    "uses": 25,
+    "price": 3000,
+    "curse": null,
+    "effects": [],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Shop from Ch.9 (Leda's Path)"
+      },
+      {
+        "type": "chest",
+        "where": "Enno Isle (Part I)"
+      }
+    ]
+  },
+  {
+    "id": "sagaris",
+    "name": "Sagaris",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "axes",
+    "rank": "B",
+    "might": 15,
+    "hit": 55,
+    "crit": 0,
+    "weight": 14,
+    "range": "1-2",
+    "uses": 30,
+    "price": 12000,
+    "curse": null,
+    "effects": [],
+    "prf": null,
+    "obtain": []
+  },
+  {
+    "id": "smashing-axe",
+    "name": "Smashing Axe",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://nightlygamingbinge.com/fire-emblem-fortunes-weave-shop-items-guide/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "axes",
+    "rank": "C",
+    "might": 14,
+    "hit": 65,
+    "crit": 0,
+    "weight": 10,
+    "range": "1",
+    "uses": 25,
+    "price": 3000,
+    "curse": null,
+    "effects": [
+      "Grants Pulverize combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Mahon Castle Town (Soldius) Armory"
+      }
+    ]
+  },
+  {
+    "id": "shielding-axe",
+    "name": "Shielding Axe",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://nightlygamingbinge.com/fire-emblem-fortunes-weave-shop-items-guide/",
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune%27s_Weave",
+      "https://serenesforest.net/fortunes-weave/weapons-items/axes/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "axes",
+    "rank": "C",
+    "might": 13,
+    "hit": 65,
+    "crit": 0,
+    "weight": 12,
+    "range": "1",
+    "uses": 25,
+    "price": 3000,
+    "curse": null,
+    "effects": [
+      "Prt+6 during combat if foe attacks first"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Megaira (Saveilon) Armory"
+      }
+    ]
+  },
+  {
+    "id": "you-sou-fu",
+    "name": "You Sou Fu",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://serenesforest.net/fortunes-weave/weapons-items/axes/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "axes",
+    "rank": "D",
+    "might": 4,
+    "hit": 75,
+    "crit": 0,
+    "weight": 8,
+    "range": "1-2",
+    "uses": 20,
+    "price": 4000,
+    "curse": null,
+    "effects": [],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Rubess Forest (Part III, +2)"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Rubess Forest dungeon: You Sou Fu +2"
+      }
+    ],
+    "secondaryRank": "Sword D"
+  },
+  {
+    "id": "bardiche",
+    "name": "Bardiche",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://nightlygamingbinge.com/fire-emblem-fortunes-weave-shop-items-guide/",
+      "https://serenesforest.net/fortunes-weave/weapons-items/axes/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "axes",
+    "rank": "D",
+    "might": 13,
+    "hit": 65,
+    "crit": 0,
+    "weight": 9,
+    "range": "1",
+    "uses": 20,
+    "price": 3000,
+    "curse": null,
+    "effects": [],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Benetnasch (Ogmios) Armory"
+      }
+    ],
+    "secondaryRank": "Spear D"
+  },
+  {
+    "id": "hammer",
+    "name": "Hammer",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-ledas-path-walkthrough",
+      "https://fortunesweave.co.uk/missables",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "axes",
+    "rank": "D",
+    "might": 14,
+    "hit": 60,
+    "crit": 0,
+    "weight": 20,
+    "range": "1",
+    "uses": 30,
+    "price": 3000,
+    "curse": null,
+    "effects": [
+      "Effective+ vs armored"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Leda Ch.6: available at Grand Aragon (Thalia region)"
+      },
+      {
+        "type": "drop",
+        "where": "Part II Ch.1 (Dietrich), western Enemy Warrior (+1)"
+      },
+      {
+        "type": "chest",
+        "where": "Nemea Cavern (Part I)"
+      }
+    ]
+  },
+  {
+    "id": "mace",
+    "name": "Mace",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/mace/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "axes",
+    "rank": "E",
+    "might": 3,
+    "hit": 90,
+    "crit": 0,
+    "weight": 5,
+    "range": "1",
+    "uses": 20,
+    "price": null,
+    "curse": null,
+    "effects": [
+      "Grants a combat art (unnamed on wiki)"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Tobarin village shop, Part III (map position unconfirmed per source)"
+      }
+    ]
+  },
+  {
+    "id": "velheit",
+    "name": "Velheit",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "axes",
+    "rank": "A",
+    "might": 13,
+    "hit": 95,
+    "crit": 0,
+    "weight": 5,
+    "range": "1",
+    "uses": 25,
+    "price": 50,
+    "curse": 1,
+    "effects": [
+      "Grants Stromstep combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Stoppered Shrine (Part I)"
+      }
+    ]
+  },
+  {
+    "id": "gundogya",
+    "name": "Gundogya",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620255"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Game8 lists Mt 5, Wt 5, range 1-2. FE Wiki matches the values shown.",
+    "type": "axes",
+    "rank": "A",
+    "might": 16,
+    "hit": 75,
+    "crit": 0,
+    "weight": 12,
+    "range": "1",
+    "uses": 25,
+    "price": 50,
+    "curse": 1,
+    "effects": [
+      "Grants Magecleaver combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Sand-Shadow Fort (Part I)"
+      }
+    ]
+  },
+  {
+    "id": "zalmoxis",
+    "name": "Zalmoxis",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune%27s_Weave",
+      "https://serenesforest.net/fortunes-weave/weapons-items/axes/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "axes",
+    "rank": "E",
+    "might": 18,
+    "hit": 80,
+    "crit": 0,
+    "weight": 10,
+    "range": "1",
+    "uses": 30,
+    "price": null,
+    "curse": null,
+    "effects": [],
+    "prf": null,
+    "obtain": []
+  },
+  {
+    "id": "dagdas-club",
+    "name": "Dagda's Club",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "axes",
+    "rank": "A",
+    "might": 36,
+    "hit": 5,
+    "crit": 0,
+    "weight": 25,
+    "range": "1",
+    "uses": 35,
+    "price": null,
+    "curse": null,
+    "effects": [
+      "Grants Godly Strike combat art",
+      "removes other combat arts"
+    ],
+    "prf": null,
+    "obtain": []
+  },
+  {
+    "id": "crednas-mallet",
+    "name": "Credna's Mallet",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21433-fire-emblem-fortunes-weave-part-iii-salvation-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "axes",
+    "rank": "A",
+    "might": 25,
+    "hit": 70,
+    "crit": 0,
+    "weight": 14,
+    "range": "1",
+    "uses": 30,
+    "price": null,
+    "curse": null,
+    "effects": [],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "quest",
+        "where": "Part III: Credna's Request trial reward"
+      }
+    ]
+  },
+  {
+    "id": "dagdas-dark-club",
+    "name": "Dagda's Dark Club",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likely enemy-only 'dark' variant (inferred from name/curse; not confirmed).",
+    "type": "axes",
+    "rank": "A",
+    "might": 36,
+    "hit": 5,
+    "crit": 0,
+    "weight": 25,
+    "range": "1",
+    "uses": 35,
+    "price": null,
+    "curse": 1,
+    "effects": [
+      "Grants Godly Strike combat art"
+    ],
+    "prf": null,
+    "obtain": []
+  },
+  {
+    "id": "dark-bloodaxe",
+    "name": "Dark Bloodaxe",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://serenesforest.net/fortunes-weave/weapons-items/axes/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likely enemy-only 'dark' variant (inferred from name/curse; not confirmed).",
+    "note": "Serenes Forest: '(Curse: 1, enemy only?)' - tentative",
+    "type": "axes",
+    "rank": "E",
+    "might": 18,
+    "hit": null,
+    "crit": 0,
+    "weight": 10,
+    "range": "1",
+    "uses": 30,
+    "price": null,
+    "curse": 1,
+    "effects": [
+      "Grants Domination combat art"
+    ],
+    "prf": null,
+    "obtain": [],
+    "enemyOnly": true
+  },
+  {
+    "id": "dark-whirling-claw",
+    "name": "Dark Whirling Claw",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://serenesforest.net/fortunes-weave/weapons-items/axes/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likely enemy-only 'dark' variant (inferred from name/curse; not confirmed).",
+    "note": "Serenes Forest: '(Curse: 1, enemy only?)' - tentative",
+    "type": "axes",
+    "rank": "E",
+    "might": 10,
+    "hit": null,
+    "crit": 0,
+    "weight": null,
+    "range": "1-2",
+    "uses": 25,
+    "price": null,
+    "curse": 1,
+    "effects": [
+      "Grants Rotation combat art"
+    ],
+    "prf": null,
+    "obtain": [],
+    "enemyOnly": true
+  },
+  {
+    "id": "darkdondebok",
+    "name": "DarkDondebok",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://serenesforest.net/fortunes-weave/weapons-items/gauntlets/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likely enemy-only 'dark' variant (inferred from name/curse; not confirmed).",
+    "note": "Serenes Forest lists it as gauntlets 'Dark Dondebok': '(Curse: 1, enemy only?)' - tentative",
+    "type": "axes",
+    "rank": "A",
+    "might": 20,
+    "hit": null,
+    "crit": 0,
+    "weight": null,
+    "range": "1",
+    "uses": 30,
+    "price": null,
+    "curse": 1,
+    "effects": [
+      "Grants Flame Drill combat art"
+    ],
+    "prf": null,
+    "obtain": [],
+    "enemyOnly": true
+  }
+]

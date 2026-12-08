@@ -1,0 +1,203 @@
+{
+  "id": "gaitz",
+  "name": "Gaitz",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Gaitz",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/gaitz/",
+    "https://fortunesweave.co.uk/characters/gaitz",
+    "https://serenesforest.net/2026/08/24/fortunes-weave-combined-social-media-info-part-7/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Fiery Mane",
+  "routes": [
+    "dietrich"
+  ],
+  "recruitment": {
+    "cai": null,
+    "dietrich": {
+      "supportLevel": 3,
+      "renown": 10,
+      "note": "Clear Bertrand's Paralogue, Complete They Have Lost"
+    },
+    "theodora": null,
+    "leda": null
+  },
+  "laterRecruitment": null,
+  "startingClass": "bardinger",
+  "startingClassName": "Bardinger",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 50,
+    "str": 50,
+    "mag": 20,
+    "spd": 40,
+    "dex": 45,
+    "def": 45,
+    "res": 25,
+    "lck": 40,
+    "cha": 45
+  },
+  "skills": {
+    "strengths": [
+      "axes",
+      "riding",
+      "spears"
+    ],
+    "weaknesses": [
+      "whiteMagic",
+      "blackMagic"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Brave Assist",
+    "effect": "Grants Def+3 to adjacent allies"
+  },
+  "likes": [
+    "Tea from Sai",
+    "Ferghanan horses",
+    "writing with a brush",
+    "martial arts"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/9/99/FEFW_Gaitz_portrait.png",
+    "file": "FEFW_Gaitz_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "fire",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "blizzard",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "bolganone",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      },
+      {
+        "rank": "A",
+        "spell": "ice-blade",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "laia",
+        "status": "unmarked",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "seraphim",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      },
+      {
+        "rank": "A",
+        "spell": "rescue",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "gauntlets": [
+      {
+        "rank": null,
+        "art": "mighty-fist",
+        "status": "unverified"
+      }
+    ],
+    "spears": [
+      {
+        "rank": null,
+        "art": "focused-throw",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "protective-storm",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Flashing Fang",
+      "level": 20,
+      "effect": "Grants Atk+4, Hit+50 when attacking. Trigger % = 20."
+    },
+    {
+      "name": "Flashing Fang+",
+      "level": 35,
+      "effect": "Grants Atk+7, Hit+100 when attacking. Trigger % = 20."
+    }
+  ],
+  "birthday": "8/1",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "advanced": [
+        "bardinger"
+      ],
+      "master": [
+        "orichalda"
+      ]
+    }
+  },
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "vanguard",
+    "knightly-senses",
+    "distraction",
+    "vanguard-plus"
+  ]
+}

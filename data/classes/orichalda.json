@@ -1,0 +1,110 @@
+{
+  "id": "orichalda",
+  "name": "Orichalda",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-orichalda/",
+    "https://fortunesweave.co.uk/classes/orichaldia",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624171"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "spoiler": {
+    "part": 3
+  },
+  "note": "Spelled 'Orichalda' on FEWiki/turam.dev, 'Orichaldia' on Serenes Forest/fortunesweave.co.uk/FEWiki ability list.",
+  "tier": "master",
+  "group": "green",
+  "unitTypes": [
+    "cavalry"
+  ],
+  "weaponSkills": {
+    "swords": 2,
+    "spears": 3,
+    "axes": 1
+  },
+  "otherSkills": {
+    "riding": 4
+  },
+  "abilities": [
+    {
+      "name": "Mount/Dismount",
+      "effect": "Allows use of Mount and Dismount commands."
+    },
+    {
+      "name": "Combat Arts +3",
+      "effect": "Unit can equip +3 combat arts."
+    }
+  ],
+  "mastery": {
+    "name": "Fierce Spear",
+    "effect": "Unit cannot suffer a follow-up during combat.",
+    "requires": null,
+    "note": null
+  },
+  "growthModifiers": {
+    "hp": 15,
+    "str": 15,
+    "mag": -5,
+    "spd": 5,
+    "dex": 0,
+    "def": 5,
+    "res": 5,
+    "lck": 5,
+    "cha": 10
+  },
+  "statModifiers": {
+    "hp": 7,
+    "str": 3,
+    "mag": 0,
+    "spd": 2,
+    "dex": 3,
+    "def": 2,
+    "res": 0,
+    "lck": 0,
+    "cha": 2
+  },
+  "movementModifier": 3,
+  "exam": {
+    "license": "master",
+    "renown": null,
+    "recommendedLevel": 45,
+    "skillReqs": {
+      "allOf": {
+        "riding": "B"
+      },
+      "anyOf": {
+        "spears": "A",
+        "swords": "A"
+      }
+    },
+    "note": "Master tier available in Part III; no Renown level documented."
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": "Goliath cannot take this class: his personal ability 'Heavyweight Class' says 'Unit cannot change to cavalry or flying.'"
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": "Part III; 'additional quest requirements' (temple restorations) per fortunesweave.co.uk, specifics undocumented. Pocket Tactics: restoring Smyrnos' Temple requires completing Jurah's Temple first."
+  },
+  "canMount": true,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": {
+    "spd": {
+      "serenesforest": 5,
+      "keengamer": 0
+    },
+    "dex": {
+      "serenesforest": 0,
+      "keengamer": 5
+    }
+  }
+}

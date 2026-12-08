@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Alegreya Sans", "Gill Sans", "Segoe UI", system-ui, sans-serif;
+}
+
+@theme inline {
+  --font-display: "Alegreya SC", "Iowan Old Style", Georgia, serif;
+  --color-bg: var(--bg);
+  --color-cloth: var(--cloth);
+  --color-cloth-2: var(--cloth-2);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-faint: var(--ink-faint);
+  --color-thread: var(--thread);
+  --color-madder: var(--madder);
+  --color-madder-soft: var(--madder-soft);
+  --color-weld: var(--weld);
+  --color-weld-soft: var(--weld-soft);
+  --color-woad: var(--woad);
+  --color-woad-soft: var(--woad-soft);
+  --color-moss: var(--moss);
+  --color-moss-soft: var(--moss-soft);
+  --color-slate: var(--slate);
+  --color-slate-soft: var(--slate-soft);
+}
+
+:root {
+  --bg: #e6e5ec;
+  --cloth: #f6f5f9;
+  --cloth-2: #eceaf2;
+  --ink: #1d2040;
+  --ink-soft: #545873;
+  --ink-faint: #8a8ca3;
+  --thread: #d2d0dc;
+  --madder: #a3243b;
+  --madder-soft: #f3dde1;
+  --weld: #9a6f12;
+  --weld-soft: #f4e8c8;
+  --woad: #34478a;
+  --woad-soft: #dde2f3;
+  --moss: #4d6b3c;
+  --moss-soft: #e0eadb;
+  --slate: #6b6f82;
+  --slate-soft: #e4e4ea;
+  --focus: #34478a;
+}
+:root[data-theme="dark"] {
+  --bg: #13152a;
+  --cloth: #1c1f38;
+  --cloth-2: #24284a;
+  --ink: #e8e6f0;
+  --ink-soft: #b2b3c8;
+  --ink-faint: #7d7f98;
+  --thread: #33385e;
+  --madder: #e46a7e;
+  --madder-soft: #3c1f2f;
+  --weld: #dcb257;
+  --weld-soft: #3a3120;
+  --woad: #93a6ec;
+  --woad-soft: #263063;
+  --moss: #9cc185;
+  --moss-soft: #263522;
+  --slate: #a2a5bb;
+  --slate-soft: #2b2e48;
+  --focus: #93a6ec;
+}
+html, body, #root {
+  height: 100%;
+}
+html, body {
+  background: var(--bg);
+  color: var(--ink);
+  margin: 0;
+}
+body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+:root {
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  a {
+    color: inherit;
+  }
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+}
+.weave {
+  background-color: var(--ink);
+  background-image: repeating-linear-gradient(90deg, transparent 0 6px, rgb(255 255 255 / 0.06) 6px 7px), repeating-linear-gradient(0deg, transparent 0 6px, rgb(0 0 0 / 0.18) 6px 7px), linear-gradient(90deg, transparent 0 calc(100% - 5px), var(--madder) calc(100% - 5px));
+}
+:root[data-theme="dark"] .weave {
+  background-color: #0c0e1e;
+}
+.warp {
+  position: relative;
+}
+.warp::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 2px;
+  background: var(--warp, var(--thread));
+  opacity: 0.55;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

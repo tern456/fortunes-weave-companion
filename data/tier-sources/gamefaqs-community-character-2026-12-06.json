@@ -1,0 +1,129 @@
+{
+  "id": "gamefaqs-community-character-2026-12-06",
+  "site": "GameFAQs (Let's make a Tier List!)",
+  "url": "https://gamefaqs.gamespot.com/boards/559193-fire-emblem-fortunes-weave/81220738",
+  "date": "2026-12-06",
+  "kind": "character",
+  "focus": "overall",
+  "weight": 0.5,
+  "enabled": true,
+  "difficulty": null,
+  "phase": null,
+  "gameVersion": "1.0.1",
+  "notes": "Supersedes gamefaqs-community-character-2026-11-29 (now disabled). Same GameFAQs community vote series 'Let's make a Tier List!' by Pewpewblaster97, read via the built-in browser on 2026-12-07 from the Round 8 topic (posted 2026-12-06). IN PROGRESS: 16 units graded so far by majority vote, 2-3 per round. Taken from the Round 8 OP's 'List thus Far' (OP spells 'Utland' and 'Ninea'; mapped to Ultand and Ninae). Added since last snapshot: Guzran A, Ultand B (Round 6); Goliath B, Jester C, Dante C (Round 5); Loretta B (11 votes), Seteth C (13 votes), Ninae C (13 votes) (Round 7). Round 8 (Mikaela, Io) still voting; Round 9 will be Simon, Fianna, Ludia. Same assumptions as before: best-availability route, deployed all game, all four routes, all classes unlocked, no Boons of Salvation, no merging/heal grinding/Retreat Clash abuse/overleveling, dungeons once per part. Scale S+ to D (no unit at S+ yet). No difficulty stated; no class picks. Weighted 0.5 as a community list.",
+  "entries": [
+    {
+      "name": "Esmeralda",
+      "ids": [
+        "esmeralda"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Tobias",
+      "ids": [
+        "tobias"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Olympia",
+      "ids": [
+        "olympia"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Buccar",
+      "ids": [
+        "buccar"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Guzran",
+      "ids": [
+        "guzran"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Peter",
+      "ids": [
+        "peter"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Tialla",
+      "ids": [
+        "tialla"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Fabio",
+      "ids": [
+        "fabio"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Goliath",
+      "ids": [
+        "goliath"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Ultand",
+      "ids": [
+        "ultand"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Loretta",
+      "ids": [
+        "loretta"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Bonaventure",
+      "ids": [
+        "bonaventure"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Dante",
+      "ids": [
+        "dante"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Jester",
+      "ids": [
+        "jester"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Seteth",
+      "ids": [
+        "seteth"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Ninae",
+      "ids": [
+        "ninae"
+      ],
+      "letter": "C"
+    }
+  ],
+  "bestClassVotes": []
+}

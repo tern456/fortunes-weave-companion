@@ -1,0 +1,98 @@
+{
+  "id": "the-blade",
+  "name": "The Blade",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-the-blade/",
+    "https://fortunesweave.co.uk/classes/the-blade",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624172"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "spoiler": {
+    "part": 3
+  },
+  "note": null,
+  "tier": "divine",
+  "group": "red",
+  "unitTypes": [
+    "infantry"
+  ],
+  "weaponSkills": {
+    "swords": 5,
+    "spears": 1
+  },
+  "otherSkills": {
+    "infantry": 2
+  },
+  "abilities": [
+    {
+      "name": "Combat Arts +3",
+      "effect": "Unit can equip +3 combat arts."
+    },
+    {
+      "name": "Sword Crit +10",
+      "effect": "When equipped with a sword, grants Crit+10."
+    }
+  ],
+  "mastery": {
+    "name": "Divine Insight",
+    "effect": "Grants Spd +10.",
+    "requires": null,
+    "note": null
+  },
+  "growthModifiers": {
+    "hp": 15,
+    "str": 10,
+    "mag": 10,
+    "spd": 20,
+    "dex": 20,
+    "def": 5,
+    "res": 5,
+    "lck": 5,
+    "cha": 10
+  },
+  "statModifiers": {
+    "hp": 7,
+    "str": 4,
+    "mag": 4,
+    "spd": 7,
+    "dex": 7,
+    "def": 0,
+    "res": 0,
+    "lck": 0,
+    "cha": 2
+  },
+  "movementModifier": 2,
+  "exam": {
+    "license": null,
+    "renown": null,
+    "recommendedLevel": null,
+    "skillReqs": {
+      "allOf": {
+        "swords": "S"
+      },
+      "anyOf": {}
+    },
+    "note": "Requires unique item 'Demonic Swordguard' from the Temple of the Diadem (Chamber of Distortion), Part III Section 4, opened with a Key of the Diadem. Exam success 100% when requirements are met."
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": true,
+    "note": "Only one unit may hold it at a time; Return Classification (return the item/certification to the Exam Proctor) frees it for another unit."
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": "Needs the Demonic Swordguard, found in The Chamber of Distortion, Temple of the Diadem (opens Part III Section 4). One holder at a time; Return Certification frees it."
+  },
+  "canMount": false,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": null,
+  "unlockItem": "Demonic Swordguard"
+}

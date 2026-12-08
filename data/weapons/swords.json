@@ -1,0 +1,798 @@
+[
+  {
+    "id": "wooden-sword",
+    "name": "Wooden Sword",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "swords",
+    "rank": "E",
+    "might": 2,
+    "hit": 90,
+    "crit": 0,
+    "weight": 2,
+    "range": "1",
+    "uses": 10,
+    "price": 300,
+    "curse": null,
+    "effects": [],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "quest",
+        "where": "Ch.4 subquest 'Swing by the Armory' (Theodora/Dietrich paths)"
+      }
+    ]
+  },
+  {
+    "id": "bronze-sword",
+    "name": "Bronze Sword",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "swords",
+    "rank": "E",
+    "might": 4,
+    "hit": 90,
+    "crit": 0,
+    "weight": 3,
+    "range": "1",
+    "uses": 15,
+    "price": 500,
+    "curse": null,
+    "effects": [],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Purchasable from Ch.5 (Theodora's Path)"
+      }
+    ]
+  },
+  {
+    "id": "iron-sword",
+    "name": "Iron Sword",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "swords",
+    "rank": "D",
+    "might": 9,
+    "hit": 90,
+    "crit": 0,
+    "weight": 4,
+    "range": "1",
+    "uses": 20,
+    "price": 1500,
+    "curse": null,
+    "effects": [],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "other",
+        "where": "Vandhal Trading Co. Dagsion (Linaria x6)"
+      }
+    ]
+  },
+  {
+    "id": "da-mina-sword",
+    "name": "Da Mina Sword",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-ledas-path-walkthrough",
+      "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "swords",
+    "rank": "C",
+    "might": 12,
+    "hit": 90,
+    "crit": 0,
+    "weight": 4,
+    "range": "1",
+    "uses": 25,
+    "price": 4000,
+    "curse": null,
+    "effects": [
+      "+10 hit when using a combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Shops from Ch.9 (Leda's Path)"
+      },
+      {
+        "type": "other",
+        "where": "Vandhal Trading Co. Dagsion (Bakul x10, Liganet x1)"
+      }
+    ]
+  },
+  {
+    "id": "silver-sword",
+    "name": "Silver Sword",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://fortunesweave.co.uk/items/weapons"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "fortunesweave.co.uk lists price 8000g vs FE Wiki 10000.",
+    "type": "swords",
+    "rank": "B",
+    "might": 18,
+    "hit": 95,
+    "crit": 0,
+    "weight": 4,
+    "range": "1",
+    "uses": 20,
+    "price": 10000,
+    "curse": null,
+    "effects": [],
+    "prf": null,
+    "obtain": []
+  },
+  {
+    "id": "venin-edge",
+    "name": "Venin Edge",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "swords",
+    "rank": "D",
+    "might": 3,
+    "hit": 90,
+    "crit": 0,
+    "weight": 3,
+    "range": "1",
+    "uses": 20,
+    "price": 2800,
+    "curse": null,
+    "effects": [
+      "Inflicts Poison on hit"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Hundred-Hole Cave (Part I)"
+      },
+      {
+        "type": "chest",
+        "where": "Coris Mine (Part III, +5)"
+      }
+    ]
+  },
+  {
+    "id": "zanbato",
+    "name": "Zanbato",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "swords",
+    "rank": "D",
+    "might": 14,
+    "hit": 80,
+    "crit": 0,
+    "weight": 7,
+    "range": "1",
+    "uses": 20,
+    "price": 3000,
+    "curse": null,
+    "effects": [
+      "Effective vs cavalry"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Beast's Path (Part III, +2)"
+      }
+    ]
+  },
+  {
+    "id": "killing-edge",
+    "name": "Killing Edge",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "swords",
+    "rank": "C",
+    "might": 11,
+    "hit": 90,
+    "crit": 0,
+    "weight": 6,
+    "range": "1",
+    "uses": 40,
+    "price": 3000,
+    "curse": null,
+    "effects": [
+      "Grants Deadly Blade combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Shadowy Cave dungeon (Part I, Dietrich Ch.5)"
+      },
+      {
+        "type": "chest",
+        "where": "Nowah's Cave (Part III, Killing Edge +3)"
+      }
+    ]
+  },
+  {
+    "id": "flyssa",
+    "name": "Flyssa",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-ledas-path-walkthrough",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "swords",
+    "rank": "C",
+    "might": 10,
+    "hit": 90,
+    "crit": 0,
+    "weight": 4,
+    "range": "1",
+    "uses": 20,
+    "price": 3000,
+    "curse": null,
+    "effects": [
+      "Effective vs armored"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Leda Ch.6: available at Zoste or Callianeria Port"
+      },
+      {
+        "type": "chest",
+        "where": "Fort Hayn (Part III, +2)"
+      }
+    ]
+  },
+  {
+    "id": "levin-sword",
+    "name": "Levin Sword",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://fortunesweave.co.uk/missables",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "swords",
+    "rank": "C",
+    "might": 12,
+    "hit": 70,
+    "crit": 0,
+    "weight": 8,
+    "range": "1-2",
+    "uses": 20,
+    "price": 4000,
+    "curse": null,
+    "effects": [
+      "Deals magic damage",
+      "Grants Lightning Strike combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "drop",
+        "where": "Part II Ch.1 (Dietrich), dropped by Creek (+1)"
+      },
+      {
+        "type": "chest",
+        "where": "Southern Passage (Part III, +3)"
+      },
+      {
+        "type": "other",
+        "where": "Vandhal Trading Co. Dagsion (Thry Fruit x10, Yuna Mei x1)"
+      }
+    ]
+  },
+  {
+    "id": "greatsword",
+    "name": "Greatsword",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://fortunesweave.co.uk/items/weapons",
+      "https://fortunesweave.co.uk/missables",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620255"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "fortunesweave.co.uk lists rank D, 30 uses (FE Wiki: rank ?, 20 uses) - conflict, kept FE Wiki uses. Game8 lists 30 uses. FE Wiki matches the values shown.",
+    "type": "swords",
+    "rank": "D",
+    "might": 15,
+    "hit": 60,
+    "crit": 0,
+    "weight": 15,
+    "range": "1",
+    "uses": 20,
+    "price": 4000,
+    "curse": null,
+    "effects": [
+      "Effective vs armored"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "drop",
+        "where": "Part II Ch.5 (Dietrich), Golem (+1)"
+      },
+      {
+        "type": "chest",
+        "where": "Masked Woods (Part III, +1)"
+      }
+    ]
+  },
+  {
+    "id": "cleansing-blade",
+    "name": "Cleansing Blade",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough",
+      "https://www.rpgsite.net/guide/21212-fire-emblem-fortunes-weave-part-i-dietrichs-path-walkthrough",
+      "https://fortunesweave.co.uk/missables"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "swords",
+    "rank": "E",
+    "might": 8,
+    "hit": 90,
+    "crit": 0,
+    "weight": 3,
+    "range": "1",
+    "uses": 20,
+    "price": 3000,
+    "curse": null,
+    "effects": [
+      "Ignores enemy Underworld Boon effect"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "other",
+        "where": "Vandhal Trading Company exchange (3x Ladon Pike), Ch.6"
+      },
+      {
+        "type": "quest",
+        "where": "Talimun's Paralogue 'Secret of the Vanished Carriage' (Dietrich Ch.9 / Theodora Ch.11)"
+      },
+      {
+        "type": "drop",
+        "where": "Part II Ch.2 (Dietrich), south-east Ranger, Turn 4 deadline (+1)"
+      }
+    ]
+  },
+  {
+    "id": "angela",
+    "name": "Angela",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://fireemblemwiki.org/wiki/Angela"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "One of Drake's treasures.",
+    "type": "swords",
+    "rank": "A",
+    "might": 14,
+    "hit": 80,
+    "crit": 0,
+    "weight": 8,
+    "range": "1",
+    "uses": 20,
+    "price": 50,
+    "curse": 2,
+    "effects": [
+      "Grants Poison Burial combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "drop",
+        "where": "Part II War Ch.4 (The Storming of Dagsion), dropped by Lind"
+      }
+    ]
+  },
+  {
+    "id": "whirlwind-blade",
+    "name": "Whirlwind Blade",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://fortunesweave.co.uk/items/weapons",
+      "https://nightlygamingbinge.com/fire-emblem-fortunes-weave-shop-items-guide/",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/whirlwind-blade/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Might 8/Hit 90/Wt 2 from fortunesweave.co.uk (fan guide). One shop sells it for 4000 G; that may be a discounted price.",
+    "type": "swords",
+    "rank": "C",
+    "might": 8,
+    "hit": 90,
+    "crit": null,
+    "weight": 2,
+    "range": "1",
+    "uses": 20,
+    "price": null,
+    "curse": null,
+    "effects": [],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Whill (Pasithea) Armory"
+      }
+    ]
+  },
+  {
+    "id": "veroquine",
+    "name": "Veroquine",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://fortunesweave.co.uk/items/weapons",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Rank C per fortunesweave.co.uk.",
+    "type": "swords",
+    "rank": "C",
+    "might": 13,
+    "hit": 60,
+    "crit": 0,
+    "weight": 12,
+    "range": "1",
+    "uses": 30,
+    "price": 50,
+    "curse": 2,
+    "effects": [
+      "Grants Prune combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Masked Woods (Part I)"
+      }
+    ]
+  },
+  {
+    "id": "lakshashis-iron-fan",
+    "name": "Lakshashi's Iron Fan",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://fireemblemwiki.org/wiki/Lakshashi's_Iron_Fan"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Wielded by Leda; one of Drake's treasures. Listed in wiki's sword table.",
+    "type": "swords",
+    "rank": "E",
+    "might": 10,
+    "hit": 80,
+    "crit": 0,
+    "weight": 4,
+    "range": "1",
+    "uses": 20,
+    "price": null,
+    "curse": 1,
+    "effects": [
+      "Grants Toxic Wind combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "drop",
+        "where": "Leda's Path Part I Ch.2 (Battle at Coris Mine), dropped by Balboa"
+      }
+    ]
+  },
+  {
+    "id": "long-night-katara",
+    "name": "Long-Night Katara",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://fortunesweave.co.uk/items/long-night-katara"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Might 5 from fortunesweave.co.uk (fan guide); chapter reward on any route per that site.",
+    "type": "swords",
+    "rank": "E",
+    "might": 5,
+    "hit": 90,
+    "crit": 0,
+    "weight": 4,
+    "range": "1",
+    "uses": 20,
+    "price": 50,
+    "curse": 1,
+    "effects": [
+      "Grants Siphon Luck combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "quest",
+        "where": "Chapter reward (any route; chapter undocumented)"
+      }
+    ]
+  },
+  {
+    "id": "answerer",
+    "name": "Answerer",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://fireemblemwiki.org/wiki/Answerer"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Might 9 base / 15 when Arisen (FE Wiki Answerer page). Hero's Relic; Crest of Lamine. Overworld ability 'Answerer's Cry' detects hidden enemies.",
+    "type": "swords",
+    "rank": "E",
+    "might": 9,
+    "hit": 90,
+    "crit": 0,
+    "weight": 4,
+    "range": "1",
+    "uses": 20,
+    "price": null,
+    "curse": null,
+    "effects": [
+      "Grants Bloodletting combat art"
+    ],
+    "prf": "dietrich",
+    "obtain": [
+      {
+        "type": "other",
+        "where": "Dietrich's starting inventory"
+      }
+    ]
+  },
+  {
+    "id": "twin-blades",
+    "name": "Twin Blades",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "swords",
+    "rank": null,
+    "might": null,
+    "hit": null,
+    "crit": null,
+    "weight": null,
+    "range": null,
+    "uses": null,
+    "price": null,
+    "curse": null,
+    "effects": [],
+    "prf": null,
+    "obtain": []
+  },
+  {
+    "id": "chosen-sword",
+    "name": "Chosen Sword",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/news/21404-fire-emblem-fortunes-weave-day-one-patch-notes-version-1-0-1-download-size",
+      "https://www.gamesradar.com/games/rpg/fire-emblem-fortunes-weave-is-getting-an-infamous-gacha-gun-from-one-of-the-series-mobile-games-and-i-have-questions/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620255"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Game8 lists 20 uses. FE Wiki matches the values shown.",
+    "type": "swords",
+    "rank": "E",
+    "might": 6,
+    "hit": 90,
+    "crit": 0,
+    "weight": 5,
+    "range": "1",
+    "uses": 30,
+    "price": null,
+    "curse": null,
+    "effects": [
+      "Grants Shld+1 to adjacent allies"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "patch",
+        "where": "Ver 1.0.1 (day-one) - received as story progresses, e.g. at Dagsion (imperial capital)"
+      },
+      {
+        "type": "crossGame",
+        "where": "Fire Emblem Heroes collaboration weapon (Alfonse / Fjorm / the Summoner)"
+      }
+    ]
+  },
+  {
+    "id": "royal-sword",
+    "name": "Royal Sword",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/news/21404-fire-emblem-fortunes-weave-day-one-patch-notes-version-1-0-1-download-size",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620255"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Kurt's Royal Sword from Fire Emblem Shadows; added in day-one patch 1.0.1. fortunesweave.co.uk lists 10 uses (FE Wiki 20). Game8 lists 10 uses. FE Wiki matches the values shown.",
+    "type": "swords",
+    "rank": "E",
+    "might": 5,
+    "hit": 90,
+    "crit": 0,
+    "weight": 4,
+    "range": "1",
+    "uses": 20,
+    "price": null,
+    "curse": null,
+    "effects": [
+      "Grants Ennea Fire EX combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "patch",
+        "where": "Ver 1.0.1 (day-one) - received as story progresses, e.g. at Dagsion (imperial capital)"
+      },
+      {
+        "type": "crossGame",
+        "where": "Fire Emblem Shadows (Kurt's Royal Sword)"
+      }
+    ]
+  },
+  {
+    "id": "smoldering-sword",
+    "name": "Smoldering Sword",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://serenesforest.net/fortunes-weave/weapons-items/swords/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likely enemy-only 'dark' variant (inferred from name/curse; not confirmed).",
+    "note": "Serenes Forest: '(Enemy only?)' - tentative",
+    "type": "swords",
+    "rank": "A",
+    "might": 20,
+    "hit": 90,
+    "crit": null,
+    "weight": null,
+    "range": "1",
+    "uses": null,
+    "price": null,
+    "curse": null,
+    "effects": [
+      "Grants Firestorm combat art"
+    ],
+    "prf": null,
+    "obtain": [],
+    "enemyOnly": true
+  },
+  {
+    "id": "shadowing-sword",
+    "name": "Shadowing Sword",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune%27s_Weave",
+      "https://serenesforest.net/fortunes-weave/weapons-items/swords/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likely enemy-only 'dark' variant (inferred from name/curse; not confirmed).",
+    "note": "Serenes Forest: '(Curse: 1, enemy only?)' - tentative",
+    "type": "swords",
+    "rank": "A",
+    "might": 20,
+    "hit": null,
+    "crit": 0,
+    "weight": null,
+    "range": "1",
+    "uses": 30,
+    "price": null,
+    "curse": 1,
+    "effects": [
+      "Grants Firestorm combat art"
+    ],
+    "prf": null,
+    "obtain": [],
+    "enemyOnly": true
+  },
+  {
+    "id": "dark-fragarach",
+    "name": "Dark Fragarach",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://serenesforest.net/fortunes-weave/weapons-items/swords/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likely enemy-only 'dark' variant (inferred from name/curse; not confirmed).",
+    "note": "Serenes Forest: '(Curse: 1, enemy only?)' - tentative",
+    "type": "swords",
+    "rank": "A",
+    "might": 12,
+    "hit": null,
+    "crit": 0,
+    "weight": null,
+    "range": "1",
+    "uses": 20,
+    "price": null,
+    "curse": 1,
+    "effects": [
+      "Grants Moonbreaker combat art"
+    ],
+    "prf": null,
+    "obtain": [],
+    "enemyOnly": true
+  },
+  {
+    "id": "giant-sword",
+    "name": "Giant Sword",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "swords",
+    "rank": "C",
+    "might": 17,
+    "hit": null,
+    "crit": 0,
+    "weight": null,
+    "range": "1",
+    "uses": null,
+    "price": null,
+    "curse": null,
+    "effects": [],
+    "prf": null,
+    "obtain": []
+  }
+]

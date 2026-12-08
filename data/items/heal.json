@@ -1,0 +1,140 @@
+[
+  {
+    "id": "vulnerary",
+    "name": "Vulnerary",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/Vulnerary",
+      "https://fortunesweave.co.uk/items/consumables",
+      "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "heal",
+    "effect": "Restores 20 HP",
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Item shop (300g)"
+      },
+      {
+        "type": "chest",
+        "where": "Heretics' Cave (Part I); Coris Mine (Part I)"
+      },
+      {
+        "type": "quest",
+        "where": "Ch.4 subquest 'Welcome to the Item Shop'"
+      },
+      {
+        "type": "other",
+        "where": "Vandhal Trading Co. Santana Bridge (Talto Goby x5)"
+      }
+    ],
+    "price": 300,
+    "uses": 3
+  },
+  {
+    "id": "concoction",
+    "name": "Concoction",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/Concoction",
+      "https://fortunesweave.co.uk/items/consumables",
+      "https://www.rpgsite.net/guide/21324-fire-emblem-fortunes-weave-prologue-walkthrough",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/",
+      "https://fireemblemwiki.org/wiki/List_of_items_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "heal",
+    "effect": "Restores 40 HP",
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Heretics' Cave, Prologue Ch.2"
+      },
+      {
+        "type": "chest",
+        "where": "Cindered Road Cave, Sand-Shadow Fort, Dione Fort, Beast's Path (Part I)"
+      },
+      {
+        "type": "other",
+        "where": "Vandhal Trading Co. (Gaura Grassland, Santana Bridge, Fina Reef, Alecto, Smiling Stone)"
+      }
+    ],
+    "price": 800,
+    "uses": 2
+  },
+  {
+    "id": "elixir",
+    "name": "Elixir",
+    "sources": [
+      "https://fortunesweave.co.uk/items/consumables",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://fireemblemwiki.org/wiki/List_of_items_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "heal",
+    "effect": "Restores 100 HP",
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Niraga Mine, Galen Fort Ruins, Northern Passage, Shadowy Cave (Part III); Nemea Cavern; Giant's-Print Fort (Part I)"
+      }
+    ],
+    "price": 3000,
+    "uses": 1
+  },
+  {
+    "id": "antitoxin",
+    "name": "Antitoxin",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/Antitoxin",
+      "https://fortunesweave.co.uk/items/consumables",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "heal",
+    "effect": "Removes Poison; unit cannot be Poisoned for 3 turns",
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Shop / prep screen (400g)"
+      },
+      {
+        "type": "chest",
+        "where": "Valhalla Mine (Part I)"
+      },
+      {
+        "type": "other",
+        "where": "Vandhal Trading Co. Santana Bridge (White Trout x5)"
+      }
+    ],
+    "price": 400,
+    "uses": 3
+  },
+  {
+    "id": "linking-rock",
+    "name": "Linking Rock",
+    "sources": [
+      "https://fortunesweave.co.uk/items/consumables",
+      "https://fireemblemwiki.org/wiki/List_of_items_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "heal",
+    "effect": "Restores 40 LP. Only usable in clashes",
+    "obtain": [],
+    "price": 1000,
+    "uses": 1
+  }
+]

@@ -1,0 +1,201 @@
+{
+  "id": "eshmel",
+  "name": "Eshmel",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Eshmel",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+    "https://fortunesweave.co.uk/characters/eshmel",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/category/growth/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": "Protagonist; player-chosen gender (Type A/B).",
+  "gender": null,
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": true,
+  "faction": "Promised One's Army",
+  "routes": [],
+  "recruitment": null,
+  "laterRecruitment": {
+    "part": null,
+    "text": "Protagonist; automatic from Prologue: Descent Chapter 1."
+  },
+  "startingClass": "guardian",
+  "startingClassName": "Guardian",
+  "startingLevel": 40,
+  "baseStats": {
+    "hp": 53,
+    "str": 34,
+    "mag": 24,
+    "spd": 27,
+    "dex": 28,
+    "def": 26,
+    "res": 23,
+    "lck": 25,
+    "cha": 29,
+    "bld": 5
+  },
+  "growths": {
+    "hp": 50,
+    "str": 45,
+    "mag": 45,
+    "spd": 45,
+    "dex": 45,
+    "def": 35,
+    "res": 35,
+    "lck": 40,
+    "cha": 50
+  },
+  "skills": {
+    "strengths": [
+      "authority",
+      "spears"
+    ],
+    "weaknesses": [],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Light of Salvation",
+    "effect": "Neutralizes Underworld Boon on foes within 2 spaces"
+  },
+  "likes": [
+    "ambitious people",
+    "people of great talent and things that exceed their expectations; board games"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/0/06/Medium_portrait_eshmel_male_fe18.png",
+    "file": "Medium_portrait_eshmel_male_fe18.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Protagonist",
+  "conflicts": "Growths: FE Wiki page shows hp60 str55 mag45 spd45 dex50 def45 res50 lck45 cha55 (kept per rule); Serenes Forest & KeenGamer show hp50 str45 mag45 spd45 dex45 def35 res35 lck40 cha50. FE Wiki values may be the Lv40 prologue version.",
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "fire",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "thunder",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "bolganone",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "seraphim",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "recover",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "fortify",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      },
+      {
+        "rank": "S",
+        "spell": "aura",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Scorching Sun",
+      "level": 45,
+      "effect": "Reduces damage done by undead foes to 0. Trigger % = 5."
+    },
+    {
+      "name": "Scorching Sun+",
+      "level": 60,
+      "effect": "Reduces damage done by undead foes to 0. Trigger % = 10."
+    }
+  ],
+  "birthday": "12/16",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "advanced": [
+        "guardian"
+      ],
+      "master": [
+        "sentinel"
+      ],
+      "divine": [
+        "the-trident"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: Also has Authority as a strength (not in app skill set; omitted).",
+  "baseStatBonuses": null,
+  "skillRanksObserved": "Spears A (gold), Black Magic D, White Magic D, Authority C (gold), Infantry C, others E (Lv40)",
+  "passives": [
+    "spears-lv-5",
+    "spears-lv-1",
+    "spears-lv-3",
+    "spears-lv-2"
+  ],
+  "bloodmarks": [
+    {
+      "name": "Diadem of the Auger",
+      "crest": "Noa",
+      "effect": "Grants Hit+100 when attacking. Trigger % = 5."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "id": "majide",
+  "name": "Majide",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Majide",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/majide/",
+    "https://fortunesweave.co.uk/characters/majide",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": null,
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 2,
+      "renown": 5,
+      "note": "Answer his question three times"
+    },
+    "dietrich": {
+      "supportLevel": 3,
+      "renown": 8,
+      "note": "Answer his question three times"
+    },
+    "theodora": {
+      "supportLevel": 3,
+      "renown": 8,
+      "note": "Answer his question three times"
+    },
+    "leda": {
+      "supportLevel": 3,
+      "renown": 9,
+      "note": "Answer his question three times"
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "commoner",
+  "startingClassName": "Commoner",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 65,
+    "str": 50,
+    "mag": 15,
+    "spd": 20,
+    "dex": 30,
+    "def": 40,
+    "res": 10,
+    "lck": 25,
+    "cha": 5
+  },
+  "skills": {
+    "strengths": [
+      "axes",
+      "gauntlets"
+    ],
+    "weaknesses": [
+      "whiteMagic",
+      "flying",
+      "blackMagic"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Hellbent Axe",
+    "effect": "When equipped with an axe, grants Str+3"
+  },
+  "likes": [
+    "Booze",
+    "women",
+    "being strong",
+    "fighting (esp. people who annoy him)"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/4/4e/FEFW_Nintendo_Today_Majide_profile.webp",
+    "file": "FEFW_Nintendo_Today_Majide_profile.webp",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "fire",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "spell": "thunder",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "bolganone",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "thoron",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "laia",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "nosferatu",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "freeze",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "warp",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "axes": [
+      {
+        "rank": null,
+        "art": "spike",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "crash",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "wild-abandon",
+        "status": "unverified"
+      }
+    ],
+    "gauntlets": [
+      {
+        "rank": null,
+        "art": "mighty-fist",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "crush-armor",
+        "status": "unverified"
+      }
+    ],
+    "spears": [
+      {
+        "rank": null,
+        "art": "tempest-spear",
+        "status": "unverified"
+      }
+    ],
+    "swords": [
+      {
+        "rank": null,
+        "art": "wrath-strike",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "chop",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Fear Nothing",
+      "level": 20,
+      "effect": "If unit attacks first, grants Atk+3 at cost of Avo-30 to unit during combat."
+    },
+    {
+      "name": "Fear Nothing+",
+      "level": 35,
+      "effect": "If unit attacks first, grants Atk+6 at cost of Avo-30 to unit during combat."
+    }
+  ],
+  "birthday": "3/15",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "gladiator"
+      ],
+      "specialty": [
+        "brigand"
+      ],
+      "advanced": [
+        "warrior"
+      ],
+      "master": [
+        "battlemaster"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: turam.dev lists no non-ideal skills; weaknesses from fortunesweave.co.uk.",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "threaten",
+    "close-quarters"
+  ]
+}

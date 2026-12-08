@@ -1,0 +1,253 @@
+{
+  "id": "seteth",
+  "name": "Seteth",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Seteth",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/seteth/",
+    "https://fortunesweave.co.uk/characters/seteth",
+    "https://fireemblemwiki.org/wiki/Seteth/Stats",
+    "https://serenesforest.net/2026/09/07/fortunes-weave-combined-social-media-info-part-9/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": "Cross-over with Three Houses.",
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Linaria Dewdrops",
+  "routes": [
+    "cai",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 3,
+      "renown": 6,
+      "note": "Complete recruitment quest"
+    },
+    "dietrich": null,
+    "theodora": {
+      "supportLevel": 3,
+      "renown": 6,
+      "note": "Complete recruitment quest"
+    },
+    "leda": {
+      "supportLevel": 3,
+      "renown": 10,
+      "note": "Complete recruitment quest"
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "commoner",
+  "startingClassName": "Commoner",
+  "startingLevel": 3,
+  "baseStats": {
+    "hp": 27,
+    "str": 11,
+    "mag": 7,
+    "spd": 8,
+    "dex": 8,
+    "def": 6,
+    "res": 6,
+    "lck": 6,
+    "cha": 9,
+    "bld": 2
+  },
+  "growths": {
+    "hp": 45,
+    "str": 45,
+    "mag": 30,
+    "spd": 40,
+    "dex": 45,
+    "def": 40,
+    "res": 35,
+    "lck": 30,
+    "cha": 50
+  },
+  "skills": {
+    "strengths": [
+      "authority",
+      "axes",
+      "flying",
+      "spears"
+    ],
+    "weaknesses": [],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Ready for Battle",
+    "effect": "For the first combat in enemy's phase, unit attacks first. Trigger % = 50"
+  },
+  "likes": [
+    "The teachings of Seiros",
+    "fishing",
+    "his daughter",
+    "hardworking people"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/4/41/Portrait_seteth_fe18.png",
+    "file": "Portrait_seteth_fe18.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "wind",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "fire",
+        "status": "unverified"
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "resquia",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "regenera",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "warp",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "support": [
+      {
+        "rank": null,
+        "art": "draw-back",
+        "status": "unverified"
+      }
+    ],
+    "axes": [
+      {
+        "rank": "C",
+        "art": "spike",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "art": "spear-buster",
+        "status": "unverified"
+      }
+    ],
+    "spears": [
+      {
+        "rank": "B",
+        "art": "protective-storm",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "tempest-spear",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "protective-spear",
+        "status": "unverified"
+      }
+    ],
+    "swords": [
+      {
+        "rank": null,
+        "art": "grounder",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "subdue",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Pass Judgment",
+      "level": 20,
+      "effect": "When Diadem of Balance triggers, grants Atk+4."
+    },
+    {
+      "name": "Pass Judgment+",
+      "level": 35,
+      "effect": "When Diadem of Balance triggers, grants Atk+7."
+    }
+  ],
+  "birthday": "12/27",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "ornius-rider"
+      ],
+      "specialty": [
+        "armored-ornius-rider"
+      ],
+      "advanced": [
+        "dragoon"
+      ],
+      "master": [
+        "bau-lord"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: Both sources also list Authority (not in app skill list, omitted). co.uk adds Flier Skill; turam.dev lists Authority, Axe, Spear only. Used co.uk (superset).",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "baseStatsAt": {
+    "level": 3,
+    "class": "Commoner"
+  },
+  "passives": [
+    "read-the-winds",
+    "flitting-flier",
+    "knightly-senses",
+    "distraction"
+  ],
+  "bloodmarks": [
+    {
+      "name": "Diadem of Balance",
+      "crest": "Cichol",
+      "effect": "Unit cannot be countered. Trigger % = 3."
+    }
+  ]
+}

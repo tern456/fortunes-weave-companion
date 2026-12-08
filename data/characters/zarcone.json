@@ -1,0 +1,246 @@
+{
+  "id": "zarcone",
+  "name": "Zarcone",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Zarcone",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/zarcone/",
+    "https://fortunesweave.co.uk/characters/zarcone",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": null,
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 3,
+      "renown": 8,
+      "note": "Negotiate payment"
+    },
+    "dietrich": {
+      "supportLevel": 3,
+      "renown": 7,
+      "note": "Negotiate payment"
+    },
+    "theodora": {
+      "supportLevel": 1,
+      "renown": 4,
+      "note": "Negotiate payment"
+    },
+    "leda": {
+      "supportLevel": 2,
+      "renown": 5,
+      "note": "Negotiate payment"
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "gladiator",
+  "startingClassName": "Gladiator",
+  "startingLevel": 11,
+  "baseStats": {
+    "hp": 31,
+    "str": 11,
+    "mag": 5,
+    "spd": 13,
+    "dex": 16,
+    "def": 8,
+    "res": 6,
+    "lck": 9,
+    "cha": 5,
+    "bld": 2
+  },
+  "growths": {
+    "hp": 40,
+    "str": 30,
+    "mag": 20,
+    "spd": 35,
+    "dex": 60,
+    "def": 30,
+    "res": 25,
+    "lck": 30,
+    "cha": 15
+  },
+  "skills": {
+    "strengths": [
+      "axes",
+      "swords"
+    ],
+    "weaknesses": [
+      "whiteMagic",
+      "blackMagic"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Hatchet Man",
+    "effect": "When equipped with an axe, grants Hit+10"
+  },
+  "likes": [
+    "money",
+    "good women",
+    "drinking with friends",
+    "vegetables"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/a/a1/FEFW_Nintendo_Today_Zarcone_profile.webp",
+    "file": "FEFW_Nintendo_Today_Zarcone_profile.webp",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "thunder",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "blizzard",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "thoron",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "ice-blade",
+        "status": "unverified"
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "nosferatu",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "torch",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "fortify",
+        "status": "unverified"
+      }
+    ],
+    "support": [
+      {
+        "rank": null,
+        "art": "song-of-courage",
+        "status": "unverified"
+      }
+    ],
+    "axes": [
+      {
+        "rank": null,
+        "art": "smash",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "art": "hurl",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "art": "spear-buster",
+        "status": "unverified"
+      }
+    ],
+    "gauntlets": [
+      {
+        "rank": null,
+        "art": "cautious-blow",
+        "status": "unverified"
+      }
+    ],
+    "swords": [
+      {
+        "rank": null,
+        "art": "sunder",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "art": "destreza",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Vulgar Conduct",
+      "level": 20,
+      "effect": "If foe's HP is less than or equal to 50%, grants Hit+20 during combat."
+    },
+    {
+      "name": "Vulgar Conduct+",
+      "level": 35,
+      "effect": "If foe's HP is less than or equal to 50%, grants Hit+20, Atk+3 during combat."
+    }
+  ],
+  "birthday": "3/11",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "gladiator"
+      ],
+      "specialty": [
+        "brigand"
+      ],
+      "advanced": [
+        "warrior"
+      ],
+      "master": [
+        "swordmaster"
+      ]
+    }
+  },
+  "baseStatBonuses": {
+    "str": 1,
+    "dex": 1,
+    "cha": 3
+  },
+  "skillRanksObserved": null,
+  "passives": [
+    "close-quarters"
+  ]
+}

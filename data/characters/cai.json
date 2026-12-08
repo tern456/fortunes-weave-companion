@@ -1,0 +1,310 @@
+{
+  "id": "cai",
+  "name": "Cai",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Cai",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/cai/",
+    "https://fortunesweave.co.uk/characters/cai",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": "Flame Lord.",
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": true,
+  "isProtagonist": false,
+  "faction": "Ribeira Winds",
+  "routes": [
+    "cai"
+  ],
+  "recruitment": {
+    "cai": {
+      "auto": true
+    },
+    "dietrich": null,
+    "theodora": null,
+    "leda": null
+  },
+  "laterRecruitment": null,
+  "startingClass": "commoner",
+  "startingClassName": "Commoner",
+  "startingLevel": 1,
+  "baseStats": {
+    "hp": 27,
+    "str": 10,
+    "mag": 7,
+    "spd": 8,
+    "dex": 8,
+    "def": 6,
+    "res": 5,
+    "lck": 6,
+    "cha": 5,
+    "bld": null
+  },
+  "growths": {
+    "hp": 45,
+    "str": 45,
+    "mag": 40,
+    "spd": 45,
+    "dex": 45,
+    "def": 35,
+    "res": 35,
+    "lck": 40,
+    "cha": 40
+  },
+  "skills": {
+    "strengths": [
+      "whiteMagic",
+      "riding",
+      "spears",
+      "swords"
+    ],
+    "weaknesses": [
+      "bows",
+      "flying"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Brio",
+    "effect": "Increases movement by 1"
+  },
+  "likes": [
+    "Moving his body",
+    "catching animals"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/8/82/FEFW_Cai_portrait.png",
+    "file": "FEFW_Cai_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Flame Lord (route lord)",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "fire",
+        "status": "unmarked",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "thunder",
+        "status": "unmarked",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "bolganone",
+        "status": "unmarked",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "thoron",
+        "status": "unmarked",
+        "confirmedBy": [
+          "game8"
+        ]
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "unmarked",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "nosferatu",
+        "status": "unmarked",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "seraphim",
+        "status": "unmarked",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "recover",
+        "status": "unmarked"
+      },
+      {
+        "rank": "S",
+        "spell": "warp",
+        "status": "unmarked"
+      }
+    ],
+    "swords": [
+      {
+        "rank": "D",
+        "art": "wrath-strike",
+        "status": "unmarked"
+      },
+      {
+        "rank": "C",
+        "art": "chop",
+        "status": "unmarked"
+      },
+      {
+        "rank": "B",
+        "art": "skysplit",
+        "status": "unmarked"
+      },
+      {
+        "rank": "A",
+        "art": "windsweep",
+        "status": "unmarked"
+      }
+    ],
+    "spears": [
+      {
+        "rank": "D",
+        "art": "tempest-lance",
+        "status": "unmarked"
+      },
+      {
+        "rank": "C",
+        "art": "defending-spear",
+        "status": "unmarked"
+      },
+      {
+        "rank": "B",
+        "art": "holy-spear",
+        "status": "unmarked"
+      },
+      {
+        "rank": "A",
+        "art": "raging-tempest",
+        "status": "unmarked"
+      }
+    ],
+    "axes": [
+      {
+        "rank": "D",
+        "art": "spike",
+        "status": "unmarked"
+      },
+      {
+        "rank": "C",
+        "art": "magic-throw",
+        "status": "unmarked"
+      }
+    ],
+    "bows": [
+      {
+        "rank": "D",
+        "art": "curved-shot",
+        "status": "unmarked"
+      },
+      {
+        "rank": "C",
+        "art": "breakaway-shot",
+        "status": "unmarked"
+      }
+    ],
+    "gauntlets": [
+      {
+        "rank": "D",
+        "art": "mighty-fist",
+        "status": "unmarked"
+      },
+      {
+        "rank": "C",
+        "art": "fading-blow",
+        "status": "unmarked"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Flamekeeper",
+      "level": 5,
+      "effect": "Unit and all allies are unaffected by Underworld Flames and take half damage from attacks while in Underworld Flames."
+    }
+  ],
+  "birthday": "1/25",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "ornius-rider"
+      ],
+      "specialty": [
+        "light-cavalry"
+      ],
+      "advanced": [
+        "bardinger"
+      ],
+      "master": [
+        "orichalda"
+      ],
+      "divine": [
+        "the-cavalier"
+      ]
+    }
+  },
+  "baseStatBonuses": null,
+  "skillRanksObserved": "Swords E+, Spears D, Axes E, Bows E, Gauntlets E, Black Magic E, White Magic E+, Authority E, Infantry E, Riding E+, Heavy Armor E, Flying E",
+  "passives": [
+    "read-the-winds",
+    "vanguard",
+    "dodge",
+    "bows-lv-1",
+    "flitting-flier",
+    "axes-lv-1",
+    "knightly-senses",
+    "attack-formation",
+    "fists-lv-1",
+    "spears-lv-3",
+    "close-quarters",
+    "swords-lv-2",
+    "black-magic-lv-2",
+    "counter-cavalry",
+    "vanguard-plus",
+    "armored-move-plus",
+    "distraction-plus",
+    "dodge-plus",
+    "white-magic-lv-4"
+  ],
+  "bloodmarks": [
+    {
+      "name": "Diadem of Duality",
+      "crest": "Gautier",
+      "effect": "Grants Atk+3 when attacking. Trigger % = 25."
+    },
+    {
+      "name": "Diadem of the Apostle",
+      "crest": "Aubin",
+      "effect": "Grants Hit+20 when attacking. Trigger % = 20."
+    }
+  ]
+}

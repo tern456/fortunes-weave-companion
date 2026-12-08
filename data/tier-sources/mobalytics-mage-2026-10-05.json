@@ -1,0 +1,94 @@
+{
+  "id": "mobalytics-mage-2026-10-05",
+  "site": "Mobalytics",
+  "url": "https://mobalytics.gg/gamebase/guides/fire-emblem-fortunes-weave-mage-tier-list",
+  "date": "2026-10-05",
+  "kind": "character",
+  "focus": "overall",
+  "weight": 0.5,
+  "enabled": false,
+  "difficulty": null,
+  "phase": "part1-2",
+  "gameVersion": "1.0.1",
+  "notes": "Role-specific (mage). B header is 'B Tier (Mage or Healers)'. Unlettered groups: 'Magic Tanks' Ninae, Yang Jie; 'Act 2+ Mages' Talimun, Anatolia, Orchel, Hong Hua (listed but not graded).",
+  "entries": [
+    {
+      "name": "Olympia",
+      "ids": [
+        "olympia"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Bonaventure",
+      "ids": [
+        "bonaventure"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Fabio",
+      "ids": [
+        "fabio"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Sirocco",
+      "ids": [
+        "sirocco"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Dante",
+      "ids": [
+        "dante"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Fianna",
+      "ids": [
+        "fianna"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Mu",
+      "ids": [
+        "mu"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Sofia",
+      "ids": [
+        "sofia"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Tialla",
+      "ids": [
+        "tialla"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Sha Lan",
+      "ids": [
+        "sha-lan"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Ultand",
+      "ids": [
+        "ultand"
+      ],
+      "letter": "B"
+    }
+  ],
+  "bestClassVotes": []
+}

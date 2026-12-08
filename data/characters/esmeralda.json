@@ -1,0 +1,243 @@
+{
+  "id": "esmeralda",
+  "name": "Esmeralda",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Esmeralda",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/esmeralda/",
+    "https://fortunesweave.co.uk/characters/esmeralda",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "female",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "House Lamine",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 3,
+      "renown": 7,
+      "note": "Complete recruitment quest"
+    },
+    "dietrich": {
+      "auto": true
+    },
+    "theodora": {
+      "supportLevel": 3,
+      "renown": 9,
+      "note": "Complete recruitment quest"
+    },
+    "leda": {
+      "supportLevel": 3,
+      "renown": 6,
+      "note": "Complete recruitment quest"
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "commoner",
+  "startingClassName": "Commoner",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 55,
+    "str": 55,
+    "mag": 20,
+    "spd": 35,
+    "dex": 35,
+    "def": 45,
+    "res": 25,
+    "lck": 35,
+    "cha": 30
+  },
+  "skills": {
+    "strengths": [
+      "axes",
+      "heavyArmor",
+      "spears"
+    ],
+    "weaknesses": [
+      "blackMagic",
+      "swords"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Brawn",
+    "effect": "Reduces equipment weight to 80%"
+  },
+  "likes": [
+    "handsome men",
+    "throwing a harpoon",
+    "maintaining fishing gear"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/b/b7/FEFW_Esmeralda_portrait.png",
+    "file": "FEFW_Esmeralda_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "fire",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "thunder",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "bolganone",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "thoron",
+        "status": "unverified"
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "laia",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "restore",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "seraphim",
+        "status": "verified"
+      },
+      {
+        "rank": "A",
+        "spell": "barrier",
+        "status": "unverified"
+      }
+    ],
+    "spears": [
+      {
+        "rank": "D",
+        "art": "tempest-spear",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "art": "focused-throw",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "art": "double-throw",
+        "status": "unverified"
+      }
+    ],
+    "axes": [
+      {
+        "rank": "D",
+        "art": "spike",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "art": "wild-abandon",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Throwing Arm",
+      "level": 20,
+      "effect": "If throwing a spear, grants Hit+10, Atk+2 during combat."
+    },
+    {
+      "name": "Throwing Arm+",
+      "level": 35,
+      "effect": "If throwing a spear, grants Hit+20, Atk+4 during combat."
+    }
+  ],
+  "birthday": "6/19",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "gladiator"
+      ],
+      "specialty": [
+        "armored-ornius-rider"
+      ],
+      "advanced": [
+        "bardinger"
+      ],
+      "master": [
+        "bau-lord"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: Sources differ (union used): turam strengths ['axes', 'heavyArmor', 'spears'] weaknesses []; fortunesweave.co.uk strengths ['axes', 'heavyArmor', 'spears'] weaknesses ['blackMagic', 'swords'].",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "read-the-winds",
+    "vanguard",
+    "bows-lv-1",
+    "flitting-flier",
+    "knightly-senses",
+    "fists-lv-1",
+    "spears-lv-3",
+    "axes-lv-2",
+    "threaten",
+    "close-quarters",
+    "swords-lv-2",
+    "avoid-fatality",
+    "bowblock",
+    "infantry-move",
+    "heavy-break",
+    "build-plus5",
+    "vanguard-plus",
+    "close-quarters-plus"
+  ],
+  "bloodmarks": [
+    {
+      "name": "Diadem of Valor",
+      "crest": "Blaiddyd",
+      "effect": "Multiplies damage by 1.5 when attacking. Trigger % = 3."
+    }
+  ]
+}

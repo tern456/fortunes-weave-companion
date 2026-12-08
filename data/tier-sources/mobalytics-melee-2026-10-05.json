@@ -1,0 +1,115 @@
+{
+  "id": "mobalytics-melee-2026-10-05",
+  "site": "Mobalytics",
+  "url": "https://mobalytics.gg/gamebase/guides/fire-emblem-fortunes-weave-melee-tier-list",
+  "date": "2026-10-05",
+  "kind": "character",
+  "focus": "overall",
+  "weight": 0.5,
+  "enabled": false,
+  "difficulty": null,
+  "phase": "part1-2",
+  "gameVersion": "1.0.1",
+  "notes": "Role-specific (melee) list; S/A+/A explained, last group headed 'B/Alternative' with no reasoning (recorded as B). Tobias suggested as Brigand/Warrior (Advanced-tier, not final class). Weight 0.5 because role-scoped.",
+  "entries": [
+    {
+      "name": "Mu",
+      "ids": [
+        "mu"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Guzran",
+      "ids": [
+        "guzran"
+      ],
+      "letter": "A+"
+    },
+    {
+      "name": "Sirocco",
+      "ids": [
+        "sirocco"
+      ],
+      "letter": "A+"
+    },
+    {
+      "name": "Nuzzuo",
+      "ids": [
+        "nuzzuo"
+      ],
+      "letter": "A+"
+    },
+    {
+      "name": "Nezha",
+      "ids": [
+        "nezha"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Catania",
+      "ids": [
+        "catania"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Diego",
+      "ids": [
+        "diego"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Tobias",
+      "ids": [
+        "tobias"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Halvin",
+      "ids": [
+        "halvin"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Loretta",
+      "ids": [
+        "loretta"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Lilian",
+      "ids": [
+        "lilian"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Ludia",
+      "ids": [
+        "ludia"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Alexandra",
+      "ids": [
+        "alexandra"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Zarcone",
+      "ids": [
+        "zarcone"
+      ],
+      "letter": "B"
+    }
+  ],
+  "bestClassVotes": []
+}

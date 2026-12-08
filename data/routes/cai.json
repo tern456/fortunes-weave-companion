@@ -1,0 +1,101 @@
+{
+  "id": "cai",
+  "name": "Cai's Path",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Fire_Emblem:_Fortune%27s_Weave",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://fortunesweave.co.uk/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "lord": "cai",
+  "obelisk": "Fox Obelisk",
+  "chapters": [
+    {
+      "part": 1,
+      "n": 1,
+      "name": "Uproar in Ribeira"
+    },
+    {
+      "part": 1,
+      "n": 2,
+      "name": "Road to the Capital"
+    },
+    {
+      "part": 1,
+      "n": 3,
+      "name": "Partings and Hope"
+    },
+    {
+      "part": 1,
+      "n": 4,
+      "name": "Festival of the Strong"
+    },
+    {
+      "part": 1,
+      "n": 5,
+      "name": "Cai's Battle"
+    },
+    {
+      "part": 1,
+      "n": 6,
+      "name": "To the Land of Cybele"
+    },
+    {
+      "part": 1,
+      "n": 7,
+      "name": "Opposed Agendas"
+    },
+    {
+      "part": 1,
+      "n": 8,
+      "name": "Unyielding Feelings"
+    },
+    {
+      "part": 1,
+      "n": 9,
+      "name": "Mystery at Aurora's Temple"
+    },
+    {
+      "part": 1,
+      "n": 10,
+      "name": "Precious Time"
+    },
+    {
+      "part": 1,
+      "n": 11,
+      "name": "Dagda's Cauldron"
+    },
+    {
+      "part": 1,
+      "n": 12,
+      "name": "Just One Wish"
+    }
+  ],
+  "perks": [
+    "Animal Mounts: Cai-exclusive World Map mechanic, unlocked at Part I Ch5; captured animals go to Dagsion's Stable in Lowtown (fortunesweave.co.uk)",
+    "Mount Bond Levels: each rank +1 stat and +5% that stat's growth, +5/+25% total over five ranks; unique mounts Rocinan and Bucephalus reach +6 / +30% (fortunesweave.co.uk). KeenGamer: '+5% for each stat point it provides', exclusive to Cai's route",
+    "Farming on world map nodes; animal tending at Lowtown stable (weekly upkeep) (KeenGamer)",
+    "Kindness Quests: special markers to a person in need for Gold and Renown (KeenGamer)",
+    "Mentorship/lessons to unlock classes; available from Cai Part I Ch4 (instructors Castor, Aurora, Bertrand, Centurio per turam.dev citing Game8 JP)"
+  ],
+  "routeLockedClasses": [
+    "caladrius"
+  ],
+  "alsoUnlockable": [
+    "dragoon",
+    "troubadour"
+  ],
+  "paralogues": [
+    "Friendly Match with Brigid's King",
+    "Secret of the Vanished Carriage",
+    "Golden Secret",
+    "Orchel's Regret"
+  ],
+  "deployment": {
+    "part1Chapter1": 3,
+    "part2": 13,
+    "part2Confirmed": true
+  },
+  "part2Recruits": []
+}

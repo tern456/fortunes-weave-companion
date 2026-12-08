@@ -1,0 +1,216 @@
+{
+  "id": "diego",
+  "name": "Diego",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Diego",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/diego/",
+    "https://fortunesweave.co.uk/characters/diego",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": "Fights as a Hunter while a guest on Cai's Path ch. 4.",
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Linaria Dewdrops",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 3,
+      "renown": 10,
+      "note": "Clear Orchel's Paralogue"
+    },
+    "dietrich": {
+      "supportLevel": 3,
+      "renown": 9,
+      "note": "Clear Orchel's Paralogue"
+    },
+    "theodora": {
+      "supportLevel": 2,
+      "renown": 8,
+      "note": "Clear Orchel's Paralogue"
+    },
+    "leda": {
+      "supportLevel": 3,
+      "renown": 8,
+      "note": "Clear Orchel's Paralogue"
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "commoner",
+  "startingClassName": "Commoner",
+  "startingLevel": 6,
+  "baseStats": {
+    "hp": 27,
+    "str": 11,
+    "mag": 5,
+    "spd": 11,
+    "dex": 13,
+    "def": 6,
+    "res": 4,
+    "lck": 8,
+    "cha": 6,
+    "bld": 2
+  },
+  "growths": {
+    "hp": 45,
+    "str": 40,
+    "mag": 20,
+    "spd": 45,
+    "dex": 60,
+    "def": 35,
+    "res": 20,
+    "lck": 35,
+    "cha": 30
+  },
+  "skills": {
+    "strengths": [
+      "bows",
+      "infantry",
+      "swords"
+    ],
+    "weaknesses": [
+      "blackMagic"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Caretaker",
+    "effect": "Adjacent allies cannot suffer a follow-up during combat. Trigger % = 5"
+  },
+  "likes": [
+    "walking through the forest",
+    "gathering medicinal herbs",
+    "Orchel"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/2/2e/FEFW_Diego_portrait.png",
+    "file": "FEFW_Diego_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "bows": [
+      {
+        "rank": null,
+        "art": "warning-shot",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "surprise-shot",
+        "status": "unverified"
+      }
+    ],
+    "swords": [
+      {
+        "rank": null,
+        "art": "sunder",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "skysplit",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "destreza",
+        "status": "unverified"
+      }
+    ],
+    "blackMagic": [
+      {
+        "rank": "B",
+        "spell": "cutting-gale",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      },
+      {
+        "rank": "A",
+        "spell": "ice-blade",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "B",
+        "spell": "silence",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "No Mercy",
+      "level": 20,
+      "effect": "Grants Hit/Crit+5 when making a follow-up."
+    },
+    {
+      "name": "No Mercy+",
+      "level": 35,
+      "effect": "Grants Hit/Crit+10 when making a follow-up."
+    }
+  ],
+  "birthday": "11/4",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "gladiator"
+      ],
+      "specialty": [
+        "myrmidon"
+      ],
+      "advanced": [
+        "shido"
+      ],
+      "master": [
+        "swordmaster"
+      ],
+      "divine": [
+        "the-blade"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: Sources differ (union used): turam strengths ['bows', 'infantry', 'swords'] weaknesses []; fortunesweave.co.uk strengths ['bows', 'infantry', 'swords'] weaknesses ['blackMagic'].",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "dodge",
+    "rein",
+    "rein-plus",
+    "dodge-plus"
+  ]
+}

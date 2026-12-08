@@ -1,0 +1,161 @@
+{
+  "id": "centurio",
+  "name": "Centurio",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Centurio",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/centurio/",
+    "https://fortunesweave.co.uk/characters/centurio",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "spoiler": {
+    "part": 3
+  },
+  "notes": null,
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Temples of Dagda",
+  "routes": [],
+  "recruitment": null,
+  "laterRecruitment": {
+    "part": 3,
+    "text": "Part III: Salvation, Second Section - Complete the 'Rescue Centurio' quest."
+  },
+  "startingClass": null,
+  "startingClassName": null,
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 45,
+    "str": 45,
+    "mag": 25,
+    "spd": 40,
+    "dex": 50,
+    "def": 50,
+    "res": 30,
+    "lck": 30,
+    "cha": 30
+  },
+  "skills": {
+    "strengths": [
+      "axes",
+      "heavyArmor",
+      "spears"
+    ],
+    "weaknesses": [],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Sturdy Corundum",
+    "effect": "For the first combat in enemy's phase, unit takes half damage"
+  },
+  "likes": [
+    "serving Aurora's temple",
+    "patrolling",
+    "board games",
+    "classroom study"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/2/20/FEFW_Centurio_portrait.png",
+    "file": "FEFW_Centurio_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Joins outside the Part I recruitment table",
+  "conflicts": null,
+  "learnset": {
+    "support": [
+      {
+        "rank": null,
+        "art": "lend-defense",
+        "status": "unverified"
+      }
+    ],
+    "axes": [
+      {
+        "rank": null,
+        "art": "spike",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "crash",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "helm-splitter",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "reflecting-dance",
+        "status": "unverified"
+      }
+    ],
+    "spears": [
+      {
+        "rank": null,
+        "art": "tempest-spear",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "defending-spear",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "vanguard-spear",
+        "status": "unverified"
+      }
+    ],
+    "blackMagic": [
+      {
+        "rank": "B",
+        "spell": "bolganone",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      },
+      {
+        "rank": "A",
+        "spell": "thoron",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ]
+  },
+  "birthday": "8/8",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "advanced": [
+        "dreadnought"
+      ],
+      "master": [
+        "castle-knight"
+      ]
+    }
+  },
+  "baseStatBonuses": null,
+  "skillRanksObserved": null
+}

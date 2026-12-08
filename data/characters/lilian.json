@@ -1,0 +1,205 @@
+{
+  "id": "lilian",
+  "name": "Lilian",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Lilian",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/lilian/",
+    "https://fortunesweave.co.uk/characters/lilian",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "female",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Megaira's Beacon",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 2,
+      "renown": 8,
+      "note": "Pay 5,000G"
+    },
+    "dietrich": {
+      "supportLevel": 2,
+      "renown": 8,
+      "note": "Pay 5,000G"
+    },
+    "theodora": {
+      "auto": true
+    },
+    "leda": {
+      "supportLevel": 2,
+      "renown": 7,
+      "note": "Pay 5,000G"
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "commoner",
+  "startingClassName": "Commoner",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 35,
+    "str": 35,
+    "mag": 30,
+    "spd": 40,
+    "dex": 55,
+    "def": 30,
+    "res": 35,
+    "lck": 50,
+    "cha": 25
+  },
+  "skills": {
+    "strengths": [
+      "bows",
+      "infantry"
+    ],
+    "weaknesses": [
+      "gauntlets"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Safety First",
+    "effect": "If foe cannot counter, grants Hit+10 to unit during combat"
+  },
+  "likes": [
+    "Gold coins",
+    "gemstones",
+    "older men",
+    "hunting"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/b/ba/FEFW_Lilian_portrait.png",
+    "file": "FEFW_Lilian_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "fire",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "thunder",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "bolganone",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "thoron",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "restore",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "physic",
+        "status": "unverified"
+      }
+    ],
+    "bows": [
+      {
+        "rank": "D",
+        "art": "curved-shot",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "art": "encloser",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "art": "sneaky-shot",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Upper Hand",
+      "level": 20,
+      "effect": "If unit's hit % = 100, grants Atk+3 when attacking."
+    },
+    {
+      "name": "Upper Hand+",
+      "level": 35,
+      "effect": "If unit's hit % = 100, grants Atk+5 when attacking."
+    }
+  ],
+  "birthday": "8/27",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "hunter"
+      ],
+      "specialty": [
+        "archer"
+      ],
+      "advanced": [
+        "sniper"
+      ],
+      "master": [
+        "bow-adept"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: Sources differ (union used): turam strengths ['bows', 'infantry'] weaknesses []; fortunesweave.co.uk strengths ['bows', 'infantry'] weaknesses ['gauntlets'].",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "evasion",
+    "steady-shot-plus",
+    "infantry-move"
+  ]
+}

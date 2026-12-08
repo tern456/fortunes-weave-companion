@@ -1,0 +1,1404 @@
+{
+  "support": {
+    "summary": "Support is a per-pair relationship value shared across the whole save file (global), not per route; levels never go down even on chapter restart. Recruitment guides express required support with a route's Flame Lord as 1S/2S/3S (support level 1-3). Conversations come in C/B/A ranks; not every pair has all three. There is no romance/marriage system and no S-rank for regular pairs (VGC FAQ, thegameswiki); turam.dev (citing community translation of an IGN guide) reports S scenes exist only with Eshmel (Part III protagonist), requiring support level 5 with Eshmel and choosing that partner at the Part III ending - S is not necessarily romantic. allthings.how claims levels 1-5 (C=2, B=3, A=4, S=5, S only with Eshmel) - CONFLICTS with the 1-3 scale; treat level numbering as uncertain. Before a character is recruited only gifts, meals and theatre-watching raise support; after recruiting also battle adjacency, Link Attacks, arena training, temple service together, world-map feasts, acting, thermae, campfires, dungeon links. Each protagonist tracks their own bond with a character (Cai's bond with X does not fill Dietrich's bond with X), but a given pair's level carries over to every route/replay.",
+    "levels": [
+      "1 (1S)",
+      "2 (2S)",
+      "3 (3S)",
+      "C conversation",
+      "B conversation",
+      "A conversation",
+      "S (Eshmel only, Part III ending; uncertain)"
+    ],
+    "carriesBetweenRoutes": true,
+    "raisedBy": [
+      {
+        "activity": "Gifts",
+        "effect": "Once per character per week in Dagsion. Gain depends on preference: Dislike = 0, Neutral = small, Like = medium, Really like = large, Love = double (selphie1999gaming). First gift is mandatory before recruiting. Gains count toward the route's Flame Lord."
+      },
+      {
+        "activity": "Inn meals",
+        "effect": "Weekly; up to 3 characters (protagonist + up to two guests, or among other characters); raises support between all diners scaled by enjoyment of the food. Recommended as the main support source (rpgsite). VGC says up to three meals per week; frequency disputed."
+      },
+      {
+        "activity": "Theatre",
+        "effect": "Watch (Renown 7; protagonist + a Guest) or act (Renown 8; recruited only); good boost if they enjoy the performance."
+      },
+      {
+        "activity": "Battle adjacency / Link Attacks",
+        "effect": "Ending a turn by attacking while adjacent gives a small boost; Link Attacks in Clashes also raise support (recruited units only)."
+      },
+      {
+        "activity": "Arena training",
+        "effect": "Support with training participants (recruited units)."
+      },
+      {
+        "activity": "Temple service together, world-map feasts, Thermae baths",
+        "effect": "Raise support among recruited units (allthings.how)."
+      },
+      {
+        "activity": "Campfires / dungeon Links / Adventure Guide heart tasks",
+        "effect": "Award support points (thegameswiki)."
+      },
+      {
+        "activity": "Feeding the Pale Raven",
+        "effect": "Weekly; raises a chosen character's support with Eshmel (applies in Part III)."
+      },
+      {
+        "activity": "Tea",
+        "effect": "No tea-party mechanic found in any source (tea items exist only as gifts, e.g. Eastern Tea Leaves, Morfis Tea, Fodlan Tea)."
+      }
+    ],
+    "sources": [
+      "https://www.rpgsite.net/guide/21393-how-to-raise-support-level-quickly-in-fire-emblem-fortunes-weave",
+      "https://videogameschronicle.com/guide/fire-emblem-fortunes-weave-fastest-way-to-raise-support-ranks",
+      "https://videogameschronicle.com/guide/fire-emblem-fortunes-weave-faq-the-biggest-questions-answered",
+      "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/supports",
+      "https://allthings.how/?p=231199",
+      "https://allthings.how/?p=220457",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/support-s-report/",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/carryover-guide/",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/scouting-basics/",
+      "https://www.rpgsite.net/guide/21394-fire-emblem-fortunes-weave-new-game-guide-what-carries-over-how-replay-function-works",
+      "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/",
+      "https://gameoverdrive.com.br/fire-emblem-fortunes-weave-melhores-presentes-personagens/",
+      "https://www.rpgsite.net/guide/21391-fire-emblem-fortunes-weave-recruitment-guide-all-characters-in-game-how-to-recruit-them"
+    ]
+  },
+  "calendar": {
+    "summary": "Part I runs on an in-game calendar (dates written M/D; Part I free time spans roughly 2/20-11/27 depending on route). Each in-game day is four six-hour periods (0:00-5:59, 6:00-11:59, 12:00-17:59, 18:00-23:59); each period is one Turn. Time only advances when you spend a Turn (e.g. world-map travel: one Turn covers three dots of movement, deserts are slower; resting). Dagsion city activities (training, temple service, meals, gifts, theatre etc.) are limited per week rather than per day, and many cost Motivation and/or Gold instead of Turns. Weekly allowances reset every Sunday and unused allowances are lost. Chapters 1-3 mostly have no free time; from Ch3/Ch4 each chapter has a free-time window ending in a fixed battle date. Date-specific events (paralogue requests, arena matches, theatre performances, temple deity days, some optional scenes at set hours) are missed permanently if the date passes, except by replaying the chapter. The app plan's 'four daily turns split between training, exploring and relationships' is only partly right: there ARE four turns (six-hour blocks) per day, but social/training actions are capped weekly, not split from those four turns.",
+    "turnsPerDay": 4,
+    "activities": [
+      {
+        "name": "Gift-giving",
+        "effect": "Once per character per week, in Dagsion. First gift is required before recruiting and unlocks meal invitations / reveals recruitment requirements; raises support with the route's Flame Lord based on preference."
+      },
+      {
+        "name": "Inn meals",
+        "effect": "Weekly; each meal option once per week; up to three characters (protagonist + guests); raises support between all diners based on how much they enjoy the food; restores HP/spell uses and Motivation; half price on Sunday."
+      },
+      {
+        "name": "Arena training",
+        "effect": "Each option once per week; costs Gold and Motivation (one session reported at 300G); pairs characters, raises skill EXP and support with participants; discounted on weekends (half price Sat/Sun reported)."
+      },
+      {
+        "name": "Temple service",
+        "effect": "Once per week; costs Motivation; raises Blessing (Bless) Level of that temple's god and Renown; deities have designated days; Sunday reportedly favours every temple."
+      },
+      {
+        "name": "Feed the Pale Raven (white raven)",
+        "effect": "Once per week; raises a chosen character's support with Eshmel, which takes effect in Part III."
+      },
+      {
+        "name": "Theatre",
+        "effect": "One choice per week: watch (Renown 7; can include protagonist + a Guest) or act (Renown 8; recruited units only). Raises support if they enjoy the performance. Acting prevents watching that week."
+      },
+      {
+        "name": "Thermae baths",
+        "effect": "Each option once per week; Renown 8 required; raises support between recruited units."
+      },
+      {
+        "name": "Fortune-telling",
+        "effect": "Once per week (effect not documented in sources)."
+      },
+      {
+        "name": "Stable care / feeding animals",
+        "effect": "Cai's path only; one unit per animal; listed as daily on turam.dev, weekly on allthings.how."
+      },
+      {
+        "name": "Arena spectating",
+        "effect": "Optional; grants extra XP. Date-specific matches are missable."
+      },
+      {
+        "name": "Subquests / route quests / paralogue requests",
+        "effect": "Taken from NPCs in Dagsion; each has an end date; reward Gold, Renown, items."
+      },
+      {
+        "name": "World-map exploration / dungeons / campfires",
+        "effect": "Travel costs Turns; campfires restore HP and give support points; dungeon Links raise support between participants."
+      },
+      {
+        "name": "Battle adjacency / Link Attacks",
+        "effect": "End a turn attacking next to an ally, or Link Attack in Clashes, for small support gains (recruited units only)."
+      }
+    ],
+    "sources": [
+      "https://nerdschalk.com/fire-emblem-fortunes-weave-calendar-checklist/",
+      "https://allthings.how/?p=206717",
+      "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/motivation",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/weekly-routine/",
+      "https://mobalytics.gg/gamebase/guides/fire-emblem-fortunes-weave-weekly-prioritization",
+      "https://gameoverdrive.com.br/fire-emblem-fortunes-weave-melhores-presentes-personagens/",
+      "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough",
+      "https://www.rpgsite.net/guide/21212-fire-emblem-fortunes-weave-part-i-dietrichs-path-walkthrough",
+      "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough",
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-leda-s-path-walkthrough"
+    ]
+  },
+  "giftPrefs": [
+    {
+      "character": "bonaventure",
+      "likes": [
+        "Any Garum (really liked)",
+        "Any Ghosh (really liked)",
+        "Any Shosh (really liked)",
+        "Any Coffee (really liked)"
+      ],
+      "dislikes": [],
+      "source": "https://raiderking.com/?p=26384"
+    },
+    {
+      "character": "buccar",
+      "likes": [
+        "All Ghosh (really liked)",
+        "All Shosh (really liked)"
+      ],
+      "dislikes": [],
+      "source": "https://raiderking.com/?p=26384"
+    },
+    {
+      "character": "dietrich",
+      "likes": [
+        "Any Pastries (not Coffee) (really liked)"
+      ],
+      "dislikes": [
+        "Any Coffee (disliked)"
+      ],
+      "source": "https://raiderking.com/?p=26384"
+    },
+    {
+      "character": "fabio",
+      "likes": [
+        "Any Ghosh (really liked)",
+        "Any Coffee (really liked)"
+      ],
+      "dislikes": [],
+      "source": "https://raiderking.com/?p=26384"
+    },
+    {
+      "character": "fianna",
+      "likes": [
+        "Any Coffee (really liked)"
+      ],
+      "dislikes": [],
+      "source": "https://raiderking.com/?p=26384"
+    },
+    {
+      "character": "goliath",
+      "likes": [
+        "All Ghosh (really liked)",
+        "All Shosh (really liked)"
+      ],
+      "dislikes": [],
+      "source": "https://raiderking.com/?p=26384"
+    },
+    {
+      "character": "guzran",
+      "likes": [
+        "All Ghosh (really liked)"
+      ],
+      "dislikes": [],
+      "source": "https://raiderking.com/?p=26384"
+    },
+    {
+      "character": "halvin",
+      "likes": [
+        "All Cervi (really liked)"
+      ],
+      "dislikes": [],
+      "source": "https://raiderking.com/?p=26384"
+    },
+    {
+      "character": "jasmine",
+      "likes": [
+        "Any Milk (really liked)",
+        "Any Cervi (really liked)",
+        "Any Pastries (really liked)"
+      ],
+      "dislikes": [],
+      "source": "https://raiderking.com/?p=26384"
+    },
+    {
+      "character": "jester",
+      "likes": [
+        "Any Garum (really liked)"
+      ],
+      "dislikes": [],
+      "source": "https://raiderking.com/?p=26384"
+    },
+    {
+      "character": "leda",
+      "likes": [
+        "Any Ghosh (really liked)"
+      ],
+      "dislikes": [],
+      "source": "https://raiderking.com/?p=26384"
+    },
+    {
+      "character": "majide",
+      "likes": [
+        "Any Ghosh (really liked)"
+      ],
+      "dislikes": [],
+      "source": "https://raiderking.com/?p=26384"
+    },
+    {
+      "character": "mikaela",
+      "likes": [
+        "Any Ghosh (really liked)",
+        "Any Coffee (really liked)"
+      ],
+      "dislikes": [],
+      "source": "https://raiderking.com/?p=26384"
+    },
+    {
+      "character": "mu",
+      "likes": [
+        "All Cervi (really liked)"
+      ],
+      "dislikes": [],
+      "source": "https://raiderking.com/?p=26384"
+    },
+    {
+      "character": "nuzzuo",
+      "likes": [
+        "Any Garum (really liked)",
+        "Any Coffee (really liked)"
+      ],
+      "dislikes": [],
+      "source": "https://raiderking.com/?p=26384"
+    },
+    {
+      "character": "sirocco",
+      "likes": [
+        "All Ghosh (really liked)"
+      ],
+      "dislikes": [],
+      "source": "https://raiderking.com/?p=26384"
+    },
+    {
+      "character": "sofia",
+      "likes": [
+        "Any Milk (really liked)",
+        "Any Cervi (really liked)",
+        "Any Pastries (really liked)",
+        "Any Garum (really liked)",
+        "Any Coffee (really liked)"
+      ],
+      "dislikes": [],
+      "source": "https://raiderking.com/?p=26384"
+    },
+    {
+      "character": "talimun",
+      "likes": [
+        "All Ghosh (really liked)"
+      ],
+      "dislikes": [],
+      "source": "https://raiderking.com/?p=26384"
+    },
+    {
+      "character": "theodora",
+      "likes": [],
+      "dislikes": [
+        "Any Reading Material (disliked)"
+      ],
+      "source": "https://raiderking.com/?p=26384"
+    },
+    {
+      "character": "yang-jie",
+      "likes": [
+        "Any Ghosh (really liked)"
+      ],
+      "dislikes": [],
+      "source": "https://raiderking.com/?p=26384"
+    },
+    {
+      "character": "zarcone",
+      "likes": [],
+      "dislikes": [
+        "Any Coffee (disliked)"
+      ],
+      "source": "https://raiderking.com/?p=26384"
+    },
+    {
+      "character": "alexandra",
+      "likes": [
+        "Mane Ornament",
+        "Garum",
+        "Alecto Garum",
+        "Smooth Garum",
+        "Horse Grooming Kit",
+        "Beard Grass",
+        "Pegasus Painting",
+        "Horse items"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "anatolia",
+      "likes": [
+        "Eastern Black Silk",
+        "Tales of a Master",
+        "Tales of Adventure",
+        "Bagua Divination Set",
+        "Books",
+        "Fashion items"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "benditz",
+      "likes": [
+        "Eastern Love Story",
+        "Weapons",
+        "Military items",
+        "Boardgames"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "bonaventure",
+      "likes": [
+        "Rare Spices",
+        "Village Recipes",
+        "Books"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "buccar",
+      "likes": [
+        "Rare Spices",
+        "Village Recipes",
+        "Mature Ghosh",
+        "Volcano Ghosh",
+        "Military and training items"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "cai",
+      "likes": [
+        "Mane Ornament",
+        "Horse Grooming Kit",
+        "Beard Grass",
+        "Horse and training items"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "catania",
+      "likes": [
+        "Gaudy Bangle",
+        "Common Coffee",
+        "Select Coffee",
+        "Paintings",
+        "Rare items"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "dadao",
+      "likes": [
+        "Strategy Manuscript",
+        "Tales of Adventure",
+        "Poems of the Greats",
+        "Cervi beverages",
+        "Yarc Milk",
+        "Honey Milk",
+        "Jamel Milk",
+        "Potted Vegetables",
+        "Pastry Cookbook",
+        "Pastries",
+        "Saraminian Sweets",
+        "Huge Fish Eyeball"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "dante",
+      "likes": [
+        "Coffee",
+        "Books"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "diego",
+      "likes": [
+        "Decorative Arrows",
+        "Joint Relief Gloves",
+        "Bow Maintenance Kit",
+        "Archery items",
+        "Books",
+        "Boardgames"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "dietrich",
+      "likes": [
+        "Ginji Cervi",
+        "Honey Milk",
+        "Pastry Cookbook",
+        "Protection Figurine",
+        "Honey Pastries",
+        "Paintings"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "esmeralda",
+      "likes": [
+        "Tales of Adventure",
+        "Eastern Earrings",
+        "Home-Recipe Book",
+        "Pastry Cookbook",
+        "Village Recipes",
+        "Kitten Figurine",
+        "Flexible Fishing Rod",
+        "Gaudy Bangle",
+        "Pastries",
+        "Saraminian Sweets",
+        "Garum",
+        "Alecto Garum",
+        "Smooth Garum",
+        "Huge Fish Eyeball",
+        "Herbal Recipe Guide",
+        "Sharp Fishhook",
+        "Training Bracelet",
+        "Eastern Tea Leaves"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "fabio",
+      "likes": [
+        "Jade Ghosh",
+        "Coffee"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "fianna",
+      "likes": [
+        "Strong Seasonings",
+        "Books",
+        "Coffee",
+        "Tea"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "gaitz",
+      "likes": [
+        "Common Coffee",
+        "Orgus Coffee",
+        "Horse Grooming Kit",
+        "Mane Ornament",
+        "Beard Grass",
+        "Weapons",
+        "Tea",
+        "Horse items"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "goliath",
+      "likes": [
+        "Coffee",
+        "Boardgames"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "guzran",
+      "likes": [
+        "Strategy Manuscript",
+        "Tales of Adventure",
+        "Volcano Ghosh",
+        "Southern Ghosh",
+        "Young Ghosh",
+        "Mature Ghosh",
+        "Light Shosh",
+        "Jade Ghosh",
+        "Mature Shosh",
+        "Sun Ghosh",
+        "Secret Ghosh",
+        "Aromatic Shosh",
+        "Rustic Ghosh",
+        "Common Coffee",
+        "Select Coffee",
+        "Southern Coffee",
+        "Orgus Coffee",
+        "Eastern Tea Leaves",
+        "Wing Fletching",
+        "Huge Fish Eyeball",
+        "Strong Seasonings"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "halvin",
+      "likes": [
+        "Potted Vegetables",
+        "Gaudy Bangle",
+        "Simple Pastries",
+        "Garum",
+        "Magic Set",
+        "Vegetables"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "inyoni",
+      "likes": [
+        "Decorative Arrows",
+        "Joint Relief Gloves",
+        "Bow Maintenance Kit",
+        "Archery items",
+        "Fishing items"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "io",
+      "likes": [
+        "Mane Ornament",
+        "Horse Grooming Kit",
+        "Beard Grass",
+        "Common Coffee",
+        "Horse Items"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "jasmine",
+      "likes": [
+        "Rare Spices",
+        "Garum",
+        "Boardgames",
+        "Cooking items"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "jester",
+      "likes": [
+        "Crafting Knives",
+        "Pastries",
+        "Saraminian Sweets",
+        "Fashion items"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "kiroc",
+      "likes": [
+        "Select Coffee",
+        "Flowers",
+        "Fashion items"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "leda",
+      "likes": [
+        "Paintings",
+        "Gemstones",
+        "Fashion items"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "lilian",
+      "likes": [
+        "Strategy Manuscript",
+        "Tales of Adventure",
+        "Eastern Tea Leaves",
+        "Eastern Earrings",
+        "Poems of the Greats",
+        "Blue Rose Bouquet",
+        "Fashion items",
+        "Flowers"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "loretta",
+      "likes": [
+        "Pastries",
+        "Sweets"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "ludia",
+      "likes": [
+        "Eastern Love Story",
+        "Aromatic Shosh",
+        "Everyday Scenes",
+        "Paintings",
+        "Books",
+        "Coffee"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "lysander",
+      "likes": [
+        "Wing Fletching",
+        "Dagda Beard Grass",
+        "Horse-Grooming Kit",
+        "Eastern Tea Leaves",
+        "Imitation Medal",
+        "Ceremonial Spear",
+        "Training Pillar",
+        "Training Weights",
+        "Weapons",
+        "Training items"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "majide",
+      "likes": [
+        "Mature Ghosh",
+        "Fermented beverages"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "mikaela",
+      "likes": [
+        "Tales of Adventure",
+        "Volcano Ghosh",
+        "Rustic Ghosh",
+        "Southern Ghosh",
+        "Young Ghosh",
+        "Sun Ghosh",
+        "Jade Ghosh",
+        "Secret Ghosh",
+        "Mature Ghosh",
+        "Mature Shosh",
+        "Light Shosh",
+        "Aromatic Shosh",
+        "Wing Fletching",
+        "Home-Recipe Book",
+        "Village Recipes",
+        "Pastry Cookbook",
+        "Rare Spices",
+        "Garum",
+        "Alecto Garum",
+        "Common Coffee",
+        "Select Coffee",
+        "Southern Coffee",
+        "Huge Fish Eyeball",
+        "Herbal Recipe Guide",
+        "Strong Seasonings",
+        "Orgus Coffee",
+        "Eastern Tea Leaves"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "mu",
+      "likes": [
+        "Yarc Milk",
+        "Jamel Milk",
+        "Weak Cervi",
+        "Candy Crystals",
+        "Cervi beverages",
+        "Pastries",
+        "Coffee"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "nezha",
+      "likes": [
+        "Strategy Manuscript",
+        "Tales of Adventure",
+        "Wing Fletching",
+        "Sturdy Rucksack",
+        "Training Bracelet",
+        "Eastern Tea Leaves",
+        "Pickled Bulbs",
+        "Vegetables",
+        "Boardgames"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "ninae",
+      "likes": [
+        "Strategy Manuscript",
+        "Tales of Adventure",
+        "Eastern Black Silk",
+        "Eastern Tea Leaves",
+        "Paintings",
+        "Flowers"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "noctula",
+      "likes": [
+        "Training Bracelet",
+        "Training Pillar",
+        "Training Weights",
+        "Training items"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "nuzzuo",
+      "likes": [
+        "Common Coffee",
+        "Select Coffee",
+        "Training Bracelet",
+        "Outdoor Cooking Set",
+        "Vegetables",
+        "Cooking items"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "nydine",
+      "likes": [
+        "Strategy Manuscript",
+        "Tales of Adventure",
+        "Wing Fletching",
+        "Kitten Figurine",
+        "Eastern Love Story",
+        "Sturdy Rucksack",
+        "Training Bracelet",
+        "Eastern Tea Leaves",
+        "Decorative Arrows",
+        "Joint Relief Gloves",
+        "Bow Maintenance Kit",
+        "Horse Grooming Kit",
+        "Archery items",
+        "Horse items",
+        "Books"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "olympia",
+      "likes": [
+        "Tales of Adventure",
+        "Orgus Coffee",
+        "Eastern Tea Leaves",
+        "Eastern Earrings",
+        "Gaudy Bangle",
+        "Skin Balm",
+        "Coffee Pastries",
+        "Common Coffee",
+        "Select Coffee",
+        "Southern Coffee",
+        "Paintings",
+        "Flowers",
+        "Boardgames"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "peppe",
+      "likes": [
+        "Cervi beverages",
+        "Pastry Cookbook",
+        "Sweets"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "peter",
+      "likes": [
+        "Yarc Milk",
+        "Ginji Cervi",
+        "Strong Cervi",
+        "Weak Cervi",
+        "Mature Dried Cervi",
+        "Wing Fletching",
+        "Kitten Figurine",
+        "Pastry Cookbook",
+        "Simple Pastries",
+        "Mellow Pastries",
+        "Coffee Pastries",
+        "Saraminian Sweets",
+        "Dagda Beard Grass",
+        "Fragrant Pastries",
+        "Eastern Tea Leaves"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "seteth",
+      "likes": [
+        "Strategy Manuscript",
+        "Tales of Adventure",
+        "Poems of the Greats",
+        "Home-Recipe Book",
+        "Flexible Fishing Rod",
+        "Pastry Cookbook",
+        "Village Recipes",
+        "Sturdy Rucksack",
+        "Trader's Handbook",
+        "Common Coffee",
+        "Select Coffee",
+        "Southern Coffee",
+        "Huge Fish Eyeball",
+        "Herbal Recipe Guide",
+        "Sharp Fishhook",
+        "Orgus Coffee",
+        "Eastern Tea Leaves"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "sha-lan",
+      "likes": [
+        "Pastry Cookbook",
+        "Tea",
+        "Cooking items"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "simon",
+      "likes": [
+        "Vegetables"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "sirocco",
+      "likes": [
+        "Eastern Love Story",
+        "Young Shosh",
+        "Pack of Pastels",
+        "Fermented beverages",
+        "Portrait of Yu Phas",
+        "Paintings",
+        "Books"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "sofia",
+      "likes": [
+        "Yarc Milk",
+        "Ginji Cervi",
+        "Honey Milk",
+        "Honey Pastries",
+        "Garum",
+        "Sweets",
+        "Cooking items"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "talimun",
+      "likes": [
+        "Fermented beverages",
+        "Boardgames",
+        "Uncommon and rare books",
+        "Paintings"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "theodora",
+      "likes": [
+        "Portrait of Yu Phas",
+        "Sturdy Rucksacks",
+        "Coffee",
+        "Training items",
+        "Fashion items",
+        "Cooking items"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "tialla",
+      "likes": [
+        "Yarc Milk",
+        "Jamel Milk",
+        "Ginji Cervi",
+        "Mature Dried Cervi",
+        "Weak Cervi",
+        "Strong Cervi",
+        "Strategy Manuscript",
+        "Home-Recipe Book",
+        "Pastry Cookbook",
+        "Eastern Love Story",
+        "Village Recipes",
+        "Trader's Handbook",
+        "Garum",
+        "Alecto Garum",
+        "Smooth Garum",
+        "Tales of Adventure",
+        "Herbal Recipe Guide",
+        "Strong Seasonings",
+        "Eastern Tea Leaves",
+        "Pickled Bulbs",
+        "Boardgames"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "tobias",
+      "likes": [
+        "Fermented beverages"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "ultand",
+      "likes": [
+        "Eastern Love Story",
+        "Garum",
+        "Books",
+        "Cooking items"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "ursula",
+      "likes": [
+        "Kitten Figurine",
+        "Mane Ornament",
+        "Eastern Love Story",
+        "Pack of Pastels",
+        "Coffee",
+        "Boardgames",
+        "Books",
+        "Paintings",
+        "Flowers"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "yang-jie",
+      "likes": [
+        "The Works of Dante",
+        "Common Coffee",
+        "Fermented beverages",
+        "Books"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    },
+    {
+      "character": "zarcone",
+      "likes": [
+        "Potted Vegetables",
+        "Vegetables"
+      ],
+      "dislikes": [],
+      "source": "https://selphie1999gaming.com/game-guides/fire-emblem-fortunes-weave/fire-emblem-fortunes-weave-gifts-for-all-characters/"
+    }
+  ],
+  "combat": {
+    "formulas": [
+      {
+        "id": "attackSpeed",
+        "formula": "AS = (Spd + Bld) - equipped weapon weight",
+        "confirmed": false,
+        "note": "Stated for Fortune's Weave by an allthings.how class guide (matches the app's current formula), but single-source and no datamine. The in-game Build flavor text (via Fire Emblem Wiki) reads 'Build. Reduces attack speed cost of heavy weapons and equipment', which reads more like Engage's Spd - max(0, Wt - Bld), where Build only cancels weight and never adds AS. Fire Emblem Wiki has NO Fortune's Weave row in its attack speed calculation table. Stat name 'Build' / abbreviation 'Bld' is confirmed (FE Wiki flavor text, criticalhits stats guide; Goliath's Heavyweight Class grants +5 Build per Siliconera). A third source (criticalhits.com.br) gives 'Spd - (Wt - Str)', which looks like an older-series formula and conflicts with Build's described role, so it is not used.",
+        "source": "https://allthings.how/fire-emblem-fortune-s-weave-class-guide-all-tiers-and-masteries/"
+      },
+      {
+        "id": "attackSpeed",
+        "formula": "Build: 'Reduces attack speed cost of heavy weapons and equipment' (in-game flavor text; suggests AS = Spd - max(0, Wt - Bld), as in Engage)",
+        "confirmed": false,
+        "note": "The flavor text is confirmed for FW, but the exact arithmetic is not. The Engage formula Spd - (Wt - Bld) with (Wt - Bld) min 0 comes from https://fireemblemwiki.org/wiki/AS and is an assumption by analogy. Recommend clamping weight penalty at 0 until verified; the two candidates differ only when Bld > Wt.",
+        "source": "https://fireemblemwiki.org/wiki/Cn"
+      },
+      {
+        "id": "doubling",
+        "formula": "Follow-up if (unit AS - target AS) >= 4",
+        "confirmed": true,
+        "note": "Fire Emblem Wiki lists this threshold for Fortune's Weave, and the in-game AS flavor text says 'If at least 4 higher than foe's, unit can make a follow-up attack.' It also appears in fortunesweave.co.uk getting-started and allthings.how.",
+        "source": "https://fireemblemwiki.org/wiki/AS"
+      },
+      {
+        "id": "physDamage",
+        "formula": "Damage = (Str + weapon Mt x effectiveness + combat art Mt + bonuses) - target Def",
+        "confirmed": false,
+        "note": "This is the Three Houses formula (FE Wiki Strength page). It is ASSUMED for FW because FE Wiki states FW gameplay is based on Three Houses. No FW source publishes a damage formula. FW-specific modifiers reported: swords deal 1.2x damage on a follow-up hit, and axes have a 5-damage floor on any hit that lands. Both are marked unverified preview data at https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/weapons.",
+        "source": "https://fireemblemwiki.org/wiki/Str"
+      },
+      {
+        "id": "magDamage",
+        "formula": "Damage = (Mag + spell Mt x effectiveness + bonuses) - target Res",
+        "confirmed": false,
+        "note": "ASSUMED from Three Houses. fortunesweave.co.uk says 'Magic is aimed at Resilience, not Defense' (single-source, marked unconfirmed). The in-game stat screen calls Res 'Resilience' (Rsl). Magic is effective vs Armored.",
+        "source": "https://fortunesweave.co.uk/guide/combat"
+      },
+      {
+        "id": "hit",
+        "formula": "Physical: weapon Hit + Dex + bonuses; Magic: Hit + (Dex + Lck)/2 + bonuses; bows lose 20 per tile beyond 2",
+        "confirmed": false,
+        "note": "ASSUMED from Three Houses (FE Wiki Hit rate page). For FW, only the flavor text 'Hit rate. Determines the odds of landing an attack' and 'Dex determines hit and crit' (criticalhits) are confirmed. Displayed hit is presumably Hit - target Avoid as in TH.",
+        "source": "https://fireemblemwiki.org/wiki/Hit_rate"
+      },
+      {
+        "id": "avoid",
+        "formula": "Physical Avo = AS + terrain + bonuses; Magic Avo = (Spd + Lck)/2 + bonuses",
+        "confirmed": false,
+        "note": "ASSUMED from Three Houses (FE Wiki Speed page). The FW Speed flavor text, 'Contributes to Avo. Also affects attack speed', is consistent. FW terrain values: thegameswiki lists Thicket/Forest Avo +30, Deep Thicket +40, Wasteland/Desert Avo -20 (desert and swamp cost 2 Mov), while the allthings.how combat tutorial says Thicket +20. These CONFLICT. Gauntlets grant extra evasion.",
+        "source": "https://fireemblemwiki.org/wiki/Spd"
+      },
+      {
+        "id": "other",
+        "formula": "Terrain: Thicket/Forest Avo +30; Deep Thicket Avo +40; Wasteland/Desert Avo -20",
+        "confirmed": true,
+        "note": "This is FW data from a community wiki. It conflicts with allthings.how, which says Thicket gives +20 Avoid (https://allthings.how/fire-emblem-fortune-s-weave-combat-training-tutorial-explained/). Treat as tentative.",
+        "source": "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/combat-system"
+      },
+      {
+        "id": "crit",
+        "formula": "Crit = weapon Crit + (Dex + Lck)/2 + bonuses; crit damage x3",
+        "confirmed": false,
+        "note": "The rate formula is ASSUMED from Three Houses. 'Critical hits deal triple damage' is stated for FW by thegameswiki and the criticalhits stats guide. Every published FW weapon has base Crit 0 (thegameswiki weapons).",
+        "source": "https://fireemblemwiki.org/wiki/Critical_hit"
+      },
+      {
+        "id": "other",
+        "formula": "Critical hit damage = x3",
+        "confirmed": true,
+        "note": "Stated for FW by a community wiki and the criticalhits.com.br stats guide.",
+        "source": "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/combat-system"
+      },
+      {
+        "id": "critAvoid",
+        "formula": "Crit avoid (Ddg) = Lck + bonuses (effective crit = Crit - target Ddg)",
+        "confirmed": false,
+        "note": "FW stat screen has 'Ddg' (crit avoid) influenced by Luck per criticalhits.com.br; exact formula ASSUMED from Three Houses (Dodge = Luck). Mount bond skills add 'Cavalry critical avoid +5/+10' (turam.dev Wild Horse).",
+        "source": "https://criticalhits.com.br/dicas/fire-emblem-fortunes-weave-guia-completo-de-estatisticas/"
+      },
+      {
+        "id": "effective",
+        "formula": "Effective (orange icon): Might x2; Effective+ (red icon): Might x3. Multiplier applies to weapon/gambit Might only, not final damage.",
+        "confirmed": true,
+        "note": "Stated for FW by thegameswiki (Bonus Damage, Combat System, Weapons pages), and fortunesweave.co.uk getting-started says 'roughly 2x-3x damage'. The forecast shows which tier applies.",
+        "source": "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/bonus-damage"
+      },
+      {
+        "id": "triangle",
+        "formula": "No weapon triangle",
+        "confirmed": true,
+        "note": "'The rock-paper-scissors weapon triangle familiar from most of the series does not exist in this game.' Weapon-type identity comes from traits instead: swords x1.2 on follow-up, gauntlets more evasive, axes low hit/high Mt with a 5-damage floor, spears effective vs cavalry, magic effective vs armored.",
+        "source": "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/combat-system"
+      },
+      {
+        "id": "blaze",
+        "formula": "Blaze Art costs HP and fills the Blaze Gauge; at half gauge the unit enters Overblaze (stat and Blaze Art boost); at full gauge the unit Bursts: Overblaze ends and the unit's HP is halved for the rest of the battle",
+        "confirmed": true,
+        "note": "CONFIRMED that a full gauge halves HP for the rest of the battle (FE Wiki main page; thegameswiki Blaze Arts adds that buffs are stripped). fortunesweave.co.uk getting-started says it 'reduces your unit's max HP once it is full', which is consistent. Blaze Arts are chosen manually and cannot trigger on counterattacks. Cursed weapons and items also raise the gauge; with cursed treasures the gauge 'stops at halfway and their maximum HP drops much faster' (fortunesweave.co.uk, single source). The 'Curse' value on weapons is undocumented. Whether 'halved' means current or max HP is not specified: FE Wiki says 'health is halved', fortunesweave.co.uk says 'reduces max HP'.",
+        "source": "https://fireemblemwiki.org/wiki/Fire_Emblem:_Fortune%27s_Weave"
+      },
+      {
+        "id": "other",
+        "formula": "Combat Arts consume weapon Uses (durability); normal attacks cost no durability. Arts add Mt/Hit/Crit bonuses; some have restrictions (e.g. Armored Blow cannot follow up). Costs range 2-8 durability.",
+        "confirmed": true,
+        "note": "Combat Arts are confirmed by the official Direct (Gematsu). The durability details come from a community wiki.",
+        "source": "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/combat-arts"
+      },
+      {
+        "id": "other",
+        "formula": "Charm (Cha) increases gambit effectiveness / gambit hit rate",
+        "confirmed": false,
+        "note": "fortunesweave.co.uk battalions says 'Charm increases the effectiveness of Gambits', and criticalhits says Cha 'increases gambit hit rate' (TH-identical wording). No numeric formula exists. No other combat role for Charm is documented.",
+        "source": "https://fortunesweave.co.uk/wiki/battalions"
+      },
+      {
+        "id": "other",
+        "formula": "Battalions/Gambits: infantry only; mounted units (horse, Ornius, flier) cannot use battalions. Authority rank must be >= battalion level. In Part I only Theodora's team can assign battalions. Gambit Effective+ uses x3 Might.",
+        "confirmed": true,
+        "note": "No battalion stat bonuses are documented. 'No individual Battalion has been documented anywhere yet.' Gambits are unavailable in Clashes.",
+        "source": "https://fortunesweave.co.uk/wiki/battalions"
+      },
+      {
+        "id": "other",
+        "formula": "Weapon ranks E to A; ranks unlock named skills and combat arts at set letter grades and gate weapon equips",
+        "confirmed": true,
+        "note": "No passive numeric rank bonus (TH-style hit or might per rank) is documented for FW.",
+        "source": "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/weapons"
+      }
+    ],
+    "effectiveness": [
+      {
+        "against": "Cavalry (Ornius Rider, Charioteer, Light Cavalry, Bardinger, Cataphract, Elephant Rider)",
+        "multiplier": null,
+        "weapons": [
+          "Ridersbane",
+          "Horsekiller Bow",
+          "Zanbato",
+          "spears (class)"
+        ],
+        "source": "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/bonus-damage"
+      },
+      {
+        "against": "Armored (Soldier, Armored Knight, Cataphract, Dreadnought)",
+        "multiplier": null,
+        "weapons": [
+          "Flyssa",
+          "Hammer",
+          "Halberd",
+          "Magic"
+        ],
+        "source": "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/bonus-damage"
+      },
+      {
+        "against": "Flying (Wing Soldier, Dragoon)",
+        "multiplier": null,
+        "weapons": [
+          "Wind",
+          "Cutting Gale",
+          "Glass Wheel",
+          "Longbow",
+          "Grounder (art)",
+          "Disturbing Volley (gambit, Effective+ x3)",
+          "bows"
+        ],
+        "source": "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/bonus-damage"
+      },
+      {
+        "against": "Flying (bows)",
+        "multiplier": 3,
+        "weapons": [
+          "bows"
+        ],
+        "source": "https://allthings.how/fire-emblem-fortune-s-weave-combat-training-tutorial-explained/"
+      },
+      {
+        "against": "Beast (Yarc, Striped Wolf)",
+        "multiplier": null,
+        "weapons": [
+          "Hunter's Bow"
+        ],
+        "source": "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/bonus-damage"
+      },
+      {
+        "against": "Undead (Skellion)",
+        "multiplier": null,
+        "weapons": [
+          "Seraphim"
+        ],
+        "source": "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/bonus-damage"
+      },
+      {
+        "against": "Dragon",
+        "multiplier": null,
+        "weapons": [],
+        "source": "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/bonus-damage"
+      }
+    ]
+  },
+  "loadout": {
+    "abilitySlots": 5,
+    "combatArtSlots": null,
+    "rules": [
+      {
+        "rule": "A unit equips up to five abilities at once, chosen from the abilities it has learned.",
+        "source": "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/skills"
+      },
+      {
+        "rule": "Class abilities are separate from the five slots. They are granted automatically and change when the class changes. Each class has two innate class skills on certification plus one mastery skill.",
+        "source": "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/classes"
+      },
+      {
+        "rule": "When a unit fully masters a class, it keeps that class's master ability as a permanent passive usable in any class. Equip it via the Abilities tab in the inventory menu. The efficient loop is to master a class, equip its ability, and move on.",
+        "source": "https://allthings.how/fire-emblem-fortune-s-weave-class-guide-all-tiers-and-masteries/"
+      },
+      {
+        "rule": "Infantry-only abilities switch off while riding, and mounted-only abilities switch off on foot.",
+        "source": "https://allthings.how/fire-emblem-fortune-s-weave-class-guide-all-tiers-and-masteries/"
+      },
+      {
+        "rule": "'Combat Arts +N' (+1 Archer, +2 Bardinger/Dreadnought, +3 Cavalier) is an innate class skill. Its exact effect (extra art slots vs. art power) is NOT documented.",
+        "source": "https://fortunesweave.co.uk/classes"
+      },
+      {
+        "rule": "Mount/Dismount is a class skill on mounted classes. Ornius Rider can dismount to become Infantry.",
+        "source": "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/classes"
+      },
+      {
+        "rule": "Weapon proficiency ranks unlock named skills and combat arts at set letter grades. Some arts are character- or weapon-locked (e.g. Bloodletting is Dietrich-only via the Answerer).",
+        "source": "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/combat-arts"
+      },
+      {
+        "rule": "Class changes happen through certification exams (Exam Proctor in Dagsion). Classes modify growth rates rather than replacing them.",
+        "source": "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/classes"
+      }
+    ],
+    "restricted": [
+      {
+        "name": "(category) Infantry-only abilities",
+        "restriction": "infantryOnly",
+        "note": "Switched off while mounted. No named list was found.",
+        "source": "https://allthings.how/fire-emblem-fortune-s-weave-class-guide-all-tiers-and-masteries/"
+      },
+      {
+        "name": "(category) Mounted-only abilities",
+        "restriction": "mountedOnly",
+        "note": "Switched off on foot. Mount bond skills like 'Coordinated Charge' (Cavalry Mov +1/+2) and Cavalry crit avoid +5/+10 are worded as Cavalry-only.",
+        "source": "https://allthings.how/fire-emblem-fortune-s-weave-class-guide-all-tiers-and-masteries/"
+      },
+      {
+        "name": "Battalions / Gambits",
+        "restriction": "infantryOnly",
+        "note": "Mounted units of every kind cannot use battalions.",
+        "source": "https://fortunesweave.co.uk/wiki/battalions"
+      },
+      {
+        "name": "Mount bond skills (e.g. Coordinated Charge)",
+        "restriction": "mountedOnly",
+        "note": "Bond abilities apply only once the animal is assigned to a unit of the matching mounted class.",
+        "source": "https://fortunesweave.co.uk/wiki/mounts"
+      },
+      {
+        "name": "Class abilities (innate class skills)",
+        "restriction": "classOnly",
+        "note": "Active only while in that class. Mastery skills persist across classes once mastered.",
+        "source": "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/skills"
+      },
+      {
+        "name": "Bloodletting",
+        "restriction": "other",
+        "note": "Dietrich-exclusive via the Answerer weapon.",
+        "source": "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/combat-arts"
+      },
+      {
+        "name": "Heavyweight Class (Goliath personal)",
+        "restriction": "other",
+        "note": "+5 Build. Prevents switching to any mounted class (cannot ride a horse or Ornius).",
+        "source": "https://www.siliconera.com/where-to-get-giants-meat-for-goliath-in-fire-emblem-fortunes-weave/"
+      }
+    ]
+  },
+  "mounts": {
+    "summary": "Animal Mounts are a Cai-exclusive World Map mechanic, unlocked in Cai's Part I route at Chapter 5. To capture an animal, Lure it with one food item on its tile (its preferred food type raises the success chance), then wait several turns while a capture gauge fills. Success sends the animal to the Stable in Lowtown, Dagsion. Failure gives manure, usable as crop fertiliser. Captures at the Stable refresh daily. Each animal can be fed once per day (fullness resets at midnight). Its favorite food raises friendship fastest, and a liked food helps less. Bond Levels give +1 to a stat and +5% to that stat's growth per rank, five ranks for +5/+25% total. Rocinan (Io) and Bucephalus (Alexandra) go to six ranks for +6/+30%. Bond 3 and Bond 5 each improve a skill. Each mount species also grants rider stat bonuses (e.g. Wild Horse: Spd +1, Dex +3, Def +1). Bond abilities work only when the animal is assigned to a unit of the matching mounted class (e.g. an Ornius pairs only with an Ornius Rider). Animals can be named, and released for thank-you items (more at higher friendship). 21 mount species are catalogued: horses, Ornius, pegasi, Bau dragons and elephant.",
+    "maxOwned": 200,
+    "carriesOver": null,
+    "rules": [
+      {
+        "rule": "Animal Mounts is Cai-exclusive, unlocked by progressing his Part I route to Chapter 5.",
+        "source": "https://fortunesweave.co.uk/wiki/mounts"
+      },
+      {
+        "rule": "Capture: Lure with one food item on the tile (preferred food type increases chance). A capture gauge fills over several turns. Success sends the animal to the Stable; failure yields manure.",
+        "source": "https://fortunesweave.co.uk/wiki/mounts"
+      },
+      {
+        "rule": "Stable captures refresh daily.",
+        "source": "https://fortunesweave.co.uk/wiki/mounts"
+      },
+      {
+        "rule": "The Stable holds max 200 animals, with a Release option. Released animals give thank-you items scaling with friendship.",
+        "source": "https://fortunesweave.co.uk/wiki/mounts"
+      },
+      {
+        "rule": "Feeding: once per animal per day (resets at midnight). Favorite food gives the most friendship and liked food gives less.",
+        "source": "https://fortunesweave.co.uk/wiki/mounts"
+      },
+      {
+        "rule": "Bond Level: +1 stat and +5% growth per rank, 5 ranks (+5/+25%). Rocinan and Bucephalus have 6 (+6/+30%). Bond 3 and 5 improve a skill.",
+        "source": "https://fortunesweave.co.uk/wiki/mounts"
+      },
+      {
+        "rule": "Bond abilities only apply when the animal is assigned to a unit of the matching mounted class (Ornius only with Ornius Rider).",
+        "source": "https://fortunesweave.co.uk/wiki/mounts"
+      },
+      {
+        "rule": "Per-species preferred food category and flavor (e.g. Wild Horse: vegetables/plants, sweet) and rider stat bonuses (Wild Horse: Spd +1, Dex +3, Def +1). Bond skills include Coordinated Charge (Cavalry Mov +1 to +2).",
+        "source": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/wild-horse/"
+      },
+      {
+        "rule": "Who can ride: there is no documented size cap. Goliath's Heavyweight Class (+5 Bld) bars all mounted classes. Riding is otherwise gated by class certification (Riding/Flying skill ranks).",
+        "source": "https://www.siliconera.com/where-to-get-giants-meat-for-goliath-in-fire-emblem-fortunes-weave/"
+      },
+      {
+        "rule": "Route carryover: Support levels, achievements, Boons of Salvation and explored map carry over. Renown does not. Level, equipment and funds should not be assumed to carry. Mounts and Stable contents are not mentioned by any source.",
+        "source": "https://fire-emblem-fortunes-weave.turam.dev/ko/entry/carryover-guide/"
+      }
+    ]
+  },
+  "notes": [
+    "CONFIRMED: Supports carry between Part I routes (rpgsite NG+ guide, rpgsite support guide, turam carryover guide, allthings.how). Bless (Blessing) Levels also carry over, BUT turam.dev says map/quest/blessing carryover only applies after completing a protagonist's story or restarting an already-begun route from Chapter 1 (not when merely switching between in-progress routes). Renown, Gold, items and stats do NOT carry to a new protagonist.",
+    "Support level scale conflict: rpgsite recruitment table uses 1S-3S; thegameswiki says levels 1-3 = C/B/A; allthings.how says 1-5 with S at 5 (Eshmel only). Use maxLevel in supportPairs as the max conversation rank (C/B/A) from turam.dev character pages.",
+    "pairedEnding: no source documents paired endings. VGC FAQ and thegameswiki state there is no romance/marriage system and no S-rank for normal pairs; turam.dev reports an S scene/ending choice with Eshmel at the end of Part III. All pairedEnding values left null.",
+    "Support pairs come from turam.dev character pages (fan encyclopedia). Pages for Hong Hua, Troy, Aswan state support data is undocumented; Majide, Peppe, Nuzzuo, Creek, Nathan, Klapka, Tahonia pages were not fetched/available, so their pairs come only from the other side.",
+    "No rank conflicts between turam pages.",
+    "Gift item preferences come from raiderking.com (marked WIP; '?' entries listed under uncertainFor). selphie1999gaming gives a different, shorter per-character list mixing items and categories (stored in giftCategoryPrefs). The two sources disagree in places (e.g. selphie lists Mane Ornament for Cai; raiderking does not). Item names are kept as spelled by sources (e.g. 'Dual-Fish Knives' vs 'Dual Fish Knives', 'Craftin Knives', 'Pack os Pastels' are source typos kept verbatim).",
+    "Gift prices and shop-by-shop availability were not found. General: gifts are bought with Gold; Dagsion Shopping Arcade sells the most valuable gifts, the Lowtown tavern (south of the city) sells cheap ones (good for first gifts); some world-map towns sell gifts and some side quests reward them (gameoverdrive.com.br).",
+    "Favourite meals: no per-character meal preference list found; sources only say food preferences affect meal support gains. Character 'Likes and Interests' profiles (e.g. Gaitz: Sai tea; Peter: mother's cooking, ginji fruits; Fianna: spicy food, coffee) are on gameoverdrive.com.br.",
+    "fortunesweave.co.uk and fireemblemwiki.org could not be fetched (permission prompt timed out); serenesforest, gamerant, thegamer, pockettactics returned nothing relevant in search. game8/fandom/reddit skipped as instructed.",
+    "Calendar dates are M/D. Chapter deadline 'date' = last free-time day from rpgsite walkthroughs; the main battle happens at the end of free time (Theodora Ch6 battle explicitly 4/21). Leda Ch10 free time start 9/28 is as reported by rpgsite.",
+    "nerdschalk calendar checklist contains garbled details (e.g. 'Golden Secret expires May 10', 'Kai', 'Theodor') - only its general mechanics were used.",
+    "Recruitment table (rpgsite) uses notation like '3S, 9R' = Support level 3 with the route lord, Renown 9.",
+    "Birthdays: turam.dev character pages list birthdays (e.g. Cai 1/25); nerdschalk mentions Ultand 4/28 and Tialla 5/17 during Cai Ch6.",
+    "No source publishes datamined FW formulas for damage, hit, avoid or crit. Those entries use the Three Houses formulas, justified only by FE Wiki's statement that FW gameplay 'is based upon Three Houses'.",
+    "The attack speed formula is disputed. allthings.how gives (Spd + Bld) - Wt, which matches the app. The in-game Build text ('Reduces attack speed cost of heavy weapons') suggests Engage-style Spd - max(0, Wt - Bld). These differ only when Bld > Wt. Consider clamping until verified.",
+    "Stat names on the FW status screen (criticalhits): HP, Mov, Bld, Str, Mag, Spd, Dex, Def, Res, Lck, Cha, and combat stats Phys/Mys, AS, Hit, Crit, Prt/Rsl, Avo, Ddg, Shld. 'Dex' is used rather than TH's 'Skill'.",
+    "There is no weapon triangle. Weapon types have traits instead (sword x1.2 on follow-up, axe 5-damage floor), which are flagged as preview data.",
+    "Effectiveness multiplies Might only, x2 (Effective) or x3 (Effective+). Bow effectiveness is disputed: fortunesweave.co.uk cites IGN (vs mounted) against Fextralife (x3 vs fliers) and states no bonus target. The allthings.how tutorial says bows deal triple Might vs fliers.",
+    "Thicket avoid conflicts: +30 (thegameswiki) vs +20 (allthings.how tutorial).",
+    "Combat Art slot count is unknown, and 'Combat Arts +N' is undocumented. In Three Houses arts had 3 slots, but nothing confirms this for FW. Do not hardcode.",
+    "A Blaze full-gauge HP halving is confirmed and lasts for the rest of the battle. Sources differ on wording: FE Wiki says 'health is halved', fortunesweave.co.uk says 'reduces max HP'.",
+    "Sources that could not be used: fireemblemwiki.org/wiki/Attack_speed (permission timed out, used /wiki/AS instead), nichegamer (403), fextralife (robots), game8/reddit/fandom (skipped per instructions). Many search hits were SEO spam sites and were ignored."
+  ]
+}

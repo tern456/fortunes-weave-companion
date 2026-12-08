@@ -1,0 +1,92 @@
+[
+  {
+    "id": "dragon-strike-i",
+    "name": "Dragon Strike I",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "anatolia",
+    "blazeCost": 1,
+    "requiredGauge": null,
+    "range": null,
+    "effect": "Unleashes force refined within the body as an area attack. Can destroy obstacles.",
+    "unlock": "Default"
+  },
+  {
+    "id": "dragon-strike-ii",
+    "name": "Dragon Strike II",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "anatolia",
+    "blazeCost": 2,
+    "requiredGauge": 1,
+    "range": null,
+    "effect": "Unleashes force refined within the body as an area attack. Can destroy obstacles.",
+    "unlock": "Default"
+  },
+  {
+    "id": "dragon-strike-iii",
+    "name": "Dragon Strike III",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "anatolia",
+    "blazeCost": 3,
+    "requiredGauge": 3,
+    "range": null,
+    "effect": "Unleashes force refined within the body as an area attack. Can destroy obstacles.",
+    "unlock": "Default"
+  },
+  {
+    "id": "shining-dragon-strike",
+    "name": "Shining Dragon Strike",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "anatolia",
+    "blazeCost": 6,
+    "requiredGauge": 6,
+    "range": null,
+    "effect": "Unleashes force refined within the body as an area attack. Can destroy obstacles.",
+    "unlock": "Default"
+  },
+  {
+    "id": "dragon-rotation",
+    "name": "Dragon Rotation",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "anatolia",
+    "blazeCost": 6,
+    "requiredGauge": 9,
+    "range": null,
+    "effect": "Unleashes a spiral of energy. Can destroy obstacles.",
+    "unlock": "Default"
+  },
+  {
+    "id": "seven-star-dragon",
+    "name": "Seven-Star Dragon",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "anatolia",
+    "blazeCost": 6,
+    "requiredGauge": 11,
+    "range": null,
+    "effect": "Unleashes a devastating wave with the power of the arcane secret. Can destroy obstacles.",
+    "unlock": "Default"
+  }
+]

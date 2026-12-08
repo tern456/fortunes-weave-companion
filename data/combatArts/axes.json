@@ -1,0 +1,463 @@
+[
+  {
+    "id": "blood-bath",
+    "name": "Blood Bath",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "might": 5,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 7,
+    "effect": "After defeating foe, grants Shld+10 through unit's next combat.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "careful-attack",
+    "name": "Careful Attack",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 2,
+    "effect": "When foe avoids attack, foe cannot counter. Deals half damage. Cannot make a follow-up.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "crash",
+    "name": "Crash",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells",
+      "https://fireemblemwiki.org/wiki/Category:Combat_arts_of_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "might": 9,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 6,
+    "effect": "Has a 5% chance to inflict confusion on hit. Cannot make follow-up attacks.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "devilwind-flurry",
+    "name": "Devilwind Flurry",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "might": 7,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 5,
+    "effect": "Will make a follow-up regardless of AS during combat. Trigger % = Mag ÷ 2.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "discerning-blow",
+    "name": "Discerning Blow",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells",
+      "https://fireemblemwiki.org/wiki/Category:Combat_arts_of_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "might": 0,
+    "hit": 50,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 3,
+    "effect": "Very high Hit. Deals half damage.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "enrage",
+    "name": "Enrage",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells",
+      "https://fireemblemwiki.org/wiki/Category:Combat_arts_of_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 4,
+    "effect": "Grants a stacking buff of +1 strength to the user after combat. Maximum bonus +5.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "flame-ring",
+    "name": "Flame Ring",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "might": 10,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 5,
+    "effect": "First hit is imbued with magic. High Mt. Treated as a magical attack.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "guard-spike",
+    "name": "Guard Spike",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "might": 7,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 6,
+    "effect": "Grants Prt+10 during combat.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "half-spike",
+    "name": "Half Spike",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "might": 3,
+    "hit": 0,
+    "avoid": 10,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 2,
+    "effect": "Grants Avo+10 during combat.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "helm-splitter",
+    "name": "Helm Splitter",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "might": 3,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 3,
+    "effect": "Effective vs. armored.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "hidden-soulrend",
+    "name": "Hidden Soulrend",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "might": 2,
+    "hit": -20,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 3,
+    "effect": "Unit recovers HP equal to half the damage they deal.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "hurl",
+    "name": "Hurl",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "might": 3,
+    "hit": 20,
+    "avoid": null,
+    "crit": 0,
+    "range": "2",
+    "durabilityCost": 3,
+    "effect": "High Hit. (Only usable by Axes with Rng = 1 - 2)",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "lightning-axe",
+    "name": "Lightning Axe",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "might": 7,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 5,
+    "effect": "Treated as a magical attack.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "magic-strike",
+    "name": "Magic Strike",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "might": 4,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 1,
+    "effect": "First hit is imbued with magic. Treated as a magical attack.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "magic-throw",
+    "name": "Magic Throw",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "might": 1,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "2",
+    "durabilityCost": 3,
+    "effect": "Treated as a magical attack. Only usable by axes with Rng 1 - 2.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "power-spike",
+    "name": "Power Spike",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "might": 12,
+    "hit": 10,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 8,
+    "effect": "High Mt/Hit.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "pulverize",
+    "name": "Pulverize",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "might": 3,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 2,
+    "effect": "Can destroy obstacles.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "reflecting-dance",
+    "name": "Reflecting Dance",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "might": -10,
+    "hit": -20,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 10,
+    "effect": "If foe would have made a follow-up, foe cannot make a follow-up and unit makes a follow-up instead.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "riot",
+    "name": "Riot",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "might": 5,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 4,
+    "effect": "Grants Atk+5 when making a follow-up.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "smash",
+    "name": "Smash",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "might": 4,
+    "hit": 0,
+    "avoid": null,
+    "crit": 5,
+    "range": "1",
+    "durabilityCost": 2,
+    "effect": "High Crit.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "spear-buster",
+    "name": "Spear Buster",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "might": 3,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 3,
+    "effect": "If foe uses a spear, grants Atk+7.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "spike",
+    "name": "Spike",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells",
+      "https://fireemblemwiki.org/wiki/Category:Combat_arts_of_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "might": 4,
+    "hit": 10,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 2,
+    "effect": "High Hit.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "stormstep",
+    "name": "Stormstep",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "might": 5,
+    "hit": 20,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 3,
+    "effect": "After defeating a foe, grants AS+10 until unit's next phase.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "wild-abandon",
+    "name": "Wild Abandon",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells",
+      "https://fireemblemwiki.org/wiki/Category:Combat_arts_of_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "axes",
+    "might": 8,
+    "hit": -30,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 4,
+    "effect": "Low Hit. High Mt.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "id": "fortunesweavewiki-2026-09-27",
+  "site": "fortunesweavewiki.wiki",
+  "url": "https://www.fortunesweavewiki.wiki/classes/Fortune-s-Weave-best-class",
+  "date": "2026-09-27",
+  "kind": "class",
+  "focus": "overall",
+  "weight": 0.5,
+  "enabled": false,
+  "difficulty": null,
+  "phase": "part1-2",
+  "gameVersion": "1.0.1",
+  "notes": "Despite its title ('Top Picks & Tier Rankings') this page assigns NO letter grades to classes - re-checked three times. It only says 'Cataphract, Wing Soldier, and White Magic healer classes dominate Part 1' and gives a class-archetype table (no tier column). Its letter tiers are for CHARACTERS (community tier list, recorded under characterTierList, Part 1). The earlier pass's 'Wing Soldier 4.5 (2 half-weight sources)' cannot be reproduced from letter grades: only fireemblemfortunesweave.wiki grades Wing Soldier (A). Treat the 'dominate Part 1' sentence as an unlettered top mention if desired.",
+  "entries": [],
+  "bestClassVotes": [
+    {
+      "character": "sofia",
+      "classes": [
+        "priest",
+        "bishop"
+      ],
+      "text": "White Magic Healer"
+    },
+    {
+      "character": "olympia",
+      "classes": [
+        "troubadour"
+      ],
+      "text": "Troubadour"
+    },
+    {
+      "character": "io",
+      "classes": [
+        "cataphract"
+      ],
+      "text": "Cataphract"
+    },
+    {
+      "character": "catania",
+      "classes": [
+        "wing-soldier"
+      ],
+      "text": "Wing Soldier"
+    },
+    {
+      "character": "jasmine",
+      "classes": [
+        "armored-knight"
+      ],
+      "text": "Armored Knight"
+    },
+    {
+      "character": "guzran",
+      "classes": [
+        "warrior",
+        "myrmidon",
+        "pugilist"
+      ],
+      "text": "Warrior, Myrmidon, or Pugilist"
+    }
+  ]
+}

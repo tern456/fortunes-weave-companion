@@ -1,0 +1,170 @@
+[
+  {
+    "id": "leda-ch1",
+    "name": "Leda chapter 1",
+    "sources": [
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-leda-s-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "No free time listed (story battle); No free time; Leda gains 'Song of Passion' Blaze Art.",
+    "route": "leda",
+    "chapter": 1,
+    "freeFrom": null,
+    "date": null
+  },
+  {
+    "id": "leda-ch2",
+    "name": "Leda chapter 2",
+    "sources": [
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-leda-s-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "No free time listed (story battle); Battle: Battle at Coris Mine; No free time; gains \"Lakshashi's Iron Fan\".",
+    "route": "leda",
+    "chapter": 2,
+    "freeFrom": null,
+    "date": null
+  },
+  {
+    "id": "leda-ch3",
+    "name": "Leda chapter 3",
+    "sources": [
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-leda-s-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "No free time listed (story battle); No free time; Event Clash.",
+    "route": "leda",
+    "chapter": 3,
+    "freeFrom": null,
+    "date": null
+  },
+  {
+    "id": "leda-ch4",
+    "name": "Leda chapter 4",
+    "sources": [
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-leda-s-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Free time 3/21-4/4; main battle follows end of free time.",
+    "route": "leda",
+    "chapter": 4,
+    "freeFrom": "3/21",
+    "date": "4/4"
+  },
+  {
+    "id": "leda-ch5",
+    "name": "Leda chapter 5",
+    "sources": [
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-leda-s-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Free time 4/7-5/7; main battle follows end of free time.",
+    "route": "leda",
+    "chapter": 5,
+    "freeFrom": "4/7",
+    "date": "5/7"
+  },
+  {
+    "id": "leda-ch6",
+    "name": "Leda chapter 6",
+    "sources": [
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-leda-s-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Free time 5/9-5/28; main battle follows end of free time.",
+    "route": "leda",
+    "chapter": 6,
+    "freeFrom": "5/9",
+    "date": "5/28"
+  },
+  {
+    "id": "leda-ch7",
+    "name": "Leda chapter 7",
+    "sources": [
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-leda-s-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Free time 5/29-6/28; main battle follows end of free time.",
+    "route": "leda",
+    "chapter": 7,
+    "freeFrom": "5/29",
+    "date": "6/28"
+  },
+  {
+    "id": "leda-ch8",
+    "name": "Leda chapter 8",
+    "sources": [
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-leda-s-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Free time 6/30-7/9; main battle follows end of free time.",
+    "route": "leda",
+    "chapter": 8,
+    "freeFrom": "6/30",
+    "date": "7/9"
+  },
+  {
+    "id": "leda-ch9",
+    "name": "Leda chapter 9",
+    "sources": [
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-leda-s-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Free time 7/12-9/1; main battle follows end of free time.",
+    "route": "leda",
+    "chapter": 9,
+    "freeFrom": "7/12",
+    "date": "9/1"
+  },
+  {
+    "id": "leda-ch10",
+    "name": "Leda chapter 10",
+    "sources": [
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-leda-s-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Free time 9/28-10/15; main battle follows end of free time.",
+    "route": "leda",
+    "chapter": 10,
+    "freeFrom": "9/28",
+    "date": "10/15"
+  },
+  {
+    "id": "leda-ch11",
+    "name": "Leda chapter 11",
+    "sources": [
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-leda-s-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Free time 10/16-11/6; main battle follows end of free time.",
+    "route": "leda",
+    "chapter": 11,
+    "freeFrom": "10/16",
+    "date": "11/6"
+  },
+  {
+    "id": "leda-ch12",
+    "name": "Leda chapter 12",
+    "sources": [
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-leda-s-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Free time 11/7-11/27; main battle follows end of free time; Final Part I chapter; recruitment window closes.",
+    "route": "leda",
+    "chapter": 12,
+    "freeFrom": "11/7",
+    "date": "11/27"
+  }
+]

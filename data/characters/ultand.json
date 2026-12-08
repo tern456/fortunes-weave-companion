@@ -1,0 +1,288 @@
+{
+  "id": "ultand",
+  "name": "Ultand",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Ultand",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/ultand/",
+    "https://fortunesweave.co.uk/characters/ultand",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "female",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Ribeira Winds",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "auto": true,
+      "note": "Automatic in Chapter 6"
+    },
+    "dietrich": {
+      "supportLevel": 3,
+      "renown": 5,
+      "note": "Complete recruitment quest"
+    },
+    "theodora": {
+      "supportLevel": 3,
+      "renown": 6,
+      "note": "Complete recruitment quest"
+    },
+    "leda": {
+      "supportLevel": 3,
+      "renown": 8,
+      "note": "Complete recruitment quest"
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "diviner",
+  "startingClassName": "Diviner",
+  "startingLevel": 6,
+  "baseStats": {
+    "hp": 26,
+    "str": 8,
+    "mag": 12,
+    "spd": 7,
+    "dex": 7,
+    "def": 7,
+    "res": 8,
+    "lck": 10,
+    "cha": 11,
+    "bld": 1
+  },
+  "growths": {
+    "hp": 45,
+    "str": 40,
+    "mag": 40,
+    "spd": 35,
+    "dex": 40,
+    "def": 35,
+    "res": 45,
+    "lck": 55,
+    "cha": 50
+  },
+  "skills": {
+    "strengths": [
+      "whiteMagic",
+      "flying",
+      "spears"
+    ],
+    "weaknesses": [
+      "swords"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Patch Up",
+    "effect": "Restores small HP to adjacent ally after their combat"
+  },
+  "likes": [
+    "looking after people",
+    "family",
+    "all housework",
+    "love stories"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/2/27/FEFW_Ultand_portrait.png",
+    "file": "FEFW_Ultand_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": "KeenGamer: automatic in Chapter 6 on Cai's route; FE Wiki list says Cai's Path Chapter 3 (and lists faction Ribeira Winds/Temples of Dagda).",
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "fire",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "wind",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "bolganone",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "cutting-gale",
+        "status": "unverified"
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "seraphim",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "emergis",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "ward",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "S",
+        "spell": "aura",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      }
+    ],
+    "spears": [
+      {
+        "rank": "D",
+        "art": "tempest-spear",
+        "status": "verified"
+      },
+      {
+        "rank": "C",
+        "art": "defending-spear",
+        "status": "verified"
+      }
+    ],
+    "axes": [
+      {
+        "rank": "D",
+        "art": "spike",
+        "status": "verified"
+      },
+      {
+        "rank": "D",
+        "art": "magic-strike",
+        "status": "verified"
+      },
+      {
+        "rank": "D",
+        "art": "devilwind-flurry",
+        "status": "verified"
+      }
+    ],
+    "bows": [
+      {
+        "rank": "D",
+        "art": "curved-shot",
+        "status": "verified"
+      }
+    ],
+    "gauntlets": [
+      {
+        "rank": "D",
+        "art": "mighty-fist",
+        "status": "verified"
+      },
+      {
+        "rank": "D",
+        "art": "feint",
+        "status": "verified"
+      }
+    ],
+    "swords": [
+      {
+        "rank": "D",
+        "art": "grounder",
+        "status": "verified"
+      },
+      {
+        "rank": "D",
+        "art": "wrath-strike",
+        "status": "verified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Pray for Safety",
+      "level": 20,
+      "effect": "Grants Ddg+10 to adjacent allies."
+    },
+    {
+      "name": "Pray for Safety+",
+      "level": 35,
+      "effect": "Grants Ddg+20 to adjacent allies."
+    }
+  ],
+  "birthday": "4/28",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "diviner"
+      ],
+      "specialty": [
+        "priest"
+      ],
+      "advanced": [
+        "guardian"
+      ],
+      "master": [
+        "sentinel"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: turam.dev lists only White Magic + Spear as preferred and no non-ideal skills; FE Wiki and fortunesweave.co.uk both add Flying (strength) and Sword (weakness). Used FE Wiki.",
+  "baseStatBonuses": null,
+  "skillRanksObserved": "Spears D, Black Magic D, White Magic D, others E",
+  "passives": [
+    "black-magic-lv-1",
+    "rein",
+    "defense-formation",
+    "avoid-fatality",
+    "spears-lv-2",
+    "white-magic-lv-3",
+    "rein-plus"
+  ]
+}

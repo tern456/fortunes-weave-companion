@@ -1,0 +1,192 @@
+[
+  {
+    "id": "theodora-paralogue-diversionary-tactics-leda-s-wind",
+    "name": "Paralogue 'Diversionary Tactics' (Leda's) - window 9/2-9/8.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "theodora",
+    "part": 1,
+    "chapter": 10,
+    "kind": "paralogue",
+    "howToAvoid": "Accept during the window; battle on 9/8.",
+    "consequence": "Lose Silver Shield, 20,000G, 150R; needed for Buccar recruitment on this route.",
+    "characters": [
+      "buccar",
+      "leda"
+    ]
+  },
+  {
+    "id": "theodora-paralogue-friendly-match-with-brigid-s-king-b",
+    "name": "Paralogue 'Friendly Match with Brigid's King' (Bertrand's) - window 9/17-9/25.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "theodora",
+    "part": 1,
+    "chapter": 11,
+    "kind": "paralogue",
+    "howToAvoid": "Accept between 9/17 and 9/25.",
+    "consequence": "Lose rewards; required for Peppe recruitment.",
+    "characters": [
+      "bertrand",
+      "peppe"
+    ]
+  },
+  {
+    "id": "theodora-paralogue-secret-of-the-vanished-carriage-tal",
+    "name": "Paralogue 'Secret of the Vanished Carriage' (Talimun's) - 9/17-9/22 or 10/1-10/10 (deadline 10/12). Not on Leda's route.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "theodora",
+    "part": 1,
+    "chapter": 11,
+    "kind": "paralogue",
+    "howToAvoid": "Talk to Talimun in Dagsion during one of the two windows.",
+    "consequence": "Lose Cleansing Blade, 20,000G, 150R; Talimun's paralogue completion in Part I is required for Talimun to join in Part III and for Ursula's recruitment.",
+    "characters": [
+      "talimun",
+      "ursula",
+      "leda"
+    ]
+  },
+  {
+    "id": "theodora-paralogue-golden-secret-anna-s-window-9-24",
+    "name": "Paralogue 'Golden Secret' (Anna's) - window 9/24-10/5, deadline 10/5. Not on Leda's route.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "theodora",
+    "part": 1,
+    "chapter": 11,
+    "kind": "paralogue",
+    "howToAvoid": "Accept before 10/5.",
+    "consequence": "Lose Orichalcum, 20,000G, 150R.",
+    "characters": [
+      "anna",
+      "leda"
+    ]
+  },
+  {
+    "id": "theodora-paralogue-great-escape-cai-s-window-10-16",
+    "name": "Paralogue 'Great Escape' (Cai's) - window 10/16-10/22, battle on 10/22. Not on Cai's own route.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "theodora",
+    "part": 1,
+    "chapter": 12,
+    "kind": "paralogue",
+    "howToAvoid": "Talk to Cai in Dagsion during the window.",
+    "consequence": "Lose Gem Box, 20,000G, 150R; Cai's paralogue is required to recruit Tialla on non-Cai routes.",
+    "characters": [
+      "tialla",
+      "cai"
+    ]
+  },
+  {
+    "id": "theodora-paralogue-sealed-off-past-dietrich-s-windo",
+    "name": "Paralogue 'Sealed-Off Past' (Dietrich's) - window 10/16-10/24, deadline 10/24.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "theodora",
+    "part": 1,
+    "chapter": 12,
+    "kind": "paralogue",
+    "howToAvoid": "Accept during the window.",
+    "consequence": "Lose Salamander x2, 20,000G, 150R; Dietrich's paralogue is required to recruit Fabio on Leda's route.",
+    "characters": [
+      "dietrich",
+      "fabio",
+      "leda"
+    ]
+  },
+  {
+    "id": "theodora-paralogue-orchel-s-regret-orchel-s-window",
+    "name": "Paralogue 'Orchel's Regret' (Orchel's) - window 10/18-10/24, deadline 10/24. Cai's window is extremely short.",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/category/paralogue/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "theodora",
+    "part": 1,
+    "chapter": 12,
+    "kind": "paralogue",
+    "howToAvoid": "Be in Dagsion on 10/18 and accept immediately.",
+    "consequence": "Lose Healing Staff, 20,000G, 150R; Orchel's paralogue is required for Orchel to join in Part III and for Diego's recruitment.",
+    "characters": [
+      "orchel",
+      "diego",
+      "cai"
+    ]
+  },
+  {
+    "id": "theodora-optional-scene-lending-your-ship-to-anatolia",
+    "name": "Optional scene: lending your ship to Anatolia.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "theodora",
+    "part": 1,
+    "chapter": 10,
+    "kind": "choice",
+    "howToAvoid": "Do the optional scene during Ch10 free time (8/25-9/16).",
+    "consequence": "Affects support available in the Ch12 final battle.",
+    "characters": [
+      "anatolia"
+    ]
+  },
+  {
+    "id": "theodora-special-match-with-bertrand-on-4-6-at-18-00",
+    "name": "Special Match with Bertrand on 4/6 at 18:00.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "theodora",
+    "part": 1,
+    "chapter": 6,
+    "kind": "other",
+    "howToAvoid": "Be at the arena on 4/6 at 18:00.",
+    "consequence": "Match missed.",
+    "characters": [
+      "bertrand"
+    ]
+  },
+  {
+    "id": "theodora-send-supplies-quests-theodora-only-introduced",
+    "name": "Send Supplies quests (Theodora only; introduced Ch5). Sending Ladon Loach, Kothar Gar, Sea-Star Stone unlocks Cataphract, Guardian, Dragoon.",
+    "sources": [
+      "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-quests-list-and-rewards/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "theodora",
+    "part": 1,
+    "chapter": 5,
+    "kind": "quest",
+    "howToAvoid": "Complete before end of Part I.",
+    "consequence": "Lose class unlocks.",
+    "characters": [
+      "theodora"
+    ]
+  }
+]

@@ -1,0 +1,234 @@
+{
+  "id": "theodora",
+  "name": "Theodora",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Theodora",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/theodora/",
+    "https://fortunesweave.co.uk/characters/theodora",
+    "https://fireemblemwiki.org/wiki/Theodora/Stats",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": "Flame Lord; Queen of Saramis.",
+  "gender": "female",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": true,
+  "isProtagonist": false,
+  "faction": "Megaira's Beacon",
+  "routes": [
+    "theodora"
+  ],
+  "recruitment": {
+    "cai": null,
+    "dietrich": null,
+    "theodora": {
+      "auto": true
+    },
+    "leda": null
+  },
+  "laterRecruitment": null,
+  "startingClass": "noble",
+  "startingClassName": "Noble",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 70,
+    "str": 50,
+    "mag": 30,
+    "spd": 40,
+    "dex": 40,
+    "def": 40,
+    "res": 30,
+    "lck": 30,
+    "cha": 50
+  },
+  "skills": {
+    "strengths": [
+      "authority",
+      "whiteMagic",
+      "spears"
+    ],
+    "weaknesses": [
+      "blackMagic"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Royal Resolve",
+    "effect": "Unit takes half damage when attacked. Trigger % = 30"
+  },
+  "likes": [
+    "Conflict and her people's happiness"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/0/0f/FEFW_Theodora_portrait.png",
+    "file": "FEFW_Theodora_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Flame Lord (route lord)",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "fire",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "thunder",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "bolganone",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "thoron",
+        "status": "unverified"
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "seraphim",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "physic",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "barrier",
+        "status": "unverified"
+      },
+      {
+        "rank": "S",
+        "spell": "aura",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Unstoppable Force",
+      "level": null,
+      "effect": "Multiplies damage by 3 when attacking obstacles."
+    },
+    {
+      "name": "Direct Hit",
+      "level": 5,
+      "effect": "Deals +10 damage when attacking with Blaze Arts. Trigger % = 30."
+    }
+  ],
+  "birthday": "2/12",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "gladiator"
+      ],
+      "specialty": [
+        "armored-ornius-rider"
+      ],
+      "advanced": [
+        "guardian"
+      ],
+      "master": [
+        "sentinel"
+      ],
+      "divine": [
+        "the-trident"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: Authority also preferred (omitted, not an app skill).",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "guestStats": {
+    "stats": {
+      "hp": 33,
+      "str": 9,
+      "mag": 7,
+      "spd": 7,
+      "dex": 8,
+      "def": 10,
+      "res": 6,
+      "lck": 7,
+      "cha": 10,
+      "bld": 1
+    },
+    "note": "As a guest on Cai's Path ch. 4 (Lv6 Soldier); her own route's starting stats aren't published.",
+    "bonuses": {
+      "str": 6,
+      "bld": 2
+    },
+    "at": {
+      "level": 6,
+      "class": "Soldier"
+    }
+  },
+  "passives": [
+    "read-the-winds",
+    "vanguard",
+    "flitting-flier",
+    "axes-lv-1",
+    "knightly-senses",
+    "rein",
+    "attack-formation",
+    "spears-lv-3",
+    "close-quarters",
+    "infantry-move",
+    "armored-combat",
+    "attack-formation-plus",
+    "heavy-break-plus",
+    "vanguard-plus",
+    "rein-plus",
+    "frontline-gambit"
+  ],
+  "bloodmarks": [
+    {
+      "name": "Diadem of Duality",
+      "crest": "Gautier",
+      "effect": "Grants Atk+3 when attacking. Trigger % = 25."
+    }
+  ]
+}

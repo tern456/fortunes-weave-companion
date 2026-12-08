@@ -1,0 +1,487 @@
+[
+  {
+    "id": "all-subquest-my-late-sister-s-accessory-from-cree",
+    "name": "Subquest 'My Late Sister's Accessory' (from Creek in Dagsion; retrieve Violet Broach from Axiom Gorge). Ends 10/15. Appearance is semi-random per protagonist.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21392-fire-emblem-fortunes-weave-part-1-subquest-guide-how-subquests-work-where-to-find"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 1,
+    "chapter": 9,
+    "kind": "quest",
+    "howToAvoid": "Check Dagsion for Creek around Ch9 (before 10/15) on every route and complete it; it only counts for the protagonist who completed it when you play that protagonist's War arc.",
+    "consequence": "Without it Creek does not join in Part II War Ch2, and Nathan cannot be recruited either.",
+    "characters": [
+      "nathan",
+      "creek"
+    ]
+  },
+  {
+    "id": "all-creek-recruitment-in-war-ch2-taking-agris-stron",
+    "name": "Creek recruitment in War Ch2 'Taking Agris Stronghold'.",
+    "sources": [
+      "https://www.siliconera.com/can-you-recruit-creek-in-fire-emblem-fortunes-weave/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 2,
+    "chapter": 2,
+    "kind": "recruit",
+    "howToAvoid": "Have completed 'My Late Sister's Accessory' in Part I with the same protagonist; defeat Creek in battle.",
+    "consequence": "Creek lost; Nathan also lost.",
+    "characters": [
+      "nathan",
+      "creek"
+    ]
+  },
+  {
+    "id": "all-nathan-recruitment-in-war-ch3-beyond-the-salt-r",
+    "name": "Nathan recruitment in War Ch3 'Beyond the Salt Road'.",
+    "sources": [
+      "https://www.siliconera.com/can-you-recruit-nathan-in-fire-emblem-fortunes-weave/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 2,
+    "chapter": 3,
+    "kind": "recruit",
+    "howToAvoid": "Deploy Creek and make Creek land the killing blow on Nathan (he arrives with the first reinforcements on the right side).",
+    "consequence": "Nathan lost.",
+    "characters": [
+      "nathan"
+    ]
+  },
+  {
+    "id": "all-aswan-and-tahonia-guest-units-in-war-ch3-must",
+    "name": "Aswan and Tahonia (guest units in War Ch3) must survive to join in Part III Fifth Section.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21391-fire-emblem-fortunes-weave-recruitment-guide-all-characters-in-game-how-to-recruit-them"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 2,
+    "chapter": 3,
+    "kind": "recruit",
+    "howToAvoid": "Talk to them to make them guests and keep them alive.",
+    "consequence": "Permanent loss of Aswan/Tahonia.",
+    "characters": [
+      "tahonia",
+      "aswan"
+    ]
+  },
+  {
+    "id": "all-klapka-must-survive-as-a-guest-in-part-iii-salva",
+    "name": "Klapka must survive as a guest in Part III Salvation Fifth Section to join in Sixth Section.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21391-fire-emblem-fortunes-weave-recruitment-guide-all-characters-in-game-how-to-recruit-them"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 3,
+    "chapter": null,
+    "kind": "recruit",
+    "howToAvoid": "Keep Klapka alive.",
+    "consequence": "Permanent loss of Klapka.",
+    "characters": [
+      "klapka"
+    ]
+  },
+  {
+    "id": "all-centurio-joins-in-part-iii-only-via-the-rescue",
+    "name": "Centurio joins in Part III only via the 'Rescue Centurio' quest.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21391-fire-emblem-fortunes-weave-recruitment-guide-all-characters-in-game-how-to-recruit-them"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 3,
+    "chapter": null,
+    "kind": "recruit",
+    "howToAvoid": "Complete 'Rescue Centurio' in Part III.",
+    "consequence": "Centurio not recruited.",
+    "characters": [
+      "centurio"
+    ]
+  },
+  {
+    "id": "all-orchel-talimun-and-anatolia-join-in-part-iii-on",
+    "name": "Orchel, Talimun and Anatolia join in Part III only if their Part I paralogue was completed.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21391-fire-emblem-fortunes-weave-recruitment-guide-all-characters-in-game-how-to-recruit-them"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 1,
+    "chapter": null,
+    "kind": "recruit",
+    "howToAvoid": "Complete 'Orchel's Regret', 'Secret of the Vanished Carriage' and 'Queen of the Erased' in Part I (Anatolia's only exists on Dietrich/Leda routes; Talimun's not on Leda).",
+    "consequence": "Character absent in Part III.",
+    "characters": [
+      "anatolia",
+      "talimun",
+      "orchel"
+    ]
+  },
+  {
+    "id": "all-all-part-i-scouting-recruitment-closes-at-the-en",
+    "name": "All Part I scouting/recruitment closes at the end of Ch12 (11/27, or 10/24 on Theodora's route).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-leda-s-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 1,
+    "chapter": 12,
+    "kind": "recruit",
+    "howToAvoid": "Meet Support + Renown + extra requirements (see recruitment table) before the final battle.",
+    "consequence": "Unrecruited characters are missed for that protagonist's Part II.",
+    "characters": [
+      "theodora"
+    ]
+  },
+  {
+    "id": "all-ursula-requires-talimun-s-paralogue-cleared-plu",
+    "name": "Ursula: requires Talimun's paralogue cleared plus answering 'Yes' x3; not recruitable on Leda's route.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21391-fire-emblem-fortunes-weave-recruitment-guide-all-characters-in-game-how-to-recruit-them"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 1,
+    "chapter": null,
+    "kind": "recruit",
+    "howToAvoid": "Clear Talimun's paralogue on Cai/Dietrich/Theodora route.",
+    "consequence": "Ursula unavailable.",
+    "characters": [
+      "talimun",
+      "ursula",
+      "leda"
+    ]
+  },
+  {
+    "id": "all-simon-recruitment-coin-flip",
+    "name": "Simon recruitment coin flip.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21391-fire-emblem-fortunes-weave-recruitment-guide-all-characters-in-game-how-to-recruit-them"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 1,
+    "chapter": null,
+    "kind": "choice",
+    "howToAvoid": "Pick Tails.",
+    "consequence": "Recruitment fails if wrong choice (per guide).",
+    "characters": [
+      "simon"
+    ]
+  },
+  {
+    "id": "all-sha-lan-recruitment-questions-requires-anatolia",
+    "name": "Sha Lan recruitment questions (requires Anatolia's paralogue; Dietrich/Leda routes only).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21391-fire-emblem-fortunes-weave-recruitment-guide-all-characters-in-game-how-to-recruit-them"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 1,
+    "chapter": null,
+    "kind": "choice",
+    "howToAvoid": "Answer: Saramis, Da Mina, Grounded Ship.",
+    "consequence": "Recruitment fails if wrong answers (per guide).",
+    "characters": [
+      "dietrich",
+      "anatolia",
+      "sha-lan",
+      "leda"
+    ]
+  },
+  {
+    "id": "all-yang-jie-recruitment-questions",
+    "name": "Yang Jie recruitment questions.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21391-fire-emblem-fortunes-weave-recruitment-guide-all-characters-in-game-how-to-recruit-them"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 1,
+    "chapter": null,
+    "kind": "choice",
+    "howToAvoid": "Answer: Cheese, Moon, Potatoes.",
+    "consequence": "Recruitment fails if wrong answers (per guide).",
+    "characters": [
+      "yang-jie"
+    ]
+  },
+  {
+    "id": "all-mutually-exclusive-subquests-a-letter-of-some-g",
+    "name": "Mutually exclusive subquests 'A Letter of Some Gravity' vs 'For the Empire's Safety' (both end 9/19). Each starts its own chain: Letter -> 'Assassination (No Questions)' -> 'A Lost Object' (Haze Badge); Empire -> 'Flamma Smugglers' (Wootz Steel x2).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21392-fire-emblem-fortunes-weave-part-1-subquest-guide-how-subquests-work-where-to-find"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 1,
+    "chapter": 8,
+    "kind": "choice",
+    "howToAvoid": "Pick one chain deliberately; other chain's rewards are lost for that playthrough.",
+    "consequence": "Lose the other chain's rewards (Specialty License vs Haze Badge etc.).",
+    "characters": []
+  },
+  {
+    "id": "all-shared-subquest-the-fabled-insect-pearl-ends",
+    "name": "Shared subquest 'The Fabled Insect Pearl' (ends 3/7; chapter listed is rpgsite's grouping, and on routes whose chapters fall later the quest may already be expired).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21392-fire-emblem-fortunes-weave-part-1-subquest-guide-how-subquests-work-where-to-find"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 1,
+    "chapter": 4,
+    "kind": "quest",
+    "howToAvoid": "Complete before 3/7. Completed shared subquests auto-complete on later routes (after finishing a route / replaying from Ch1).",
+    "consequence": "Lose 5000G, 30R; starts the Insect Pearl chain (More/Even More Fabled Insect Pearls).",
+    "characters": []
+  },
+  {
+    "id": "all-shared-subquest-stolen-viewership-ends-3-21",
+    "name": "Shared subquest 'Stolen Viewership' (ends 3/21; chapter listed is rpgsite's grouping, and on routes whose chapters fall later the quest may already be expired).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21392-fire-emblem-fortunes-weave-part-1-subquest-guide-how-subquests-work-where-to-find"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 1,
+    "chapter": 4,
+    "kind": "quest",
+    "howToAvoid": "Complete before 3/21. Completed shared subquests auto-complete on later routes (after finishing a route / replaying from Ch1).",
+    "consequence": "Lose Vulnerary, 1000G, 30R.",
+    "characters": []
+  },
+  {
+    "id": "all-shared-subquest-stolen-knowledge-ends-4-30-c",
+    "name": "Shared subquest 'Stolen Knowledge' (ends 4/30; chapter listed is rpgsite's grouping, and on routes whose chapters fall later the quest may already be expired).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21392-fire-emblem-fortunes-weave-part-1-subquest-guide-how-subquests-work-where-to-find"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 1,
+    "chapter": 4,
+    "kind": "quest",
+    "howToAvoid": "Complete before 4/30. Completed shared subquests auto-complete on later routes (after finishing a route / replaying from Ch1).",
+    "consequence": "Lose Vulnerary, 500G, 30R.",
+    "characters": []
+  },
+  {
+    "id": "all-shared-subquest-fate-of-the-expedition-ends-4",
+    "name": "Shared subquest 'Fate of the Expedition' (ends 4/20; chapter listed is rpgsite's grouping, and on routes whose chapters fall later the quest may already be expired).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21392-fire-emblem-fortunes-weave-part-1-subquest-guide-how-subquests-work-where-to-find"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 1,
+    "chapter": 5,
+    "kind": "quest",
+    "howToAvoid": "Complete before 4/20. Completed shared subquests auto-complete on later routes (after finishing a route / replaying from Ch1).",
+    "consequence": "Lose Lucky Coin, 30R.",
+    "characters": []
+  },
+  {
+    "id": "all-shared-subquest-more-fabled-insect-pearls-end",
+    "name": "Shared subquest 'More Fabled Insect Pearls' (ends 4/20; chapter listed is rpgsite's grouping, and on routes whose chapters fall later the quest may already be expired).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21392-fire-emblem-fortunes-weave-part-1-subquest-guide-how-subquests-work-where-to-find"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 1,
+    "chapter": 5,
+    "kind": "quest",
+    "howToAvoid": "Complete before 4/20. Completed shared subquests auto-complete on later routes (after finishing a route / replaying from Ch1).",
+    "consequence": "Lose Wun Fruit x2, Pongo x2, 8000G, 30R.",
+    "characters": []
+  },
+  {
+    "id": "all-shared-subquest-rare-stone-hunting-ends-7-31",
+    "name": "Shared subquest 'Rare Stone Hunting' (ends 7/31; chapter listed is rpgsite's grouping, and on routes whose chapters fall later the quest may already be expired).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21392-fire-emblem-fortunes-weave-part-1-subquest-guide-how-subquests-work-where-to-find"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 1,
+    "chapter": 7,
+    "kind": "quest",
+    "howToAvoid": "Complete before 7/31. Completed shared subquests auto-complete on later routes (after finishing a route / replaying from Ch1).",
+    "consequence": "Lose Tempest Bow, 80R.",
+    "characters": []
+  },
+  {
+    "id": "all-shared-subquest-garum-garum-garum-ends-7-3",
+    "name": "Shared subquest 'Garum, Garum, Garum!' (ends 7/31; chapter listed is rpgsite's grouping, and on routes whose chapters fall later the quest may already be expired).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21392-fire-emblem-fortunes-weave-part-1-subquest-guide-how-subquests-work-where-to-find"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 1,
+    "chapter": 8,
+    "kind": "quest",
+    "howToAvoid": "Complete before 7/31. Completed shared subquests auto-complete on later routes (after finishing a route / replaying from Ch1).",
+    "consequence": "Lose Concoction, 8000G, 100R.",
+    "characters": []
+  },
+  {
+    "id": "all-shared-subquest-its-name-is-da-mina-ends-10-2",
+    "name": "Shared subquest 'Its Name Is Da Mina' (ends 10/24; chapter listed is rpgsite's grouping, and on routes whose chapters fall later the quest may already be expired).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21392-fire-emblem-fortunes-weave-part-1-subquest-guide-how-subquests-work-where-to-find"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 1,
+    "chapter": 10,
+    "kind": "quest",
+    "howToAvoid": "Complete before 10/24. Completed shared subquests auto-complete on later routes (after finishing a route / replaying from Ch1).",
+    "consequence": "Lose 2x Torment Grass, 20000G, 100R.",
+    "characters": []
+  },
+  {
+    "id": "all-shared-subquest-the-hunter-for-gisco-s-treasure",
+    "name": "Shared subquest 'The Hunter for Gisco's Treasure' (ends 10/24; chapter listed is rpgsite's grouping, and on routes whose chapters fall later the quest may already be expired).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21392-fire-emblem-fortunes-weave-part-1-subquest-guide-how-subquests-work-where-to-find"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 1,
+    "chapter": 12,
+    "kind": "quest",
+    "howToAvoid": "Complete before 10/24. Completed shared subquests auto-complete on later routes (after finishing a route / replaying from Ch1).",
+    "consequence": "Lose Morfis Almanac, 5000G, 80R.",
+    "characters": []
+  },
+  {
+    "id": "all-date-specific-arena-matches-theatre-performance",
+    "name": "Date-specific arena matches, theatre performances and temple deity-day services.",
+    "sources": [
+      "https://nerdschalk.com/fire-emblem-fortunes-weave-calendar-checklist/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 1,
+    "chapter": null,
+    "kind": "other",
+    "howToAvoid": "Check the calendar each week; Weekly allowances reset Sunday and unused ones are lost.",
+    "consequence": "Permanently missed for that run unless the chapter is replayed.",
+    "characters": []
+  },
+  {
+    "id": "all-character-birthdays-events-appear-only-after-a",
+    "name": "Character birthdays (events appear only after a first gift has been given).",
+    "sources": [
+      "https://nerdschalk.com/fire-emblem-fortunes-weave-calendar-checklist/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 1,
+    "chapter": null,
+    "kind": "other",
+    "howToAvoid": "Give each character a gift early.",
+    "consequence": "Birthday event missed.",
+    "characters": []
+  },
+  {
+    "id": "all-blaze-arts-no-source-found-listing-a-missable-b",
+    "name": "Blaze Arts: no source found listing a missable Blaze Art. Blaze Arts noted are story-given (Cai: Underworld Burst in Ch1 and more in Ch10 cutscenes; Leda: Song of Passion Ch1, Lakshashi's Iron Fan Ch2).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 1,
+    "chapter": null,
+    "kind": "blazeArt",
+    "howToAvoid": "Nothing to do (not reported as missable).",
+    "consequence": null,
+    "characters": [
+      "leda",
+      "cai"
+    ]
+  },
+  {
+    "id": "all-kallas-bow-unmarked-quest",
+    "name": "Kalla's Bow and other special weapons come from unmarked, path-specific quests that never appear in the Adventure Log",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624310"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 1,
+    "chapter": null,
+    "kind": "item",
+    "howToAvoid": "Watch cutscenes and optional scenes closely and follow up on anything that hints at a weapon.",
+    "consequence": "The weapon is gone on that path until you replay the chapter.",
+    "characters": []
+  },
+  {
+    "id": "all-arena-spectating",
+    "name": "Arena matches to spectate are only on certain days and hours",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624310"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 1,
+    "chapter": null,
+    "kind": "other",
+    "howToAvoid": "Check the Arena on match days during free time.",
+    "consequence": "Lose the Skill EXP every recruited unit gets from watching.",
+    "characters": []
+  },
+  {
+    "id": "all-boons-of-salvation",
+    "name": "Boons of Salvation can't be refunded once chosen",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624310"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "all",
+    "part": 3,
+    "chapter": null,
+    "kind": "choice",
+    "howToAvoid": "Pick deliberately; reload without saving to undo.",
+    "consequence": "The Karma Shards stay spent.",
+    "characters": []
+  }
+]

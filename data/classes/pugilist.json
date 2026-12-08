@@ -1,0 +1,91 @@
+{
+  "id": "pugilist",
+  "name": "Pugilist",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-pugilist/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "note": null,
+  "tier": "specialty",
+  "group": "red",
+  "unitTypes": [
+    "infantry"
+  ],
+  "weaponSkills": {
+    "gauntlets": 2
+  },
+  "otherSkills": {
+    "infantry": 2
+  },
+  "abilities": [
+    {
+      "name": "Combat Arts +1",
+      "effect": "Unit can equip +1 combat arts."
+    },
+    {
+      "name": "Brawl Avo +3",
+      "effect": "When equipped with gauntlets, grants Avo+3."
+    }
+  ],
+  "mastery": {
+    "name": "Attack, Get Back",
+    "effect": "Grants +10 avoidance when using a combat art.",
+    "requires": null,
+    "note": null
+  },
+  "growthModifiers": {
+    "hp": 15,
+    "str": 10,
+    "mag": -5,
+    "spd": 10,
+    "dex": 5,
+    "def": 10,
+    "res": 0,
+    "lck": 0,
+    "cha": 5
+  },
+  "statModifiers": {
+    "hp": 2,
+    "str": 1,
+    "mag": 0,
+    "spd": 1,
+    "dex": 0,
+    "def": 2,
+    "res": -1,
+    "lck": 0,
+    "cha": 0
+  },
+  "movementModifier": 1,
+  "exam": {
+    "license": "specialty",
+    "renown": 4,
+    "recommendedLevel": 20,
+    "skillReqs": {
+      "allOf": {
+        "gauntlets": "C"
+      },
+      "anyOf": {}
+    },
+    "note": null
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": null
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": "Available to all once Renown/License requirements met."
+  },
+  "canMount": false,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": null
+}

@@ -1,0 +1,99 @@
+{
+  "id": "guardian",
+  "name": "Guardian",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-guardian/",
+    "https://fortunesweave.co.uk/classes/guardian"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "note": null,
+  "tier": "advanced",
+  "group": "green",
+  "unitTypes": [
+    "infantry"
+  ],
+  "weaponSkills": {
+    "spears": 3,
+    "whiteMagic": 1
+  },
+  "otherSkills": {
+    "infantry": 1
+  },
+  "abilities": [
+    {
+      "name": "Combat Arts +2",
+      "effect": "Unit can equip +2 combat arts."
+    },
+    {
+      "name": "Magic Heal +10",
+      "effect": "When healing an ally with magic, restores +10 HP."
+    }
+  ],
+  "mastery": {
+    "name": "Brace",
+    "effect": "After defeating a foe, grants Prt+3 until unit's next phase.",
+    "requires": null,
+    "note": null
+  },
+  "growthModifiers": {
+    "hp": 10,
+    "str": 10,
+    "mag": 0,
+    "spd": 0,
+    "dex": 5,
+    "def": 10,
+    "res": 15,
+    "lck": 5,
+    "cha": 5
+  },
+  "statModifiers": {
+    "hp": 3,
+    "str": 1,
+    "mag": null,
+    "spd": 1,
+    "dex": null,
+    "def": 3,
+    "res": 4,
+    "lck": null,
+    "cha": null
+  },
+  "movementModifier": 1,
+  "exam": {
+    "license": "advanced",
+    "renown": 8,
+    "recommendedLevel": 35,
+    "skillReqs": {
+      "allOf": {
+        "spears": "B"
+      },
+      "anyOf": {}
+    },
+    "note": null
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": null
+  },
+  "unlock": {
+    "routes": [
+      "dietrich",
+      "theodora"
+    ],
+    "quests": [
+      "supplies-roca-kothagar",
+      "dread-il-lara"
+    ],
+    "note": "Dietrich: Il-Lara headhunt contract; Theodora: Chapter 9 supply quest 'Send Supplies: Roca & Kothar Gar'."
+  },
+  "canMount": false,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": null
+}

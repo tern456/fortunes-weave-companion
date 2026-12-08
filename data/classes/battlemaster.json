@@ -1,0 +1,113 @@
+{
+  "id": "battlemaster",
+  "name": "Battlemaster",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-battlemaster/",
+    "https://fortunesweave.co.uk/classes/battlemaster",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624171"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "spoiler": {
+    "part": 3
+  },
+  "note": null,
+  "tier": "master",
+  "group": "red",
+  "unitTypes": [
+    "infantry"
+  ],
+  "weaponSkills": {
+    "swords": 2,
+    "axes": 4,
+    "gauntlets": 2
+  },
+  "otherSkills": {
+    "infantry": 1
+  },
+  "abilities": [
+    {
+      "name": "Combat Arts +3",
+      "effect": "Unit can equip +3 combat arts."
+    },
+    {
+      "name": "Axe Hit +7",
+      "effect": "When equipped with an axe, grants Hit+7."
+    },
+    {
+      "name": "Brawl Hit +7",
+      "effect": "When equipped with gauntlets, grants Hit+7."
+    }
+  ],
+  "mastery": {
+    "name": "War Master's Strike",
+    "effect": "Multiplies damage dealt by 1.5.",
+    "requires": null,
+    "note": null
+  },
+  "growthModifiers": {
+    "hp": 25,
+    "str": 25,
+    "mag": -5,
+    "spd": 5,
+    "dex": -5,
+    "def": 10,
+    "res": -5,
+    "lck": -5,
+    "cha": 5
+  },
+  "statModifiers": {
+    "hp": 13,
+    "str": 6,
+    "mag": 0,
+    "spd": 2,
+    "dex": 0,
+    "def": 4,
+    "res": 0,
+    "lck": 0,
+    "cha": 0
+  },
+  "movementModifier": 1,
+  "exam": {
+    "license": "master",
+    "renown": null,
+    "recommendedLevel": 45,
+    "skillReqs": {
+      "allOf": {},
+      "anyOf": {
+        "gauntlets": "A",
+        "axes": "A",
+        "swords": "A"
+      }
+    },
+    "note": "turam.dev: choose one; co.uk lists all three. Master tier available in Part III; no Renown level documented."
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": null
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": "Part III; 'additional quest requirements' (temple restorations) per fortunesweave.co.uk, specifics undocumented. Pocket Tactics: restoring Smyrnos' Temple requires completing Jurah's Temple first."
+  },
+  "canMount": false,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": {
+    "spd": {
+      "serenesforest": 5,
+      "keengamer": -5
+    },
+    "dex": {
+      "serenesforest": -5,
+      "keengamer": 5
+    }
+  }
+}

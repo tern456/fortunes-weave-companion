@@ -1,0 +1,108 @@
+{
+  "id": "dietrich",
+  "name": "Dietrich's Path",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Fire_Emblem:_Fortune%27s_Weave",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://fortunesweave.co.uk/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "lord": "dietrich",
+  "obelisk": "Lion Obelisk",
+  "chapters": [
+    {
+      "part": 1,
+      "n": 1,
+      "name": "A Stranger Comes to Dagda"
+    },
+    {
+      "part": 1,
+      "n": 2,
+      "name": "Sacrifice and Strife"
+    },
+    {
+      "part": 1,
+      "n": 3,
+      "name": "The Grand Megalith"
+    },
+    {
+      "part": 1,
+      "n": 4,
+      "name": "Brute Force"
+    },
+    {
+      "part": 1,
+      "n": 5,
+      "name": "The Essence of a Warrior"
+    },
+    {
+      "part": 1,
+      "n": 6,
+      "name": "Instinct and Reason"
+    },
+    {
+      "part": 1,
+      "n": 7,
+      "name": "Gazing at the Rose Moon"
+    },
+    {
+      "part": 1,
+      "n": 8,
+      "name": "Cetus, the Sea Tyrant"
+    },
+    {
+      "part": 1,
+      "n": 9,
+      "name": "The Legend of the White Egg"
+    },
+    {
+      "part": 1,
+      "n": 10,
+      "name": "The Mediator of Nuwa"
+    },
+    {
+      "part": 1,
+      "n": 11,
+      "name": "Twisted Love"
+    },
+    {
+      "part": 1,
+      "n": 12,
+      "name": "Mars, Bringer of War"
+    }
+  ],
+  "perks": [
+    "Combat Art teaching/upgrades at Smyrnos Temple; Combat Arts taught transfer to entire army (KeenGamer)",
+    "Answerer's Cry: reveals enemies on the world map (KeenGamer)",
+    "Magic Echo Shards currency (KeenGamer)",
+    "Dread Warrior Challenges: solo hunts from the Headhunter (KeenGamer)",
+    "Full overworld map access from start (KeenGamer)"
+  ],
+  "routeLockedClasses": [
+    "blacksmith"
+  ],
+  "alsoUnlockable": [
+    "guardian",
+    "ranger"
+  ],
+  "paralogues": [
+    "Diversionary Tactics",
+    "Missing Brave-Warrior Statue",
+    "Friendly Match with Brigid's King",
+    "Secret of the Vanished Carriage",
+    "Golden Secret",
+    "Queen of the Erased",
+    "Great Escape",
+    "Orchel's Regret"
+  ],
+  "deployment": {
+    "part1Chapter1": 2,
+    "part2": 13,
+    "part2Confirmed": true
+  },
+  "part2Recruits": [
+    "creek",
+    "nathan"
+  ]
+}

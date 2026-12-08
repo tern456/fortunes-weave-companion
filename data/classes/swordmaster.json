@@ -1,0 +1,97 @@
+{
+  "id": "swordmaster",
+  "name": "Swordmaster",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-swordmaster/",
+    "https://fortunesweave.co.uk/classes/sword-master",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624171"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "spoiler": {
+    "part": 3
+  },
+  "note": null,
+  "tier": "master",
+  "group": "red",
+  "unitTypes": [
+    "infantry"
+  ],
+  "weaponSkills": {
+    "swords": 4,
+    "spears": 1
+  },
+  "otherSkills": {
+    "infantry": 2
+  },
+  "abilities": [
+    {
+      "name": "Combat Arts +3",
+      "effect": "Unit can equip +3 combat arts."
+    },
+    {
+      "name": "Sword Crit +7",
+      "effect": "When equipped with a sword, grants Crit+7."
+    }
+  ],
+  "mastery": {
+    "name": "Astra",
+    "effect": "Strikes 5 times at 50% damage.",
+    "requires": null,
+    "note": null
+  },
+  "growthModifiers": {
+    "hp": 15,
+    "str": 10,
+    "mag": 0,
+    "spd": 20,
+    "dex": 15,
+    "def": 0,
+    "res": 0,
+    "lck": 5,
+    "cha": 5
+  },
+  "statModifiers": {
+    "hp": 5,
+    "str": 2,
+    "mag": 0,
+    "spd": 7,
+    "dex": 7,
+    "def": 0,
+    "res": 0,
+    "lck": 0,
+    "cha": 0
+  },
+  "movementModifier": 1,
+  "exam": {
+    "license": "master",
+    "renown": null,
+    "recommendedLevel": 45,
+    "skillReqs": {
+      "allOf": {
+        "swords": "A"
+      },
+      "anyOf": {}
+    },
+    "note": "Master tier available in Part III; no Renown level documented."
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": null
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": "Unlocks after Mars' Temple Restoration in Part III. Part III: rebuild the temple tied to this class and clear its follow-up quest. (Fire Emblem Wiki's unlock column names Eshmel.)"
+  },
+  "canMount": false,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": null
+}

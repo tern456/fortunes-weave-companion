@@ -1,0 +1,586 @@
+[
+  {
+    "id": "black-magic-manual",
+    "name": "Black-Magic Manual",
+    "sources": [
+      "https://fortunesweave.co.uk/items/consumables",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://fireemblemwiki.org/wiki/List_of_items_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "other",
+    "effect": "Slightly increases black-magic skill level",
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Various dungeons (see RPG Site dungeon guide)"
+      }
+    ],
+    "price": 1000,
+    "uses": 1
+  },
+  {
+    "id": "white-magic-manual",
+    "name": "White-Magic Manual",
+    "sources": [
+      "https://fortunesweave.co.uk/items/consumables",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://fireemblemwiki.org/wiki/List_of_items_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "other",
+    "effect": "Slightly increases white-magic skill level",
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Various dungeons (see RPG Site dungeon guide)"
+      }
+    ],
+    "price": 1000,
+    "uses": 1
+  },
+  {
+    "id": "flying-manual",
+    "name": "Flying Manual",
+    "sources": [
+      "https://fortunesweave.co.uk/items/consumables",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://fireemblemwiki.org/wiki/List_of_items_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "other",
+    "effect": "Slightly increases flying skill level",
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Various dungeons (see RPG Site dungeon guide)"
+      }
+    ],
+    "price": 1000,
+    "uses": 1
+  },
+  {
+    "id": "heavy-armor-manual",
+    "name": "Heavy-Armor Manual",
+    "sources": [
+      "https://fortunesweave.co.uk/items/consumables",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://fireemblemwiki.org/wiki/List_of_items_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "other",
+    "effect": "Slightly increases heavy-armor skill level",
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Various dungeons (see RPG Site dungeon guide)"
+      }
+    ],
+    "price": 1000,
+    "uses": 1
+  },
+  {
+    "id": "riding-manual",
+    "name": "Riding Manual",
+    "sources": [
+      "https://fortunesweave.co.uk/items/consumables",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://fireemblemwiki.org/wiki/List_of_items_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "other",
+    "effect": "Slightly increases riding skill level",
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Various dungeons (see RPG Site dungeon guide)"
+      }
+    ],
+    "price": 1000,
+    "uses": 1
+  },
+  {
+    "id": "tactics-manual",
+    "name": "Tactics Manual",
+    "sources": [
+      "https://fortunesweave.co.uk/items/consumables",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://fireemblemwiki.org/wiki/List_of_items_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "other",
+    "effect": "Slightly increases authority skill level",
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Various dungeons (see RPG Site dungeon guide)"
+      }
+    ],
+    "price": 1000,
+    "uses": 1
+  },
+  {
+    "id": "black-pearl",
+    "name": "Black Pearl",
+    "sources": [
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://www.rpgsite.net/guide/21433-fire-emblem-fortunes-weave-part-iii-salvation-walkthrough",
+      "https://fireemblemwiki.org/wiki/List_of_items_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Name appears in Fortune's Weave chest lists; effect not documented on pages read (series convention: permanent stat booster, unverified). Black Pearl is likely a sell item.",
+    "kind": "other",
+    "effect": "Permanently grants Cha+2",
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Part III dungeons/Temple of Balor (see RPG Site dungeon & Part III guides)"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Southern Passage dungeon chest"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Heretics' Cave dungeon chest"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Fort Hayn dungeon chest"
+      }
+    ],
+    "price": 20000,
+    "uses": 1
+  },
+  {
+    "id": "archers-ring",
+    "name": "Archer's Ring",
+    "sources": [
+      "https://fortunesweave.co.uk/items/equipment"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Equipment accessory; see RPG Site dungeon guide for chest locations.",
+    "kind": "other",
+    "effect": "Hit+5. Weight 3 (equipment)",
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Coris Mine (Part I)"
+      }
+    ],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "hunters-ring",
+    "name": "Hunter's Ring",
+    "sources": [
+      "https://fortunesweave.co.uk/items/equipment"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Equipment accessory; see RPG Site dungeon guide for chest locations.",
+    "kind": "other",
+    "effect": "Crit+3 (equipment)",
+    "obtain": [],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "bolt-gem",
+    "name": "Bolt Gem",
+    "sources": [
+      "https://fortunesweave.co.uk/items/equipment"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Equipment accessory; see RPG Site dungeon guide for chest locations.",
+    "kind": "other",
+    "effect": "x1.5 damage when attacking with a combat art; trigger 10% (equipment)",
+    "obtain": [],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "bowbreak-amulet",
+    "name": "Bowbreak Amulet",
+    "sources": [
+      "https://fortunesweave.co.uk/items/equipment"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Equipment accessory; see RPG Site dungeon guide for chest locations.",
+    "kind": "other",
+    "effect": "If foe uses a bow, Hit/Avo+15 during combat (equipment)",
+    "obtain": [],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "healing-staff",
+    "name": "Healing Staff",
+    "sources": [
+      "https://fortunesweave.co.uk/items/equipment"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Equipment accessory; see RPG Site dungeon guide for chest locations.",
+    "kind": "other",
+    "effect": "When healing an ally with magic, +10 HP (equipment)",
+    "obtain": [],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "lashing-rapture",
+    "name": "Lashing Rapture",
+    "sources": [
+      "https://fortunesweave.co.uk/items/equipment"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Equipment accessory; see RPG Site dungeon guide for chest locations.",
+    "kind": "other",
+    "effect": "After defeating a foe, restores some HP. Weight 8 (equipment)",
+    "obtain": [],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "miracle-gem",
+    "name": "Miracle Gem",
+    "sources": [
+      "https://fortunesweave.co.uk/items/equipment"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Equipment accessory; see RPG Site dungeon guide for chest locations.",
+    "kind": "other",
+    "effect": "Unit takes no damage when attacked; trigger 3% (equipment)",
+    "obtain": [],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "sacred-gem",
+    "name": "Sacred Gem",
+    "sources": [
+      "https://fortunesweave.co.uk/items/equipment"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Equipment accessory; see RPG Site dungeon guide for chest locations.",
+    "kind": "other",
+    "effect": "On critical, recover HP equal to 1/3 of damage dealt (equipment)",
+    "obtain": [],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "turmoil-mask",
+    "name": "Turmoil Mask",
+    "sources": [
+      "https://fortunesweave.co.uk/items/equipment"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Equipment accessory; see RPG Site dungeon guide for chest locations.",
+    "kind": "other",
+    "effect": "If foe is confused, x1.5 damage when attacking (equipment)",
+    "obtain": [],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "obsidian",
+    "name": "Obsidian",
+    "sources": [
+      "https://fortunesweave.co.uk/items/equipment"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Equipment accessory; see RPG Site dungeon guide for chest locations.",
+    "kind": "other",
+    "effect": "Res+5 (equipment)",
+    "obtain": [
+      {
+        "type": "other",
+        "where": "Leda's Path Ch.1 key item during exploration"
+      }
+    ],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "red-jewel",
+    "name": "Red Jewel",
+    "sources": [
+      "https://fortunesweave.co.uk/items/equipment"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Equipment accessory; see RPG Site dungeon guide for chest locations.",
+    "kind": "other",
+    "effect": "Mag+3 (equipment)",
+    "obtain": [],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "ink-black-wen",
+    "name": "Ink-Black Wen",
+    "sources": [
+      "https://fortunesweave.co.uk/items/equipment"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Equipment accessory; see RPG Site dungeon guide for chest locations.",
+    "kind": "other",
+    "effect": "Dex+5 (equipment)",
+    "obtain": [],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "mahadus-arm",
+    "name": "Mahadu's Arm",
+    "sources": [
+      "https://fortunesweave.co.uk/items/equipment"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Equipment accessory; see RPG Site dungeon guide for chest locations.",
+    "kind": "other",
+    "effect": "Str+6 (equipment)",
+    "obtain": [
+      {
+        "type": "drop",
+        "where": "Theodora's Path Ch.1 boss drop (\"Mahadu's right arm\")"
+      }
+    ],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "coin",
+    "name": "Coin",
+    "sources": [
+      "https://fortunesweave.co.uk/items/other"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "other",
+    "effect": "Sell for gold",
+    "obtain": [],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "large-coin",
+    "name": "Large Coin",
+    "sources": [
+      "https://fortunesweave.co.uk/items/other"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "other",
+    "effect": "Sell item",
+    "obtain": [],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "lucky-coin",
+    "name": "Lucky Coin",
+    "sources": [
+      "https://fortunesweave.co.uk/items/other"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "other",
+    "effect": "Sell for a high price",
+    "obtain": [],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "bullion",
+    "name": "Bullion",
+    "sources": [
+      "https://fortunesweave.co.uk/items/other"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "other",
+    "effect": "Sell for gold",
+    "obtain": [],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "large-bullion",
+    "name": "Large Bullion",
+    "sources": [
+      "https://fortunesweave.co.uk/items/other"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "other",
+    "effect": "Sell for a high price",
+    "obtain": [],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "extra-large-bullion",
+    "name": "Extra Large Bullion",
+    "sources": [
+      "https://fortunesweave.co.uk/items/other"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "other",
+    "effect": "High-value sell item",
+    "obtain": [],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "gem-box",
+    "name": "Gem Box",
+    "sources": [
+      "https://fortunesweave.co.uk/items/other"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "other",
+    "effect": "High-value sell item",
+    "obtain": [
+      {
+        "type": "quest",
+        "where": "Cai's Paralogue 'Great Escape'"
+      }
+    ],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "simple-weapon-crate",
+    "name": "Simple Weapon Crate",
+    "sources": [
+      "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/",
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-ledas-path-walkthrough",
+      "https://fireemblemwiki.org/wiki/List_of_items_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "other",
+    "effect": "Weapon crate (contents not documented)",
+    "obtain": [
+      {
+        "type": "other",
+        "where": "Vandhal Trading Co. exchanges"
+      }
+    ],
+    "price": 300,
+    "uses": 1
+  },
+  {
+    "id": "quality-weapon-crate",
+    "name": "Quality Weapon Crate",
+    "sources": [
+      "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/",
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-ledas-path-walkthrough",
+      "https://fireemblemwiki.org/wiki/List_of_items_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "other",
+    "effect": "Weapon crate (contents not documented)",
+    "obtain": [
+      {
+        "type": "other",
+        "where": "Vandhal Trading Co. exchanges"
+      }
+    ],
+    "price": 800,
+    "uses": 1
+  },
+  {
+    "id": "luxury-weapon-crate",
+    "name": "Luxury Weapon Crate",
+    "sources": [
+      "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/",
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-ledas-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "other",
+    "effect": "Weapon crate (contents not documented)",
+    "obtain": [
+      {
+        "type": "other",
+        "where": "Leda's Path Ch.12 battlefield chests"
+      }
+    ],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "key-of-the-diadem",
+    "name": "Key of the Diadem",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624172"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "kind": "other",
+    "effect": "Five keys open the Temple of the Diadem, where the Divine class items are.",
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Heretics' Cave: In the far east area"
+      },
+      {
+        "type": "chest",
+        "where": "Cougar Woodlands: Follow the lake to the end then go right."
+      },
+      {
+        "type": "chest",
+        "where": "Giant's-Print Foot: From the rest stop, go to the topmost level of the ruins to the right."
+      },
+      {
+        "type": "chest",
+        "where": "Enno Isle: Follow the path until you reach the final opening in the dungeon."
+      },
+      {
+        "type": "chest",
+        "where": "Sand-Shadow Fort: From the start, go up the stairs, then go up the stairs on the southeast corner. Check to the left of the square structure."
+      }
+    ]
+  }
+]

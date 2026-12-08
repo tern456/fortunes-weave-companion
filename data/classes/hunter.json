@@ -1,0 +1,85 @@
+{
+  "id": "hunter",
+  "name": "Hunter",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-hunter/",
+    "https://allthings.how/fire-emblem-fortune-s-weave-class-guide-all-tiers-and-masteries/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "note": null,
+  "tier": "beginner",
+  "group": "yellow",
+  "unitTypes": [
+    "infantry"
+  ],
+  "weaponSkills": {
+    "swords": 1,
+    "bows": 1
+  },
+  "otherSkills": {
+    "infantry": 1
+  },
+  "abilities": [],
+  "mastery": {
+    "name": "Hunting Basics",
+    "effect": "Grants +1 dexterity and +1 speed.",
+    "requires": null,
+    "note": null
+  },
+  "growthModifiers": {
+    "hp": 10,
+    "str": 0,
+    "mag": 0,
+    "spd": 10,
+    "dex": 10,
+    "def": 0,
+    "res": 0,
+    "lck": 0,
+    "cha": 0
+  },
+  "statModifiers": {
+    "hp": 0,
+    "str": 0,
+    "mag": 0,
+    "spd": 1,
+    "dex": 1,
+    "def": 0,
+    "res": 0,
+    "lck": 0,
+    "cha": 0
+  },
+  "movementModifier": 0,
+  "exam": {
+    "license": "beginner",
+    "renown": 1,
+    "recommendedLevel": 5,
+    "skillReqs": {
+      "allOf": {},
+      "anyOf": {
+        "swords": "D",
+        "bows": "D"
+      }
+    },
+    "note": null
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": null
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": "Available to all once Renown/License requirements met."
+  },
+  "canMount": false,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": null
+}

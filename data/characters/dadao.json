@@ -1,0 +1,234 @@
+{
+  "id": "dadao",
+  "name": "Dadao",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Dadao",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/dadao/",
+    "https://fortunesweave.co.uk/characters/dadao",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune's_Weave",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": null,
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 3,
+      "renown": 7,
+      "note": "Give 2 Kothar Gar"
+    },
+    "dietrich": {
+      "supportLevel": 3,
+      "renown": 10,
+      "note": "Give 2 Kothar Gar"
+    },
+    "theodora": {
+      "supportLevel": 2,
+      "renown": 5,
+      "note": "Give 2 Kothar Gar"
+    },
+    "leda": {
+      "supportLevel": 2,
+      "renown": 5,
+      "note": "Give 2 Kothar Gar"
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "commoner",
+  "startingClassName": "Commoner",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 50,
+    "str": 55,
+    "mag": 20,
+    "spd": 30,
+    "dex": 35,
+    "def": 45,
+    "res": 20,
+    "lck": 25,
+    "cha": 30
+  },
+  "skills": {
+    "strengths": [
+      "axes",
+      "heavyArmor"
+    ],
+    "weaknesses": [
+      "whiteMagic",
+      "blackMagic",
+      "spears"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "One Chance",
+    "effect": "If unit and foe cannot make a follow-up, grants Atk+5 to unit during combat"
+  },
+  "likes": [
+    "women (especially Anatolia)",
+    "delicious food",
+    "brawling",
+    "looking after the weak",
+    "machines"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/1/17/FEFW_Dadao_portrait.png",
+    "file": "FEFW_Dadao_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "thunder",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "wandering-wall",
+        "status": "unverified",
+        "note": "A community spell tier list (r/FE_Fortunes_Weave, 2026-10) gives D rank."
+      },
+      {
+        "rank": "B",
+        "spell": "thoron",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      },
+      {
+        "rank": "A",
+        "spell": "bolganone",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "laia",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      }
+    ],
+    "support": [
+      {
+        "rank": "D",
+        "art": "shove",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "defense-stance",
+        "status": "verified"
+      }
+    ],
+    "axes": [
+      {
+        "rank": "C",
+        "art": "wild-abandon",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "art": "crash",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "spike",
+        "status": "unverified"
+      }
+    ],
+    "gauntlets": [
+      {
+        "rank": null,
+        "art": "mighty-fist",
+        "status": "unverified"
+      }
+    ],
+    "swords": [
+      {
+        "rank": null,
+        "art": "chop",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "tiger-slash",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Full Strength",
+      "level": 20,
+      "effect": "Multiplies damage by 1.3 when attacking. Trigger % = Str÷2."
+    },
+    {
+      "name": "Full Strength+",
+      "level": 35,
+      "effect": "Multiplies damage by 1.5 when attacking. Trigger % = Str ÷ 2."
+    }
+  ],
+  "birthday": "5/4",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "gladiator"
+      ],
+      "specialty": [
+        "armored-knight"
+      ],
+      "advanced": [
+        "dreadnought"
+      ],
+      "master": [
+        "battlemaster"
+      ]
+    }
+  },
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "heavy-break-plus"
+  ]
+}

@@ -1,0 +1,49 @@
+[
+  {
+    "id": "underworld-madness",
+    "name": "Underworld Madness",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": null,
+    "effect": "Sets Blaze Gauge to 6. Overblaze cannot be removed.",
+    "usedBy": [
+      "leda",
+      "bertrand"
+    ],
+    "kind": "gaugeAbility"
+  },
+  {
+    "id": "underworld-calm",
+    "name": "Underworld Calm",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": null,
+    "effect": "Reverts Blaze Gauge to 0.",
+    "usedBy": [
+      "cai",
+      "theodora"
+    ],
+    "kind": "gaugeAbility"
+  },
+  {
+    "id": "elizabeth",
+    "name": "Elizabeth",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": null,
+    "effect": "Grants Overblaze. After use, unit can attack. (Once per map.)",
+    "usedBy": [
+      "orchel"
+    ],
+    "kind": "gaugeAbility"
+  }
+]

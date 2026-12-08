@@ -1,0 +1,47 @@
+[
+  {
+    "id": "moving-shadow",
+    "name": "Moving Shadow",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "dietrich",
+    "blazeCost": 1,
+    "requiredGauge": null,
+    "range": "1-3",
+    "effect": "Warps up to 3 spaces. After use, unit can attack.",
+    "unlock": "Part I Chapter 4"
+  },
+  {
+    "id": "stifling-shadow",
+    "name": "Stifling Shadow",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "dietrich",
+    "blazeCost": 1,
+    "requiredGauge": null,
+    "range": "0-3",
+    "effect": "Warps up to 3 spaces. Then inflicts Immobilize on foes within 2 spaces.",
+    "unlock": "Lv. 20"
+  },
+  {
+    "id": "ruinous-shadow",
+    "name": "Ruinous Shadow",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "dietrich",
+    "blazeCost": 6,
+    "requiredGauge": 6,
+    "range": "0-5",
+    "effect": "Warps up to 5 spaces. Then deals damage to foes in attack range.",
+    "unlock": "Lv. 35"
+  }
+]

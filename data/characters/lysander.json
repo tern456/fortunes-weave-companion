@@ -1,0 +1,201 @@
+{
+  "id": "lysander",
+  "name": "Lysander",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Lysander",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/lysander/",
+    "https://fortunesweave.co.uk/characters/lysander",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Megaira's Beacon",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 3,
+      "renown": 8,
+      "note": "Give 5 Iron Spears"
+    },
+    "dietrich": {
+      "supportLevel": 3,
+      "renown": 6,
+      "note": "Give 5 Iron Spears"
+    },
+    "theodora": {
+      "auto": true
+    },
+    "leda": {
+      "supportLevel": 3,
+      "renown": 7,
+      "note": "Give 5 Iron Spears"
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "noble",
+  "startingClassName": "Noble",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 45,
+    "str": 40,
+    "mag": 25,
+    "spd": 50,
+    "dex": 35,
+    "def": 40,
+    "res": 25,
+    "lck": 30,
+    "cha": 30
+  },
+  "skills": {
+    "strengths": [
+      "axes",
+      "flying",
+      "riding",
+      "spears"
+    ],
+    "weaknesses": [
+      "gauntlets",
+      "heavyArmor",
+      "swords"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Racing Attack",
+    "effect": "If unit attacks first, grants Avo+15 during combat"
+  },
+  "likes": [
+    "skygazing",
+    "dining with women",
+    "crafting",
+    "throwing sticks",
+    "long rides"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/0/05/FEFW_Lysander_portrait.png",
+    "file": "FEFW_Lysander_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "C",
+        "spell": "thunder",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "D",
+        "spell": "wind",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "thoron",
+        "status": "unverified"
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "laia",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "rescue",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Accelerate",
+      "level": 20,
+      "effect": "After defeating a foe, grants Spd +1 until the end of the map. (Max +10)"
+    },
+    {
+      "name": "Accelerate+",
+      "level": 35,
+      "effect": "After defeating a foe, grants Spd+2 until the end of the map. (Max +10)"
+    }
+  ],
+  "birthday": "3/29",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "gladiator"
+      ],
+      "specialty": [
+        "armored-ornius-rider"
+      ],
+      "advanced": [
+        "dragoon"
+      ],
+      "master": [
+        "bau-lord"
+      ]
+    }
+  },
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "read-the-winds",
+    "vanguard",
+    "airfighter",
+    "knightly-senses",
+    "evasion",
+    "narrow-defense",
+    "spearblock",
+    "vanguard-plus",
+    "cavalry-move",
+    "distraction-plus",
+    "frontline-gambit"
+  ]
+}

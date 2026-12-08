@@ -1,0 +1,233 @@
+{
+  "id": "sofia",
+  "name": "Sofia",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Sofia",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/sofia/",
+    "https://fortunesweave.co.uk/characters/sofia",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "female",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Temples of Dagda",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 3,
+      "renown": 9
+    },
+    "dietrich": {
+      "supportLevel": 3,
+      "renown": 9
+    },
+    "theodora": {
+      "auto": true,
+      "note": "Automatic through Recruitment Tutorial"
+    },
+    "leda": {
+      "supportLevel": 3,
+      "renown": 7
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "commoner",
+  "startingClassName": "Commoner",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 35,
+    "str": 30,
+    "mag": 45,
+    "spd": 30,
+    "dex": 40,
+    "def": 25,
+    "res": 40,
+    "lck": 30,
+    "cha": 40
+  },
+  "skills": {
+    "strengths": [
+      "bows",
+      "whiteMagic"
+    ],
+    "weaknesses": [
+      "axes"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Healing Knowledge",
+    "effect": "When healing ally with magic, restores +10 HP"
+  },
+  "likes": [
+    "Delicious food",
+    "the moment when food is served",
+    "proselytizing about Solel"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/2/2c/FEFW_Sofia_portrait.png",
+    "file": "FEFW_Sofia_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": "Growth Spd/Dex: Serenes Forest 30/40, KeenGamer 40/30. FE Wiki list shows class Commoner/Diviner.",
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "fire",
+        "status": "unverified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "blizzard",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "bolganone",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread (B)",
+          "game8"
+        ]
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "nosferatu",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "physic",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "recover",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "S",
+        "spell": "aura",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      }
+    ],
+    "support": [
+      {
+        "rank": "D",
+        "art": "draw-back",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "art": "lend-magic",
+        "status": "unverified"
+      }
+    ],
+    "gauntlets": [
+      {
+        "rank": "D",
+        "art": "cautious-blow",
+        "status": "unverified"
+      }
+    ],
+    "swords": [
+      {
+        "rank": "D",
+        "art": "sunder",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Distant Healing",
+      "level": 20,
+      "effect": "Grants Rng+1 to healing magic."
+    },
+    {
+      "name": "Distant Healing+",
+      "level": 35,
+      "effect": "Grants Rng+2 to healing magic."
+    }
+  ],
+  "birthday": "8/9",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "diviner"
+      ],
+      "specialty": [
+        "priest"
+      ],
+      "advanced": [
+        "bishop"
+      ],
+      "master": [
+        "wiseman"
+      ]
+    }
+  },
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "evasion-plus"
+  ]
+}

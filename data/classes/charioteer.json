@@ -1,0 +1,96 @@
+{
+  "id": "charioteer",
+  "name": "Charioteer",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-charioteer/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "note": "Can attack multiple enemies in a single line (Serenes Forest Direct analysis). Playable Charioteer: Benditz.",
+  "tier": "specialty",
+  "group": "green",
+  "unitTypes": [
+    "cavalry"
+  ],
+  "weaponSkills": {
+    "bows": 2
+  },
+  "otherSkills": {
+    "riding": 1
+  },
+  "abilities": [
+    {
+      "name": "Chariot Armor",
+      "effect": "Grants Shld+5. Unit cannot avoid attacks."
+    },
+    {
+      "name": "Charioteer Tactics",
+      "effect": "Allows use of Mount and Dismount commands. Allows use of the Charge command."
+    },
+    {
+      "name": "Charioteer's Path",
+      "effect": "Unit's growth rates increases with level."
+    }
+  ],
+  "mastery": {
+    "name": "Charger",
+    "effect": "Grants +10 protection when using Charge. Bonus lasts until the unit's next phase.",
+    "requires": "mounted",
+    "note": "Fire Emblem Wiki ability list tags it 'Cavalry'; depends on the Charge command."
+  },
+  "growthModifiers": {
+    "hp": 10,
+    "str": 5,
+    "mag": -5,
+    "spd": -5,
+    "dex": 15,
+    "def": 10,
+    "res": 0,
+    "lck": 5,
+    "cha": 10
+  },
+  "statModifiers": {
+    "hp": 3,
+    "str": 1,
+    "mag": 0,
+    "spd": -2,
+    "dex": 3,
+    "def": 3,
+    "res": 0,
+    "lck": 0,
+    "cha": 1
+  },
+  "movementModifier": 1,
+  "exam": {
+    "license": "specialty",
+    "renown": 4,
+    "recommendedLevel": 20,
+    "skillReqs": {
+      "allOf": {
+        "riding": "D",
+        "bows": "C"
+      },
+      "anyOf": {}
+    },
+    "note": null
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": "Goliath cannot take this class: his personal ability 'Heavyweight Class' says 'Unit cannot change to cavalry or flying.'"
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": "Available to all once Renown/License requirements met."
+  },
+  "canMount": true,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": null
+}

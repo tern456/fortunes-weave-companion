@@ -1,0 +1,117 @@
+[
+  {
+    "id": "smithing-stone",
+    "name": "Smithing Stone",
+    "sources": [
+      "https://fortunesweave.co.uk/items/materials"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "material",
+    "effect": "Common ore (forging material)",
+    "obtain": [
+      {
+        "type": "quest",
+        "where": "Ch.6 subquest 'Ever Employed A Blacksmith?'"
+      }
+    ],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "black-sand-steel",
+    "name": "Black-Sand Steel",
+    "sources": [
+      "https://fortunesweave.co.uk/items/materials"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "material",
+    "effect": "High-quality ore",
+    "obtain": [],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "orichalcum",
+    "name": "Orichalcum",
+    "sources": [
+      "https://fortunesweave.co.uk/items/materials"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "material",
+    "effect": "Rare mineral, stores magic",
+    "obtain": [
+      {
+        "type": "quest",
+        "where": "Anna's Paralogue 'Golden Secret'"
+      }
+    ],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "sea-star-stone",
+    "name": "Sea-Star Stone",
+    "sources": [
+      "https://fortunesweave.co.uk/items/materials"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "material",
+    "effect": "Rare ore from ocean caves",
+    "obtain": [],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "windstone",
+    "name": "Windstone",
+    "sources": [
+      "https://fortunesweave.co.uk/items/materials"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "material",
+    "effect": "Rare ore",
+    "obtain": [],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "thunderstone",
+    "name": "Thunderstone",
+    "sources": [
+      "https://fortunesweave.co.uk/items/materials"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "material",
+    "effect": "Ore",
+    "obtain": [],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "sunstone",
+    "name": "Sunstone",
+    "sources": [
+      "https://fortunesweave.co.uk/items/materials"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "material",
+    "effect": "Rare ore",
+    "obtain": [],
+    "price": null,
+    "uses": null
+  }
+]

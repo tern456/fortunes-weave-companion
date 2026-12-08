@@ -1,0 +1,91 @@
+{
+  "id": "myrmidon",
+  "name": "Myrmidon",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-myrmidon/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "note": null,
+  "tier": "specialty",
+  "group": "red",
+  "unitTypes": [
+    "infantry"
+  ],
+  "weaponSkills": {
+    "swords": 2
+  },
+  "otherSkills": {
+    "infantry": 1
+  },
+  "abilities": [
+    {
+      "name": "Combat Arts +1",
+      "effect": "Unit can equip +1 combat arts."
+    },
+    {
+      "name": "Sword Crit +3",
+      "effect": "When equipped with a sword, grants Crit+3."
+    }
+  ],
+  "mastery": {
+    "name": "Ravaging Arts",
+    "effect": "Grants +6 damage to the critical hits of the unit.",
+    "requires": null,
+    "note": null
+  },
+  "growthModifiers": {
+    "hp": 10,
+    "str": 0,
+    "mag": 0,
+    "spd": 15,
+    "dex": 10,
+    "def": 0,
+    "res": 0,
+    "lck": 5,
+    "cha": 5
+  },
+  "statModifiers": {
+    "hp": 1,
+    "str": 0,
+    "mag": 0,
+    "spd": 2,
+    "dex": 0,
+    "def": 0,
+    "res": -1,
+    "lck": 0,
+    "cha": 0
+  },
+  "movementModifier": 1,
+  "exam": {
+    "license": "specialty",
+    "renown": 4,
+    "recommendedLevel": 20,
+    "skillReqs": {
+      "allOf": {
+        "swords": "C"
+      },
+      "anyOf": {}
+    },
+    "note": "FEWiki Myrmidon page lists 'Level 5 + Beginner Seal + Sword D' (appears to be Three Houses-style data; conflict)."
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": null
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": "Available to all once Renown/License requirements met."
+  },
+  "canMount": false,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": null
+}

@@ -1,0 +1,184 @@
+{
+  "id": "aswan",
+  "name": "Aswan",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Aswan",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/aswan/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "spoiler": {
+    "part": 3
+  },
+  "notes": null,
+  "gender": "female",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Post Heroic Games Recruits",
+  "routes": [],
+  "recruitment": null,
+  "laterRecruitment": {
+    "part": 3,
+    "text": "Part III: Salvation, Fifth Section - keep Aswan alive as a guest unit in Part II: War, Chapter 3."
+  },
+  "startingClass": null,
+  "startingClassName": null,
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 40,
+    "str": 35,
+    "mag": 10,
+    "spd": 40,
+    "dex": 50,
+    "def": 30,
+    "res": 15,
+    "lck": 30,
+    "cha": 20
+  },
+  "skills": {
+    "strengths": [
+      "authority",
+      "bows",
+      "infantry"
+    ],
+    "weaknesses": [],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Princess of Arrows",
+    "effect": "When equipped with a bow, grants Hit+20"
+  },
+  "likes": [
+    "Dante's plays",
+    "board games",
+    "sewing",
+    "beautiful landscapes"
+  ],
+  "canRide": null,
+  "portrait": null,
+  "role": "Joins outside the Part I recruitment table",
+  "conflicts": null,
+  "learnset": {
+    "support": [
+      {
+        "rank": null,
+        "art": "lend-dexterity-plus",
+        "status": "unverified"
+      }
+    ],
+    "bows": [
+      {
+        "rank": null,
+        "art": "deadeye",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "curved-shot",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "spiral-shot",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "holy-flash",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "spirit-bow",
+        "status": "unverified"
+      }
+    ],
+    "swords": [
+      {
+        "rank": null,
+        "art": "wrath-strike",
+        "status": "unverified"
+      }
+    ],
+    "blackMagic": [
+      {
+        "rank": "B",
+        "spell": "bolganone",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      },
+      {
+        "rank": "A",
+        "spell": "thoron",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "B",
+        "spell": "seraphim",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      },
+      {
+        "rank": "A",
+        "spell": "warp",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ]
+  },
+  "birthday": "10/14",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "advanced": [
+        "sniper"
+      ],
+      "master": [
+        "bow-knight"
+      ]
+    }
+  },
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "attack-formation",
+    "evasion",
+    "steady-shot",
+    "bows-lv-2"
+  ],
+  "bloodmarks": [
+    {
+      "name": "Diadem of the Earth",
+      "crest": "Dominic",
+      "effect": "Grants Atk+7 when attacking. Trigger % = 3."
+    }
+  ]
+}

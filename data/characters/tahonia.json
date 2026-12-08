@@ -1,0 +1,140 @@
+{
+  "id": "tahonia",
+  "name": "Tahonia",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Tahonia",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fortunesweave.co.uk/characters/tahonia",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/tahonia/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "spoiler": {
+    "part": 3
+  },
+  "notes": null,
+  "gender": "female",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": null,
+  "routes": [],
+  "recruitment": null,
+  "laterRecruitment": {
+    "part": 3,
+    "text": "Part III: Salvation, Fifth Section - keep Tahonia alive as a guest unit in Part II: War, Chapter 3 (FE Wiki: becomes guest in Part II Ch3 if Aswan speaks with Flame Lord or Bertrand)."
+  },
+  "startingClass": null,
+  "startingClassName": null,
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 65,
+    "str": 50,
+    "mag": 5,
+    "spd": 20,
+    "dex": 40,
+    "def": 45,
+    "res": 35,
+    "lck": 20,
+    "cha": 40
+  },
+  "skills": {
+    "strengths": [
+      "gauntlets"
+    ],
+    "weaknesses": [],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Python Technique",
+    "effect": "When using gauntlet combat art, unit makes follow-up regardless of AS. Trigger % = 15"
+  },
+  "likes": [
+    "reading",
+    "sewing",
+    "training",
+    "Python Technique fighting",
+    "attending to Aswan"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/0/0d/Medium_portrait_tahonia_fe18.png",
+    "file": "Medium_portrait_tahonia_fe18.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Joins outside the Part I recruitment table",
+  "conflicts": null,
+  "learnset": {
+    "gauntlets": [
+      {
+        "rank": null,
+        "art": "mighty-fist",
+        "status": "unmarked"
+      },
+      {
+        "rank": null,
+        "art": "deal-death",
+        "status": "unmarked"
+      },
+      {
+        "rank": null,
+        "art": "cautious-blow",
+        "status": "unmarked"
+      },
+      {
+        "rank": null,
+        "art": "jack-hit",
+        "status": "unmarked"
+      },
+      {
+        "rank": null,
+        "art": "minds-eye-blow",
+        "status": "unmarked"
+      },
+      {
+        "rank": null,
+        "art": "flame-wheel",
+        "status": "unmarked"
+      }
+    ],
+    "swords": [
+      {
+        "rank": null,
+        "art": "wrath-strike",
+        "status": "unmarked"
+      },
+      {
+        "rank": null,
+        "art": "chop",
+        "status": "unmarked"
+      }
+    ]
+  },
+  "birthday": "11/2",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "master": [
+        "battlemaster"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: Only fortunesweave.co.uk lists preferred skills (Brawling Skill); turam.dev has no skill fields for Tahonia.",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "swords-lv-1",
+    "fists-lv-2"
+  ]
+}

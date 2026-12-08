@@ -1,0 +1,1168 @@
+[
+  {
+    "id": "wild-horse",
+    "name": "Wild Horse",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/category/growth/mount/",
+      "https://fortunesweave.co.uk/wiki/mounts",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/wild-horse/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "family": "horse",
+    "statBonuses": {
+      "spd": 1,
+      "dex": 3,
+      "def": 1
+    },
+    "growthBonuses": {
+      "hp": 5,
+      "str": 0,
+      "mag": 0,
+      "spd": 5,
+      "dex": 5,
+      "def": 5,
+      "res": 5,
+      "lck": 0,
+      "cha": 0
+    },
+    "uniqueOwner": null,
+    "part3Only": false,
+    "sizeLimit": null,
+    "statBonusNote": "Values are at max friendship per turam.dev; from fortunesweave.co.uk where turam lacked them.",
+    "ridingSkill": "Linked Sprint: Cavalry Mov +1 -> +2; Linked Vigilance: Cavalry Crit Avoid +5 -> +10",
+    "preferredFood": "Vegetables & plants, Sweet",
+    "obtain": "Capture (Cai/Salvation) at Sunset Road, Oleance Plains, Daimos Plateau, Sunlit Pass",
+    "usedByClasses": null,
+    "usedByClassesNote": "Class pairings 'Not yet documented' per fortunesweave.co.uk (horse riding skills reference Cavalry units).",
+    "abilities": [
+      {
+        "name": "Paired Alertness",
+        "effect": "(Cavalry) Grants Ddg +5.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Run",
+        "effect": "(Cavalry) Grants Mov+1.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Alertness+",
+        "effect": "(Cavalry) Grants Ddg +10.",
+        "bond": 5
+      },
+      {
+        "name": "Paired Run+",
+        "effect": "(Cavalry) Grants Mov+2.",
+        "bond": 5
+      }
+    ]
+  },
+  {
+    "id": "monoceros",
+    "name": "Monoceros",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/category/growth/mount/",
+      "https://fortunesweave.co.uk/wiki/mounts",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/monoceros/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "family": "horse",
+    "statBonuses": {
+      "spd": 1,
+      "dex": 1,
+      "lck": 3
+    },
+    "growthBonuses": {
+      "hp": 5,
+      "str": 0,
+      "mag": 0,
+      "spd": 5,
+      "dex": 5,
+      "def": 0,
+      "res": 10,
+      "lck": 0,
+      "cha": 0
+    },
+    "uniqueOwner": null,
+    "part3Only": false,
+    "sizeLimit": null,
+    "statBonusNote": "Values are at max friendship per turam.dev; from fortunesweave.co.uk where turam lacked them.",
+    "ridingSkill": "Linked Miracle: Lck +3 -> +5; Linked Healing: restores a small -> moderate amount of own HP after combat",
+    "preferredFood": "Vegetables & plants, Delicacy",
+    "obtain": "Capture on World Map (rare)",
+    "usedByClasses": null,
+    "usedByClassesNote": "Class pairings 'Not yet documented' per fortunesweave.co.uk (horse riding skills reference Cavalry units).",
+    "abilities": [
+      {
+        "name": "Paired Healing",
+        "effect": "(Cavalry) After combat, restores a little HP to unit.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Miracle",
+        "effect": "(Cavalry) Grants Lck+3.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Healing+",
+        "effect": "(Cavalry) After combat, restores some HP to unit.",
+        "bond": 5
+      },
+      {
+        "name": "Paired Miracle+",
+        "effect": "(Cavalry) Grants Lck+5.",
+        "bond": 5
+      }
+    ]
+  },
+  {
+    "id": "ferghanan-horse",
+    "name": "Ferghanan Horse",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/category/growth/mount/",
+      "https://fortunesweave.co.uk/wiki/mounts",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/ferghanan-horse/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "family": "horse",
+    "statBonuses": {
+      "str": 2,
+      "dex": 1,
+      "def": 2
+    },
+    "growthBonuses": {
+      "hp": 5,
+      "str": 5,
+      "mag": 0,
+      "spd": 0,
+      "dex": 5,
+      "def": 10,
+      "res": 0,
+      "lck": 0,
+      "cha": 0
+    },
+    "uniqueOwner": null,
+    "part3Only": false,
+    "sizeLimit": null,
+    "statBonusNote": "Values are at max friendship per turam.dev; from fortunesweave.co.uk where turam lacked them.",
+    "ridingSkill": "Canto: move 1 -> 2 spaces after combat; Linked Assault: Atk +2 -> +4 when attacking with a combat art; Linked Combat Art Focus: Hit +10 -> +15 when attacking with a combat art",
+    "preferredFood": "Vegetables & plants, Spicy",
+    "obtain": "Capture on World Map (rare)",
+    "usedByClasses": null,
+    "usedByClassesNote": "Class pairings 'Not yet documented' per fortunesweave.co.uk (horse riding skills reference Cavalry units).",
+    "abilities": [
+      {
+        "name": "Canto",
+        "effect": "(Cavalry) After combat, unit can move up to 1 space.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Arts-Focus",
+        "effect": "(Flying) Grants Hit+10 when attacking with a combat art.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Fierce Arts",
+        "effect": "(Flying) Grants Atk+2 when attacking with a Combat Art.",
+        "bond": 3
+      },
+      {
+        "name": "Canto+",
+        "effect": "(Cavalry) After combat, unit can move up to 2 spaces.",
+        "bond": 5
+      },
+      {
+        "name": "Paired Arts-Focus+",
+        "effect": "(Flying) Grants Hit+15 when attacking with a combat art.",
+        "bond": 5
+      },
+      {
+        "name": "Paired Fierce Arts+",
+        "effect": "(Flying) Grants Atk+4 when attacking with a Combat Art.",
+        "bond": 5
+      }
+    ]
+  },
+  {
+    "id": "black-horse",
+    "name": "Black Horse",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/category/growth/mount/",
+      "https://fortunesweave.co.uk/wiki/mounts",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/black-horse/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "family": "horse",
+    "statBonuses": {
+      "str": 1,
+      "spd": 3,
+      "dex": 1
+    },
+    "growthBonuses": {
+      "hp": 5,
+      "str": 5,
+      "mag": 0,
+      "spd": 10,
+      "dex": 5,
+      "def": 0,
+      "res": 0,
+      "lck": 0,
+      "cha": 0
+    },
+    "uniqueOwner": null,
+    "part3Only": true,
+    "sizeLimit": null,
+    "statBonusNote": "Values are at max friendship per turam.dev; from fortunesweave.co.uk where turam lacked them.",
+    "ridingSkill": "Cavalry Mov +1 -> +2 (heart level 3->5)",
+    "preferredFood": "Vegetables & plants, Bitter",
+    "obtain": "Capture at Daimos Plateau; Part III only",
+    "usedByClasses": null,
+    "usedByClassesNote": "Class pairings 'Not yet documented' per fortunesweave.co.uk (horse riding skills reference Cavalry units)."
+  },
+  {
+    "id": "rocinan",
+    "name": "Rocinan",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/category/growth/mount/",
+      "https://fortunesweave.co.uk/wiki/mounts",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/rocinan/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "family": "horse",
+    "statBonuses": {
+      "spd": 1,
+      "dex": 3,
+      "def": 2
+    },
+    "growthBonuses": {
+      "hp": 5,
+      "str": 0,
+      "mag": 0,
+      "spd": 5,
+      "dex": 5,
+      "def": 10,
+      "res": 5,
+      "lck": 0,
+      "cha": 0
+    },
+    "uniqueOwner": "io",
+    "part3Only": false,
+    "sizeLimit": null,
+    "statBonusNote": "Values are at max friendship per turam.dev; from fortunesweave.co.uk where turam lacked them.",
+    "ridingSkill": "Linked Sprint: Cavalry Mov +1 -> +2",
+    "preferredFood": "Vegetables & plants, Sweet",
+    "obtain": "Comes with Io on recruitment",
+    "usedByClasses": null,
+    "usedByClassesNote": "Class pairings 'Not yet documented' per fortunesweave.co.uk (horse riding skills reference Cavalry units).",
+    "abilities": [
+      {
+        "name": "Paired Run",
+        "effect": "(Cavalry) Grants Mov+1.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Run+",
+        "effect": "(Cavalry) Grants Mov+2.",
+        "bond": 5
+      }
+    ]
+  },
+  {
+    "id": "wild-ornius",
+    "name": "Wild Ornius",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/category/growth/mount/",
+      "https://fortunesweave.co.uk/wiki/mounts",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/wild-ornius/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "family": "ornius",
+    "statBonuses": {
+      "spd": 2,
+      "dex": 3
+    },
+    "growthBonuses": {
+      "hp": 0,
+      "str": 0,
+      "mag": 0,
+      "spd": 10,
+      "dex": 15,
+      "def": 0,
+      "res": 0,
+      "lck": 0,
+      "cha": 0
+    },
+    "uniqueOwner": null,
+    "part3Only": false,
+    "sizeLimit": null,
+    "statBonusNote": "Values are at max friendship per turam.dev; from fortunesweave.co.uk where turam lacked them.",
+    "ridingSkill": "On favorable terrain: Avo +10, Def +3",
+    "preferredFood": "Fish, Sweet",
+    "obtain": "Capture (Cai/Salvation) at Paro Forest, Mount Uranus, Peony Crossroads, Elissa Pass",
+    "usedByClasses": [
+      "Ornius Rider"
+    ],
+    "usedByClassesNote": "fortunesweave.co.uk: 'an Ornius only pairs with an Ornius Rider'. Whether Armored Ornius Rider/Caladrius use Ornius not stated.",
+    "abilities": [
+      {
+        "name": "Paired Run",
+        "effect": "(Cavalry) Grants Mov+1.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Stealth",
+        "effect": "(Cavalry) If unit is on favorable terrain, grants Avo+10.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Run+",
+        "effect": "(Cavalry) Grants Mov+2.",
+        "bond": 5
+      },
+      {
+        "name": "Paired Stealth+",
+        "effect": "(Cavalry) If unit is on favorable terrain, grants Avo +10, Shld +3 during Combat.",
+        "bond": 5
+      }
+    ]
+  },
+  {
+    "id": "white-ornius",
+    "name": "White Ornius",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/category/growth/mount/",
+      "https://fortunesweave.co.uk/wiki/mounts",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/white-ornius/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "family": "ornius",
+    "statBonuses": {
+      "spd": 1,
+      "dex": 1,
+      "res": 3
+    },
+    "growthBonuses": {
+      "hp": 0,
+      "str": 0,
+      "mag": 0,
+      "spd": 5,
+      "dex": 5,
+      "def": 0,
+      "res": 15,
+      "lck": 0,
+      "cha": 0
+    },
+    "uniqueOwner": null,
+    "part3Only": false,
+    "sizeLimit": null,
+    "statBonusNote": "Values are at max friendship per turam.dev; from fortunesweave.co.uk where turam lacked them.",
+    "ridingSkill": "Cures poison at start of turn; restores HP after combat",
+    "preferredFood": "Fish, Sweet",
+    "obtain": "Capture (rare); Paro Forest (provisional), Castalia gathering site",
+    "usedByClasses": [
+      "Ornius Rider"
+    ],
+    "usedByClassesNote": "fortunesweave.co.uk: 'an Ornius only pairs with an Ornius Rider'. Whether Armored Ornius Rider/Caladrius use Ornius not stated.",
+    "abilities": [
+      {
+        "name": "Paired Healing",
+        "effect": "(Cavalry) After combat, restores a little HP to unit.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Purify",
+        "effect": "(Cavalry) At start of unit's phase, removes Poison from unit. Trigger % = 50.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Healing+",
+        "effect": "(Cavalry) After combat, restores some HP to unit.",
+        "bond": 5
+      },
+      {
+        "name": "Paired Purify+",
+        "effect": "(Cavalry) At start of unit's phase, removes Poison from unit. Trigger % = 100.",
+        "bond": 5
+      }
+    ]
+  },
+  {
+    "id": "meganius",
+    "name": "Meganius",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/category/growth/mount/",
+      "https://fortunesweave.co.uk/wiki/mounts",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/meganius/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "family": "ornius",
+    "statBonuses": {
+      "str": 1,
+      "dex": 1,
+      "def": 3
+    },
+    "growthBonuses": {
+      "hp": 0,
+      "str": 5,
+      "mag": 0,
+      "spd": 0,
+      "dex": 5,
+      "def": 15,
+      "res": 0,
+      "lck": 0,
+      "cha": 0
+    },
+    "uniqueOwner": null,
+    "part3Only": false,
+    "sizeLimit": null,
+    "statBonusNote": "Values are at max friendship per turam.dev; from fortunesweave.co.uk where turam lacked them.",
+    "ridingSkill": "Mov +2; 'build +4' (may vary)",
+    "preferredFood": "Fish, Spicy (conflict: Sweet)",
+    "obtain": "Capture at Axion Valley, Sparrow Crossroads, Mount Uranus; Part I south of Dagsion",
+    "usedByClasses": [
+      "Ornius Rider"
+    ],
+    "usedByClassesNote": "fortunesweave.co.uk: 'an Ornius only pairs with an Ornius Rider'. Whether Armored Ornius Rider/Caladrius use Ornius not stated.",
+    "abilities": [
+      {
+        "name": "Paired Bulk",
+        "effect": "(Cavalry) Grants Bld+2.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Run",
+        "effect": "(Cavalry) Grants Mov+1.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Bulk+",
+        "effect": "(Cavalry) Grants Bld+4",
+        "bond": 5
+      },
+      {
+        "name": "Paired Run+",
+        "effect": "(Cavalry) Grants Mov+2.",
+        "bond": 5
+      }
+    ]
+  },
+  {
+    "id": "red-meganius",
+    "name": "Red Meganius",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/category/growth/mount/",
+      "https://fortunesweave.co.uk/wiki/mounts",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/red-meganius/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "family": "ornius",
+    "statBonuses": {
+      "str": 3,
+      "dex": 1,
+      "def": 1
+    },
+    "growthBonuses": {
+      "hp": 0,
+      "str": 15,
+      "mag": 0,
+      "spd": 0,
+      "dex": 5,
+      "def": 5,
+      "res": 0,
+      "lck": 0,
+      "cha": 0
+    },
+    "uniqueOwner": null,
+    "part3Only": false,
+    "sizeLimit": null,
+    "statBonusNote": "Values are at max friendship per turam.dev; from fortunesweave.co.uk where turam lacked them.",
+    "ridingSkill": "Linked Protection: critical damage taken reduced to 70% -> 50%; Mov +2 (turam.dev)",
+    "preferredFood": "Fish, Spicy",
+    "obtain": "Capture (rare)",
+    "usedByClasses": [
+      "Ornius Rider"
+    ],
+    "usedByClassesNote": "fortunesweave.co.uk: 'an Ornius only pairs with an Ornius Rider'. Whether Armored Ornius Rider/Caladrius use Ornius not stated.",
+    "abilities": [
+      {
+        "name": "Paired Protection",
+        "effect": "(Cavalry) Reduces damage to 70% when attacked with a critical.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Run",
+        "effect": "(Cavalry) Grants Mov+1.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Protection+",
+        "effect": "(Cavalry) Reduces damage to 50% when attacked with a critical.",
+        "bond": 5
+      },
+      {
+        "name": "Paired Run+",
+        "effect": "(Cavalry) Grants Mov+2.",
+        "bond": 5
+      }
+    ]
+  },
+  {
+    "id": "magonius",
+    "name": "Magonius",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/category/growth/mount/",
+      "https://fortunesweave.co.uk/wiki/mounts",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/magonius/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "family": "ornius",
+    "statBonuses": {
+      "mag": 3,
+      "dex": 2
+    },
+    "growthBonuses": {
+      "hp": 0,
+      "str": 0,
+      "mag": 15,
+      "spd": 0,
+      "dex": 10,
+      "def": 0,
+      "res": 0,
+      "lck": 0,
+      "cha": 0
+    },
+    "uniqueOwner": null,
+    "part3Only": false,
+    "sizeLimit": null,
+    "statBonusNote": "Values are at max friendship per turam.dev; from fortunesweave.co.uk where turam lacked them.",
+    "ridingSkill": "Mov +2; reportedly magic Hit bonus",
+    "preferredFood": "Fish, Bitter",
+    "obtain": "Capture at Head-Hunter Rock (Ogma), Tarvos Plains",
+    "usedByClasses": [
+      "Ornius Rider"
+    ],
+    "usedByClassesNote": "fortunesweave.co.uk: 'an Ornius only pairs with an Ornius Rider'. Whether Armored Ornius Rider/Caladrius use Ornius not stated.",
+    "abilities": [
+      {
+        "name": "Paired Magic-Focus",
+        "effect": "(Cavalry) When equipped with magic, grants Hit+10.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Run",
+        "effect": "(Cavalry) Grants Mov+1.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Magic-Focus+",
+        "effect": "(Cavalry) When equipped with magic, grants Hit+15.",
+        "bond": 5
+      },
+      {
+        "name": "Paired Run+",
+        "effect": "(Cavalry) Grants Mov+2.",
+        "bond": 5
+      }
+    ]
+  },
+  {
+    "id": "black-magonius",
+    "name": "Black Magonius",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/category/growth/mount/",
+      "https://fortunesweave.co.uk/wiki/mounts",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/black-magonius/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "family": "ornius",
+    "statBonuses": {
+      "mag": 2,
+      "spd": 2,
+      "dex": 1
+    },
+    "growthBonuses": {
+      "hp": 0,
+      "str": 0,
+      "mag": 10,
+      "spd": 10,
+      "dex": 5,
+      "def": 0,
+      "res": 0,
+      "lck": 0,
+      "cha": 0
+    },
+    "uniqueOwner": null,
+    "part3Only": false,
+    "sizeLimit": null,
+    "statBonusNote": "Values are at max friendship per turam.dev; from fortunesweave.co.uk where turam lacked them.",
+    "ridingSkill": "Canto: move 1 -> 2 spaces after combat; Crit +5 -> +10 when magic is equipped",
+    "preferredFood": "Fish, Bitter",
+    "obtain": "Capture (rare)",
+    "usedByClasses": [
+      "Ornius Rider"
+    ],
+    "usedByClassesNote": "fortunesweave.co.uk: 'an Ornius only pairs with an Ornius Rider'. Whether Armored Ornius Rider/Caladrius use Ornius not stated.",
+    "abilities": [
+      {
+        "name": "Canto",
+        "effect": "(Cavalry) After combat, unit can move up to 1 space.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Magic-Sight",
+        "effect": "(Cavalry) When equipped with magic, grants Crit+5.",
+        "bond": 3
+      },
+      {
+        "name": "Canto+",
+        "effect": "(Cavalry) After combat, unit can move up to 2 spaces.",
+        "bond": 5
+      },
+      {
+        "name": "Paired Magic-Sight+",
+        "effect": "(Cavalry) When equipped with magic, grants Crit+10.",
+        "bond": 5
+      }
+    ]
+  },
+  {
+    "id": "pegasus",
+    "name": "Pegasus",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/category/growth/mount/",
+      "https://fortunesweave.co.uk/wiki/mounts",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/pegasus/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "family": "pegasus",
+    "statBonuses": {
+      "spd": 3,
+      "res": 2
+    },
+    "growthBonuses": {
+      "hp": 0,
+      "str": 0,
+      "mag": 0,
+      "spd": 15,
+      "dex": 0,
+      "def": 0,
+      "res": 10,
+      "lck": 0,
+      "cha": 0
+    },
+    "uniqueOwner": null,
+    "part3Only": false,
+    "sizeLimit": null,
+    "statBonusNote": "Values are at max friendship per turam.dev; from fortunesweave.co.uk where turam lacked them.",
+    "ridingSkill": "Atk +5 vs foes with magic equipped; Mov +2 also reported",
+    "preferredFood": "Vegetables & plants, Sweet",
+    "obtain": "Capture at Pegasus Rock, Giant Bird's Neck (Castalia), Blackwing Valley (Idyia)",
+    "usedByClasses": [
+      "Wing Soldier"
+    ],
+    "usedByClassesNote": "FEWiki Wing Soldier page says the class rides a pegasus; other flying classes undocumented.",
+    "abilities": [
+      {
+        "name": "Paired Mage-Kill",
+        "effect": "(Flying) If foe uses magic, grants Atk+3 during combat.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Streak",
+        "effect": "(Flying) Grants Mov+1.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Mage-Kill+",
+        "effect": "(Flying) If foe uses magic, grants Atk+5 during combat.",
+        "bond": 5
+      },
+      {
+        "name": "Paired Streak+",
+        "effect": "(Flying) Grants Mov+2.",
+        "bond": 5
+      }
+    ]
+  },
+  {
+    "id": "dark-pegasus",
+    "name": "Dark Pegasus",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/category/growth/mount/",
+      "https://fortunesweave.co.uk/wiki/mounts",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/dark-pegasus/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "family": "pegasus",
+    "statBonuses": {
+      "mag": 3,
+      "spd": 2
+    },
+    "growthBonuses": {
+      "hp": 0,
+      "str": 0,
+      "mag": 15,
+      "spd": 10,
+      "dex": 0,
+      "def": 0,
+      "res": 0,
+      "lck": 0,
+      "cha": 0
+    },
+    "uniqueOwner": null,
+    "part3Only": false,
+    "sizeLimit": null,
+    "statBonusNote": "Values are at max friendship per turam.dev; from fortunesweave.co.uk where turam lacked them.",
+    "ridingSkill": "Mov +1 -> +2; chance equal to Magic to gain Avo +10 -> +20 in combat",
+    "preferredFood": "Vegetables & plants, Spicy",
+    "obtain": "Capture (rare)",
+    "usedByClasses": [
+      "Wing Soldier"
+    ],
+    "usedByClassesNote": "FEWiki Wing Soldier page says the class rides a pegasus; other flying classes undocumented.",
+    "abilities": [
+      {
+        "name": "Paired Magic Speed",
+        "effect": "(Flying) When in combat, grants Avo+10. Trigger % = Mag.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Streak",
+        "effect": "(Flying) Grants Mov+1.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Magic Speed+",
+        "effect": "(Flying) When in combat, grants Avo+20. Trigger % = Mag.",
+        "bond": 5
+      },
+      {
+        "name": "Paired Streak+",
+        "effect": "(Flying) Grants Mov+2.",
+        "bond": 5
+      }
+    ]
+  },
+  {
+    "id": "falicorn",
+    "name": "Falicorn",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/category/growth/mount/",
+      "https://fortunesweave.co.uk/wiki/mounts",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/falicorn/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "family": "pegasus",
+    "statBonuses": {
+      "str": 1,
+      "spd": 3,
+      "dex": 1
+    },
+    "growthBonuses": {
+      "hp": 0,
+      "str": 5,
+      "mag": 0,
+      "spd": 15,
+      "dex": 5,
+      "def": 0,
+      "res": 0,
+      "lck": 0,
+      "cha": 0
+    },
+    "uniqueOwner": null,
+    "part3Only": false,
+    "sizeLimit": null,
+    "statBonusNote": "Values are at max friendship per turam.dev; from fortunesweave.co.uk where turam lacked them.",
+    "ridingSkill": "Mov +1 -> +2; Avo +10 -> +15 vs bow users; Canto: move 1 -> 2 spaces after combat",
+    "preferredFood": "Vegetables & plants, Delicacy",
+    "obtain": "Capture (rare)",
+    "usedByClasses": [
+      "Wing Soldier"
+    ],
+    "usedByClassesNote": "FEWiki Wing Soldier page says the class rides a pegasus; other flying classes undocumented.",
+    "abilities": [
+      {
+        "name": "Canto",
+        "effect": "(Cavalry) After combat, unit can move up to 1 space.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Streak",
+        "effect": "(Flying) Grants Mov+1.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Tempest",
+        "effect": "(Flying) If foe uses a bow, grants Avo+10 during combat.",
+        "bond": 3
+      },
+      {
+        "name": "Canto+",
+        "effect": "(Cavalry) After combat, unit can move up to 2 spaces.",
+        "bond": 5
+      },
+      {
+        "name": "Paired Streak+",
+        "effect": "(Flying) Grants Mov+2.",
+        "bond": 5
+      },
+      {
+        "name": "Paired Tempest+",
+        "effect": "(Flying) If foe uses a bow, grants Avo+15 during combat.",
+        "bond": 5
+      }
+    ]
+  },
+  {
+    "id": "red-falicorn",
+    "name": "Red Falicorn",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/category/growth/mount/",
+      "https://fortunesweave.co.uk/wiki/mounts",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/red-falicorn/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "family": "pegasus",
+    "statBonuses": {
+      "str": 2,
+      "spd": 2,
+      "dex": 1
+    },
+    "growthBonuses": {
+      "hp": 0,
+      "str": 10,
+      "mag": 0,
+      "spd": 10,
+      "dex": 5,
+      "def": 0,
+      "res": 0,
+      "lck": 0,
+      "cha": 0
+    },
+    "uniqueOwner": null,
+    "part3Only": true,
+    "sizeLimit": null,
+    "statBonusNote": "Values are at max friendship per turam.dev; from fortunesweave.co.uk where turam lacked them.",
+    "ridingSkill": "Linked Flight: Mov +1 -> +2; Linked Tempest: Atk +2 -> +4 on follow-up attacks",
+    "preferredFood": "Vegetables & plants, Spicy",
+    "obtain": "Capture; Part III only",
+    "usedByClasses": [
+      "Wing Soldier"
+    ],
+    "usedByClassesNote": "FEWiki Wing Soldier page says the class rides a pegasus; other flying classes undocumented."
+  },
+  {
+    "id": "bucephalus",
+    "name": "Bucephalus",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/category/growth/mount/",
+      "https://fortunesweave.co.uk/wiki/mounts",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/bucephalus/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "family": "pegasus",
+    "statBonuses": {
+      "str": 1,
+      "spd": 3,
+      "res": 2
+    },
+    "growthBonuses": {
+      "hp": 0,
+      "str": 5,
+      "mag": 0,
+      "spd": 15,
+      "dex": 0,
+      "def": 0,
+      "res": 10,
+      "lck": 0,
+      "cha": 0
+    },
+    "uniqueOwner": "alexandra",
+    "part3Only": false,
+    "sizeLimit": null,
+    "statBonusNote": "Values are at max friendship per turam.dev; from fortunesweave.co.uk where turam lacked them.",
+    "ridingSkill": "Mov +1 -> +2",
+    "preferredFood": "Vegetables & plants, Sweet",
+    "obtain": "Comes with Alexandra on recruitment",
+    "usedByClasses": [
+      "Wing Soldier"
+    ],
+    "usedByClassesNote": "FEWiki Wing Soldier page says the class rides a pegasus; other flying classes undocumented.",
+    "abilities": [
+      {
+        "name": "Paired Streak",
+        "effect": "(Flying) Grants Mov+1.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Streak+",
+        "effect": "(Flying) Grants Mov+2.",
+        "bond": 5
+      }
+    ]
+  },
+  {
+    "id": "wild-bau",
+    "name": "Wild Bau",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/category/growth/mount/",
+      "https://fortunesweave.co.uk/wiki/mounts",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/wild-bau/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "family": "bau",
+    "statBonuses": {
+      "str": 2,
+      "spd": 1,
+      "dex": 2
+    },
+    "growthBonuses": {
+      "hp": 0,
+      "str": 10,
+      "mag": 0,
+      "spd": 5,
+      "dex": 10,
+      "def": 0,
+      "res": 0,
+      "lck": 0,
+      "cha": 0
+    },
+    "uniqueOwner": null,
+    "part3Only": false,
+    "sizeLimit": null,
+    "statBonusNote": "Values are at max friendship per turam.dev; from fortunesweave.co.uk where turam lacked them.",
+    "ridingSkill": "Mov +2; Atk +4 when attacking with a combat art",
+    "preferredFood": "Meat, Sweet",
+    "obtain": "Capture; Part I east of Dagsion (3 turns from Urka Station)",
+    "usedByClasses": null,
+    "usedByClassesNote": "Class pairings 'Not yet documented' per fortunesweave.co.uk (horse riding skills reference Cavalry units).",
+    "abilities": [
+      {
+        "name": "Paired Fierce Arts",
+        "effect": "(Flying) Grants Atk+2 when attacking with a Combat Art.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Streak",
+        "effect": "(Flying) Grants Mov+1.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Fierce Arts+",
+        "effect": "(Flying) Grants Atk+4 when attacking with a Combat Art.",
+        "bond": 5
+      },
+      {
+        "name": "Paired Streak+",
+        "effect": "(Flying) Grants Mov+2.",
+        "bond": 5
+      }
+    ]
+  },
+  {
+    "id": "red-bau",
+    "name": "Red Bau",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/category/growth/mount/",
+      "https://fortunesweave.co.uk/wiki/mounts",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/red-bau/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "family": "bau",
+    "statBonuses": {
+      "str": 3,
+      "dex": 2
+    },
+    "growthBonuses": {
+      "hp": 0,
+      "str": 15,
+      "mag": 0,
+      "spd": 0,
+      "dex": 10,
+      "def": 0,
+      "res": 0,
+      "lck": 0,
+      "cha": 0
+    },
+    "uniqueOwner": null,
+    "part3Only": true,
+    "sizeLimit": null,
+    "statBonusNote": "Values are at max friendship per turam.dev; from fortunesweave.co.uk where turam lacked them.",
+    "ridingSkill": "Hit +10 -> +15 when attacking with a combat art; Mov +1 -> +2",
+    "preferredFood": "Meat, Spicy",
+    "obtain": "Capture; Part III only",
+    "usedByClasses": null,
+    "usedByClassesNote": "Class pairings 'Not yet documented' per fortunesweave.co.uk (horse riding skills reference Cavalry units).",
+    "abilities": [
+      {
+        "name": "Paired Arts-Focus",
+        "effect": "(Flying) Grants Hit+10 when attacking with a combat art.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Streak",
+        "effect": "(Flying) Grants Mov+1.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Arts-Focus+",
+        "effect": "(Flying) Grants Hit+15 when attacking with a combat art.",
+        "bond": 5
+      },
+      {
+        "name": "Paired Streak+",
+        "effect": "(Flying) Grants Mov+2.",
+        "bond": 5
+      }
+    ]
+  },
+  {
+    "id": "black-bau",
+    "name": "Black Bau",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/category/growth/mount/",
+      "https://fortunesweave.co.uk/wiki/mounts",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/black-bau/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "family": "bau",
+    "statBonuses": {
+      "str": 2,
+      "spd": 3
+    },
+    "growthBonuses": {
+      "hp": 0,
+      "str": 10,
+      "mag": 0,
+      "spd": 15,
+      "dex": 0,
+      "def": 0,
+      "res": 0,
+      "lck": 0,
+      "cha": 0
+    },
+    "uniqueOwner": null,
+    "part3Only": true,
+    "sizeLimit": null,
+    "statBonusNote": "Values are at max friendship per turam.dev; from fortunesweave.co.uk where turam lacked them.",
+    "ridingSkill": "Damage from a weakness hit reduced to 70% -> 50%",
+    "preferredFood": "Meat, Bitter",
+    "obtain": "Capture; Part III only",
+    "usedByClasses": null,
+    "usedByClassesNote": "Class pairings 'Not yet documented' per fortunesweave.co.uk (horse riding skills reference Cavalry units).",
+    "abilities": [
+      {
+        "name": "Canto",
+        "effect": "(Cavalry) After combat, unit can move up to 1 space.",
+        "bond": 3
+      },
+      {
+        "name": "Paired Resilience",
+        "effect": "(Flying) If foe is effective against unit, reduces damage to 70% when attacked.",
+        "bond": 3
+      },
+      {
+        "name": "Canto+",
+        "effect": "(Cavalry) After combat, unit can move up to 2 spaces.",
+        "bond": 5
+      },
+      {
+        "name": "Paired Resilience+",
+        "effect": "(Flying) If foe is effective against unit, unit takes half damage when attacked.",
+        "bond": 5
+      }
+    ]
+  },
+  {
+    "id": "salamis-war-elephant",
+    "name": "Salamis War Elephant",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/category/growth/mount/",
+      "https://fortunesweave.co.uk/wiki/mounts",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/elephant/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "family": "elephant",
+    "statBonuses": {
+      "str": 5,
+      "dex": 5,
+      "def": 5,
+      "lck": 5
+    },
+    "growthBonuses": {
+      "hp": 5,
+      "str": 5,
+      "mag": 0,
+      "spd": 0,
+      "dex": 5,
+      "def": 5,
+      "res": 0,
+      "lck": 5,
+      "cha": 0
+    },
+    "uniqueOwner": null,
+    "part3Only": false,
+    "sizeLimit": null,
+    "statBonusNote": "Values are at max friendship per turam.dev; from fortunesweave.co.uk where turam lacked them.",
+    "ridingSkill": "Mov +1 -> +2",
+    "preferredFood": "Vegetables & plants, Delicacy",
+    "obtain": "Sub-quest reward (fortunesweave.co.uk); turam.dev lists capture location 'still to verify'",
+    "usedByClasses": [
+      "Elephant Rider"
+    ],
+    "growthNote": "fortunesweave.co.uk says '10% growth'; turam.dev table shows +5 each to HP/Str/Dex/Def/Lck."
+  },
+  {
+    "id": "ornius-generic",
+    "name": "Ornius",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/ornius/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "turam.dev lists a generic 'Ornius' entry (captured by Cai, Paro Forest provisional) with no mechanics; possibly duplicate of Wild Ornius.",
+    "family": "ornius",
+    "statBonuses": null,
+    "growthBonuses": null,
+    "uniqueOwner": null,
+    "part3Only": null,
+    "sizeLimit": null
+  }
+]

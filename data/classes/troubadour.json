@@ -1,0 +1,115 @@
+{
+  "id": "troubadour",
+  "name": "Troubadour",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-troubadour/",
+    "https://fortunesweave.co.uk/classes/troubadour"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "note": null,
+  "tier": "advanced",
+  "group": "purple",
+  "unitTypes": [
+    "cavalry"
+  ],
+  "weaponSkills": {
+    "blackMagic": 2,
+    "whiteMagic": 2
+  },
+  "otherSkills": {
+    "riding": 2
+  },
+  "abilities": [
+    {
+      "name": "Mount/Dismount",
+      "effect": "Allows use of Mount and Dismount commands."
+    },
+    {
+      "name": "Magic Heal +5",
+      "effect": "When healing an ally with magic, restores +5 HP."
+    },
+    {
+      "name": "Magic Hit +3",
+      "effect": "When equipped with magic, grants Hit+3."
+    }
+  ],
+  "mastery": {
+    "name": "Song of Courage",
+    "effect": "Grants Dex/Spd +2 to allies in range until unit's next phase.",
+    "requires": null,
+    "note": null
+  },
+  "growthModifiers": {
+    "hp": 10,
+    "str": 0,
+    "mag": 15,
+    "spd": 0,
+    "dex": 5,
+    "def": 5,
+    "res": 15,
+    "lck": 15,
+    "cha": 10
+  },
+  "statModifiers": {
+    "hp": 0,
+    "str": 0,
+    "mag": 1,
+    "spd": 1,
+    "dex": 1,
+    "def": 1,
+    "res": 2,
+    "lck": 0,
+    "cha": 3
+  },
+  "movementModifier": 2,
+  "exam": {
+    "license": "advanced",
+    "renown": 8,
+    "recommendedLevel": 35,
+    "skillReqs": {
+      "allOf": {
+        "riding": "D"
+      },
+      "anyOf": {
+        "blackMagic": "B",
+        "whiteMagic": "B"
+      }
+    },
+    "note": "turam.dev 'Riding D, Black Magic White magic B'; co.uk lists both B (unclear if both or either)."
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": "Goliath cannot take this class: his personal ability 'Heavyweight Class' says 'Unit cannot change to cavalry or flying.'"
+  },
+  "unlock": {
+    "routes": [
+      "cai",
+      "leda"
+    ],
+    "quests": [
+      "mentor-bertrand",
+      "elegant-drink-recipes"
+    ],
+    "note": "Cai: Bertrand's mentoring; Leda: a quest (name undocumented)."
+  },
+  "canMount": true,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": {
+    "spd": {
+      "serenesforest": 0,
+      "keengamer": 5
+    },
+    "dex": {
+      "serenesforest": 5,
+      "keengamer": 0
+    }
+  }
+}

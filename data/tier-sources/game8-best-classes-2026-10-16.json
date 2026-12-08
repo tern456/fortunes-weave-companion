@@ -1,0 +1,586 @@
+{
+  "id": "game8-best-classes-2026-10-16",
+  "site": "Game8",
+  "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+  "date": "2026-10-16",
+  "kind": "class",
+  "focus": "overall",
+  "weight": 1,
+  "enabled": true,
+  "difficulty": null,
+  "phase": null,
+  "gameVersion": "1.0.1",
+  "notes": "Updated 2026-10-16; now includes Master and Divine picks for 63 characters. classes = Advanced+Master+Divine picks; full path in text. Supersedes game8-best-classes-2026-10-06 (now disabled).",
+  "entries": [],
+  "bestClassVotes": [
+    {
+      "character": "cai",
+      "classes": [
+        "bardinger",
+        "caladrius",
+        "orichalda",
+        "high-savant",
+        "the-cavalier"
+      ],
+      "text": "Beginner: Ornius Rider; Specialty: Light Cavalry; Advanced: Bardinger / Caladrius; Master: Orichalda / High Savant; Divine: The Cavalier"
+    },
+    {
+      "character": "dietrich",
+      "classes": [
+        "shido",
+        "swordmaster",
+        "the-blade"
+      ],
+      "text": "Beginner: Gladiator; Specialty: Myrmidon; Advanced: Shido; Master: Swordmaster; Divine: The Blade"
+    },
+    {
+      "character": "theodora",
+      "classes": [
+        "guardian",
+        "sentinel",
+        "the-trident"
+      ],
+      "text": "Beginner: Gladiator; Specialty: Armored Ornius Rider; Advanced: Guardian; Master: Sentinel; Divine: The Trident"
+    },
+    {
+      "character": "leda",
+      "classes": [
+        "dancer",
+        "ranger",
+        "shadow-seeker",
+        "the-apsara"
+      ],
+      "text": "Beginner: Hunter; Specialty: Archer; Advanced: Dancer / Ranger; Master: Shadow Seeker; Divine: The Apsara"
+    },
+    {
+      "character": "tialla",
+      "classes": [
+        "troubadour",
+        "valkyrium"
+      ],
+      "text": "Beginner: Diviner; Specialty: Priest; Advanced: Troubadour; Master: Valkyrium"
+    },
+    {
+      "character": "fabio",
+      "classes": [
+        "ovate",
+        "druid",
+        "the-avatar"
+      ],
+      "text": "Beginner: Diviner; Specialty: Shaman; Advanced: Ovate; Master: Druid; Divine: The Avatar"
+    },
+    {
+      "character": "bonaventure",
+      "classes": [
+        "ovate",
+        "troubadour",
+        "druid",
+        "valkyrium"
+      ],
+      "text": "Beginner: Diviner; Specialty: Shaman; Advanced: Ovate / Troubadour; Master: Druid / Valkyrium"
+    },
+    {
+      "character": "buccar",
+      "classes": [
+        "bardinger",
+        "bau-lord",
+        "the-cavalier"
+      ],
+      "text": "Beginner: Gladiator; Specialty: Light Cavalry; Advanced: Bardinger; Master: Bau Lord; Divine: The Cavalier"
+    },
+    {
+      "character": "peter",
+      "classes": [
+        "sniper",
+        "forest-knight",
+        "bow-adept",
+        "bow-knight",
+        "the-calamity"
+      ],
+      "text": "Beginner: Hunter; Specialty: Archer; Advanced: Sniper / Forest Knight; Master: Bow Adept / Bow Knight; Divine: The Calamity"
+    },
+    {
+      "character": "esmeralda",
+      "classes": [
+        "bardinger",
+        "cataphract",
+        "bau-lord"
+      ],
+      "text": "Beginner: Gladiator; Specialty: Armored Ornius Rider; Advanced: Bardinger / Cataphract; Master: Bau Lord"
+    },
+    {
+      "character": "tobias",
+      "classes": [
+        "cataphract",
+        "great-knight",
+        "the-cavalier"
+      ],
+      "text": "Beginner: Gladiator; Specialty: Armored Ornius Rider; Advanced: Cataphract; Master: Great Knight; Divine: The Cavalier"
+    },
+    {
+      "character": "sirocco",
+      "classes": [
+        "troubadour",
+        "caladrius",
+        "high-savant",
+        "valkyrium"
+      ],
+      "text": "Beginner: Diviner; Specialty: Shaman; Advanced: Troubadour / Caladrius; Master: High Savant / Valkyrium"
+    },
+    {
+      "character": "ultand",
+      "classes": [
+        "guardian",
+        "sentinel"
+      ],
+      "text": "Beginner: Diviner; Specialty: Priest; Advanced: Guardian; Master: Sentinel"
+    },
+    {
+      "character": "mikaela",
+      "classes": [
+        "warrior",
+        "dragoon",
+        "bau-lord"
+      ],
+      "text": "Beginner: Gladiator; Specialty: Armored Ornius Rider; Advanced: Warrior / Dragoon; Master: Bau Lord"
+    },
+    {
+      "character": "lysander",
+      "classes": [
+        "dragoon",
+        "bardinger",
+        "bau-lord",
+        "orichalda"
+      ],
+      "text": "Beginner: Gladiator; Specialty: Armored Ornius Rider; Advanced: Dragoon / Bardinger; Master: Bau Lord / Orichalda"
+    },
+    {
+      "character": "lilian",
+      "classes": [
+        "sniper",
+        "bow-adept",
+        "the-calamity"
+      ],
+      "text": "Beginner: Hunter; Specialty: Archer; Advanced: Sniper; Master: Bow Adept; Divine: The Calamity"
+    },
+    {
+      "character": "mu",
+      "classes": [
+        "warrior",
+        "battlemaster",
+        "war-monk",
+        "the-eternal"
+      ],
+      "text": "Beginner: Gladiator; Specialty: Brigand; Advanced: Warrior; Master: Battlemaster / War Monk; Divine: The Eternal"
+    },
+    {
+      "character": "olympia",
+      "classes": [
+        "ovate",
+        "wiseman",
+        "the-avatar"
+      ],
+      "text": "Beginner: Diviner; Specialty: Shaman; Advanced: Ovate; Master: Wiseman; Divine: The Avatar"
+    },
+    {
+      "character": "nathan",
+      "classes": [
+        "bardinger",
+        "great-knight",
+        "the-cavalier"
+      ],
+      "text": "Advanced: Bardinger; Master: Great Knight; Divine: The Cavalier"
+    },
+    {
+      "character": "creek",
+      "classes": [
+        "bardinger",
+        "orichalda",
+        "the-cavalier"
+      ],
+      "text": "Advanced: Bardinger; Master: Orichalda; Divine: The Cavalier"
+    },
+    {
+      "character": "eshmel",
+      "classes": [
+        "guardian",
+        "sentinel",
+        "the-trident"
+      ],
+      "text": "Advanced: Guardian; Master: Sentinel; Divine: The Trident"
+    },
+    {
+      "character": "hong-hua",
+      "classes": [
+        "ovate",
+        "druid",
+        "the-avatar"
+      ],
+      "text": "Advanced: Ovate; Master: Druid; Divine: The Avatar"
+    },
+    {
+      "character": "troy",
+      "classes": [
+        "war-monk",
+        "the-godhand"
+      ],
+      "text": "Master: War Monk; Divine: The Godhand"
+    },
+    {
+      "character": "centurio",
+      "classes": [
+        "dreadnought",
+        "castle-knight"
+      ],
+      "text": "Advanced: Dreadnought; Master: Castle Knight"
+    },
+    {
+      "character": "bertrand",
+      "classes": [
+        "warrior",
+        "battlemaster",
+        "the-eternal"
+      ],
+      "text": "Advanced: Warrior; Master: Battlemaster; Divine: The Eternal"
+    },
+    {
+      "character": "talimun",
+      "classes": [
+        "ovate",
+        "druid",
+        "the-avatar"
+      ],
+      "text": "Advanced: Ovate; Master: Druid; Divine: The Avatar"
+    },
+    {
+      "character": "orchel",
+      "classes": [
+        "bishop",
+        "wiseman",
+        "the-avatar"
+      ],
+      "text": "Advanced: Bishop; Master: Wiseman; Divine: The Avatar"
+    },
+    {
+      "character": "anatolia",
+      "classes": [
+        "ovate",
+        "druid",
+        "the-avatar"
+      ],
+      "text": "Advanced: Ovate; Master: Druid; Divine: The Avatar"
+    },
+    {
+      "character": "gaitz",
+      "classes": [
+        "bardinger",
+        "orichalda",
+        "the-cavalier"
+      ],
+      "text": "Advanced: Bardinger; Master: Orichalda; Divine: The Cavalier"
+    },
+    {
+      "character": "ursula",
+      "classes": [
+        "sniper",
+        "shadow-seeker",
+        "the-apsara"
+      ],
+      "text": "Beginner: Hunter; Specialty: Archer; Advanced: Sniper; Master: Shadow Seeker; Divine: The Apsara"
+    },
+    {
+      "character": "diego",
+      "classes": [
+        "shido",
+        "swordmaster",
+        "the-blade"
+      ],
+      "text": "Beginner: Gladiator; Specialty: Myrmidon; Advanced: Shido; Master: Swordmaster; Divine: The Blade"
+    },
+    {
+      "character": "sha-lan",
+      "classes": [
+        "bishop",
+        "sentinel",
+        "the-godhand"
+      ],
+      "text": "Beginner: Diviner; Specialty: Priest; Advanced: Bishop; Master: Sentinel; Divine: The Godhand"
+    },
+    {
+      "character": "dante",
+      "classes": [
+        "ovate",
+        "druid",
+        "the-avatar"
+      ],
+      "text": "Beginner: Diviner; Specialty: Shaman; Advanced: Ovate; Master: Druid; Divine: The Avatar"
+    },
+    {
+      "character": "simon",
+      "classes": [
+        "warrior",
+        "battlemaster",
+        "the-eternal"
+      ],
+      "text": "Beginner: Gladiator; Specialty: Brigand; Advanced: Warrior; Master: Battlemaster; Divine: The Eternal"
+    },
+    {
+      "character": "ninae",
+      "classes": [
+        "bishop",
+        "sentinel",
+        "the-trident"
+      ],
+      "text": "Beginner: Diviner; Specialty: Priest; Advanced: Bishop; Master: Sentinel; Divine: The Trident"
+    },
+    {
+      "character": "nezha",
+      "classes": [
+        "warrior",
+        "battlemaster",
+        "the-eternal"
+      ],
+      "text": "Beginner: Gladiator; Specialty: Brigand; Advanced: Warrior; Master: Battlemaster; Divine: The Eternal"
+    },
+    {
+      "character": "guzran",
+      "classes": [
+        "shido",
+        "warrior",
+        "swordmaster",
+        "battlemaster",
+        "the-blade"
+      ],
+      "text": "Beginner: Gladiator; Specialty: Myrmidon; Advanced: Shido / Warrior; Master: Swordmaster / Battlemaster; Divine: The Blade"
+    },
+    {
+      "character": "nydine",
+      "classes": [
+        "bardinger",
+        "dragoon",
+        "orichalda",
+        "celestial-trooper",
+        "the-cavalier"
+      ],
+      "text": "Beginner: Ornius Rider; Specialty: Armored Ornius Rider; Advanced: Bardinger / Dragoon; Master: Orichalda / Celestial Trooper; Divine: The Cavalier"
+    },
+    {
+      "character": "io",
+      "classes": [
+        "bardinger",
+        "orichalda"
+      ],
+      "text": "Beginner: Gladiator; Specialty: Light Cavalry; Advanced: Bardinger; Master: Orichalda"
+    },
+    {
+      "character": "catania",
+      "classes": [
+        "caladrius",
+        "celestial-trooper"
+      ],
+      "text": "Beginner: Ornius Rider; Specialty: Armored Ornius Rider; Advanced: Caladrius; Master: Celestial Trooper"
+    },
+    {
+      "character": "benditz",
+      "classes": [
+        "charioteer"
+      ],
+      "text": "Specialty: Charioteer"
+    },
+    {
+      "character": "alexandra",
+      "classes": [
+        "dragoon",
+        "celestial-trooper"
+      ],
+      "text": "Beginner: Gladiator; Specialty: Wing Soldier; Advanced: Dragoon; Master: Celestial Trooper"
+    },
+    {
+      "character": "noctula",
+      "classes": [
+        "warrior",
+        "battlemaster",
+        "the-eternal"
+      ],
+      "text": "Beginner: Gladiator; Specialty: Brigand; Advanced: Warrior; Master: Battlemaster; Divine: The Eternal"
+    },
+    {
+      "character": "yang-jie",
+      "classes": [
+        "bishop",
+        "wiseman",
+        "the-avatar"
+      ],
+      "text": "Beginner: Diviner; Specialty: Priest; Advanced: Bishop; Master: Wiseman; Divine: The Avatar"
+    },
+    {
+      "character": "sofia",
+      "classes": [
+        "bishop",
+        "wiseman",
+        "the-avatar"
+      ],
+      "text": "Beginner: Diviner; Specialty: Priest; Advanced: Bishop; Master: Wiseman; Divine: The Avatar"
+    },
+    {
+      "character": "nuzzuo",
+      "classes": [
+        "forest-knight",
+        "ranger",
+        "bow-knight",
+        "bow-adept",
+        "the-calamity"
+      ],
+      "text": "Beginner: Hunter; Specialty: Rogue; Advanced: Forest Knight / Ranger; Master: Bow Knight / Bow Adept; Divine: The Calamity"
+    },
+    {
+      "character": "majide",
+      "classes": [
+        "warrior",
+        "battlemaster",
+        "the-eternal"
+      ],
+      "text": "Beginner: Gladiator; Specialty: Brigand; Advanced: Warrior; Master: Battlemaster; Divine: The Eternal"
+    },
+    {
+      "character": "zarcone",
+      "classes": [
+        "warrior",
+        "battlemaster",
+        "the-eternal"
+      ],
+      "text": "Beginner: Gladiator; Specialty: Brigand; Advanced: Warrior; Master: Battlemaster; Divine: The Eternal"
+    },
+    {
+      "character": "goliath",
+      "classes": [
+        "dreadnought",
+        "battlemaster",
+        "the-eternal"
+      ],
+      "text": "Beginner: Gladiator; Specialty: Armored Knight; Advanced: Dreadnought; Master: Battlemaster; Divine: The Eternal"
+    },
+    {
+      "character": "jester",
+      "classes": [
+        "ranger",
+        "shadow-seeker",
+        "the-apsara"
+      ],
+      "text": "Beginner: Gladiator; Specialty: Brigand; Advanced: Ranger; Master: Shadow Seeker; Divine: The Apsara"
+    },
+    {
+      "character": "ludia",
+      "classes": [
+        "shido",
+        "swordmaster",
+        "the-blade"
+      ],
+      "text": "Beginner: Gladiator; Specialty: Myrmidon; Advanced: Shido; Master: Swordmaster; Divine: The Blade"
+    },
+    {
+      "character": "seteth",
+      "classes": [
+        "dragoon",
+        "bau-lord"
+      ],
+      "text": "Beginner: Ornius Rider; Specialty: Armored Ornius Rider; Advanced: Dragoon; Master: Bau Lord"
+    },
+    {
+      "character": "kiroc",
+      "classes": [
+        "sniper",
+        "bow-knight",
+        "the-calamity"
+      ],
+      "text": "Beginner: Hunter; Specialty: Archer; Advanced: Sniper; Master: Bow Knight; Divine: The Calamity"
+    },
+    {
+      "character": "fianna",
+      "classes": [
+        "bishop",
+        "troubadour",
+        "wiseman",
+        "valkyrium",
+        "the-avatar"
+      ],
+      "text": "Beginner: Diviner; Specialty: Priest; Advanced: Bishop / Troubadour; Master: Wiseman / Valkyrium; Divine: The Avatar"
+    },
+    {
+      "character": "loretta",
+      "classes": [
+        "bardinger",
+        "celestial-trooper",
+        "swordmaster"
+      ],
+      "text": "Beginner: Ornius Rider; Specialty: Wing Soldier; Advanced: Bardinger; Master: Celestial Trooper / Swordmaster"
+    },
+    {
+      "character": "halvin",
+      "classes": [
+        "forest-knight",
+        "bow-knight",
+        "the-calamity"
+      ],
+      "text": "Beginner: Hunter; Specialty: Archer; Advanced: Forest Knight; Master: Bow Knight; Divine: The Calamity"
+    },
+    {
+      "character": "dadao",
+      "classes": [
+        "dreadnought",
+        "battlemaster",
+        "the-eternal"
+      ],
+      "text": "Beginner: Gladiator; Specialty: Armored Knight; Advanced: Dreadnought; Master: Battlemaster; Divine: The Eternal"
+    },
+    {
+      "character": "jasmine",
+      "classes": [
+        "dragoon",
+        "castle-knight"
+      ],
+      "text": "Beginner: Ornius Rider; Specialty: Wing Soldier; Advanced: Dragoon; Master: Castle Knight"
+    },
+    {
+      "character": "peppe",
+      "classes": [
+        "sniper",
+        "swordmaster",
+        "the-apsara"
+      ],
+      "text": "Beginner: Hunter; Specialty: Archer; Advanced: Sniper; Master: Swordmaster; Divine: The Apsara"
+    },
+    {
+      "character": "aswan",
+      "classes": [
+        "sniper",
+        "bow-knight",
+        "the-calamity"
+      ],
+      "text": "Advanced: Sniper; Master: Bow Knight; Divine: The Calamity"
+    },
+    {
+      "character": "inyoni",
+      "classes": [
+        "sniper",
+        "bow-knight",
+        "the-calamity"
+      ],
+      "text": "Beginner: Hunter; Specialty: Archer; Advanced: Sniper; Master: Bow Knight; Divine: The Calamity"
+    },
+    {
+      "character": "tahonia",
+      "classes": [
+        "battlemaster"
+      ],
+      "text": "Master: Battlemaster"
+    },
+    {
+      "character": "klapka",
+      "classes": [
+        "guardian"
+      ],
+      "text": "Advanced: Guardian"
+    }
+  ]
+}

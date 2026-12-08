@@ -1,0 +1,97 @@
+{
+  "id": "blacksmith",
+  "name": "Blacksmith",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-blacksmith/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "note": null,
+  "tier": "advanced",
+  "group": "red",
+  "unitTypes": [
+    "infantry"
+  ],
+  "weaponSkills": {
+    "axes": 3,
+    "blackMagic": 1
+  },
+  "otherSkills": {
+    "infantry": 1
+  },
+  "abilities": [
+    {
+      "name": "Black-Magic Seeker",
+      "effect": "Multiplies black magic uses by 2."
+    },
+    {
+      "name": "Axe Hit +5",
+      "effect": "When equipped with an axe, grants Hit+5."
+    }
+  ],
+  "mastery": {
+    "name": "Makeshift",
+    "effect": "When using a combat art, reduces weapon durability cost to 0 during combat. Trigger % = 10.",
+    "requires": null,
+    "note": null
+  },
+  "growthModifiers": {
+    "hp": 15,
+    "str": 10,
+    "mag": 10,
+    "spd": 0,
+    "dex": 5,
+    "def": 10,
+    "res": 10,
+    "lck": 0,
+    "cha": 5
+  },
+  "statModifiers": {
+    "hp": 5,
+    "str": 1,
+    "mag": 1,
+    "spd": 1,
+    "dex": 0,
+    "def": 3,
+    "res": 1,
+    "lck": 0,
+    "cha": 0
+  },
+  "movementModifier": 1,
+  "exam": {
+    "license": "advanced",
+    "renown": 8,
+    "recommendedLevel": 35,
+    "skillReqs": {
+      "allOf": {
+        "blackMagic": "D",
+        "axes": "C"
+      },
+      "anyOf": {}
+    },
+    "note": null
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": null
+  },
+  "unlock": {
+    "routes": [
+      "dietrich"
+    ],
+    "quests": [
+      "blacksmith"
+    ],
+    "note": "Dietrich only. Conflict: Retrocade says 'reach Smyrnos level one, renown level eight'; Pocket Tactics says 'enhance 10 combat arts in Dietrich's route'."
+  },
+  "canMount": false,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": null
+}

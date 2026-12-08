@@ -1,0 +1,628 @@
+[
+  {
+    "id": "para-leda",
+    "name": "Diversionary Tactics",
+    "sources": [
+      "turam.dev",
+      "fireemblemwiki.org",
+      "fortunesweave.co.uk",
+      "keengamer recruitment",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/paralogue-leda/",
+      "https://www.rpgsite.net/guide/21387-fire-emblem-fortunes-weave-paralogues-how-to-access-all-paralogue-battles-where-to-find-them",
+      "https://gametyrant.com/news/how-to-get-all-paralogues-in-fire-emblem-fortunes-weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "spoiler": {
+      "part": 1
+    },
+    "note": "Accept 09/02-09/08, finish by 09/08. Boss Atlas Bear. (FE Wiki spells 'Divisionary Tactics')",
+    "type": "paralogue",
+    "routes": [
+      "dietrich",
+      "theodora"
+    ],
+    "owner": "leda",
+    "unlocksClasses": [],
+    "unlocksCharacters": [
+      "buccar"
+    ],
+    "rewards": [
+      "Silver Shield"
+    ],
+    "missable": true
+  },
+  {
+    "id": "para-theodora",
+    "name": "Missing Brave-Warrior Statue",
+    "sources": [
+      "turam.dev",
+      "fireemblemwiki.org",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/paralogue-theodora/",
+      "https://www.rpgsite.net/guide/21387-fire-emblem-fortunes-weave-paralogues-how-to-access-all-paralogue-battles-where-to-find-them",
+      "https://gametyrant.com/news/how-to-get-all-paralogues-in-fire-emblem-fortunes-weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "spoiler": {
+      "part": 1
+    },
+    "note": "Accept 09/03-09/15, finish by 09/15. Activate all mechanisms; boss Golem.",
+    "type": "paralogue",
+    "routes": [
+      "dietrich"
+    ],
+    "owner": "theodora",
+    "unlocksClasses": [],
+    "unlocksCharacters": [],
+    "rewards": [
+      "Pilum"
+    ],
+    "missable": true
+  },
+  {
+    "id": "para-bertrand",
+    "name": "Friendly Match with Brigid's King",
+    "sources": [
+      "turam.dev",
+      "fireemblemwiki.org",
+      "keengamer",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/paralogue-bertrand/",
+      "https://www.rpgsite.net/guide/21387-fire-emblem-fortunes-weave-paralogues-how-to-access-all-paralogue-battles-where-to-find-them",
+      "https://gametyrant.com/news/how-to-get-all-paralogues-in-fire-emblem-fortunes-weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "spoiler": {
+      "part": 1
+    },
+    "note": "Accept 09/17-09/25 (Dietrich: 09/17 only). Defeat four Giants. Gaitz via this paralogue on Dietrich route per KeenGamer. fortunesweave.co.uk lists Leda as a route too, but KeenGamer says no Bertrand paralogue on Leda's route.",
+    "type": "paralogue",
+    "routes": [
+      "cai",
+      "dietrich",
+      "theodora"
+    ],
+    "owner": "bertrand",
+    "unlocksClasses": [],
+    "unlocksCharacters": [
+      "peppe",
+      "gaitz"
+    ],
+    "rewards": [
+      "Extra Large Bullion"
+    ],
+    "missable": true
+  },
+  {
+    "id": "para-talimun",
+    "name": "Secret of the Vanished Carriage",
+    "sources": [
+      "turam.dev",
+      "fireemblemwiki.org",
+      "keengamer recruitment",
+      "gamefaqs",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/paralogue-talimun/",
+      "https://www.rpgsite.net/guide/21387-fire-emblem-fortunes-weave-paralogues-how-to-access-all-paralogue-battles-where-to-find-them",
+      "https://gametyrant.com/news/how-to-get-all-paralogues-in-fire-emblem-fortunes-weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "spoiler": {
+      "part": 1
+    },
+    "note": "Accept 09/17-09/22 and 10/01-10/12, finish by 10/12. If done, Talimun not an enemy in Part II.",
+    "type": "paralogue",
+    "routes": [
+      "cai",
+      "dietrich",
+      "theodora"
+    ],
+    "owner": "talimun",
+    "unlocksClasses": [],
+    "unlocksCharacters": [
+      "ursula"
+    ],
+    "rewards": [
+      "Cleansing Blade"
+    ],
+    "missable": true
+  },
+  {
+    "id": "para-anna",
+    "name": "Golden Secret",
+    "sources": [
+      "turam.dev",
+      "fireemblemwiki.org",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/paralogue-anna/",
+      "https://www.rpgsite.net/guide/21387-fire-emblem-fortunes-weave-paralogues-how-to-access-all-paralogue-battles-where-to-find-them",
+      "https://gametyrant.com/news/how-to-get-all-paralogues-in-fire-emblem-fortunes-weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "spoiler": {
+      "part": 1
+    },
+    "note": "Accept 09/24-10/05 (Dietrich 09/29-10/05).",
+    "type": "paralogue",
+    "routes": [
+      "cai",
+      "dietrich",
+      "theodora"
+    ],
+    "owner": "anna",
+    "unlocksClasses": [],
+    "unlocksCharacters": [],
+    "rewards": [
+      "Orichalcum"
+    ],
+    "missable": true
+  },
+  {
+    "id": "para-anatolia",
+    "name": "Queen of the Erased",
+    "sources": [
+      "turam.dev",
+      "fireemblemwiki.org",
+      "keengamer recruitment",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/paralogue-anatolia/",
+      "https://www.rpgsite.net/guide/21387-fire-emblem-fortunes-weave-paralogues-how-to-access-all-paralogue-battles-where-to-find-them",
+      "https://gametyrant.com/news/how-to-get-all-paralogues-in-fire-emblem-fortunes-weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "spoiler": {
+      "part": 1
+    },
+    "note": "Accept 10/05-10/17.",
+    "type": "paralogue",
+    "routes": [
+      "dietrich",
+      "leda"
+    ],
+    "owner": "anatolia",
+    "unlocksClasses": [],
+    "unlocksCharacters": [
+      "sha-lan"
+    ],
+    "rewards": [
+      "Electron Agitator"
+    ],
+    "missable": true
+  },
+  {
+    "id": "para-cai",
+    "name": "Great Escape",
+    "sources": [
+      "turam.dev",
+      "keengamer recruitment",
+      "gamefaqs",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/paralogue-cai/",
+      "https://www.rpgsite.net/guide/21387-fire-emblem-fortunes-weave-paralogues-how-to-access-all-paralogue-battles-where-to-find-them",
+      "https://gametyrant.com/news/how-to-get-all-paralogues-in-fire-emblem-fortunes-weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "spoiler": {
+      "part": 1
+    },
+    "note": "Accept 10/16-10/22. Reward Gem Box (turam.dev says Orb Box). If done, Cai not an enemy in Part II.",
+    "type": "paralogue",
+    "routes": [
+      "dietrich",
+      "theodora",
+      "leda"
+    ],
+    "owner": "cai",
+    "unlocksClasses": [],
+    "unlocksCharacters": [
+      "tialla"
+    ],
+    "rewards": [
+      "Gem Box"
+    ],
+    "missable": true
+  },
+  {
+    "id": "para-dietrich",
+    "name": "Sealed-Off Past",
+    "sources": [
+      "turam.dev",
+      "fireemblemwiki.org",
+      "fortunesweave.co.uk",
+      "gamefaqs",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/paralogue-dietrich/",
+      "https://www.rpgsite.net/guide/21387-fire-emblem-fortunes-weave-paralogues-how-to-access-all-paralogue-battles-where-to-find-them",
+      "https://gametyrant.com/news/how-to-get-all-paralogues-in-fire-emblem-fortunes-weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "spoiler": {
+      "part": 1
+    },
+    "note": "Accept 10/16-10/24 (Theodora) or 10/16-11/01 (Leda). Survive 10 turns. If done, Dietrich not an enemy in Part II.",
+    "type": "paralogue",
+    "routes": [
+      "theodora",
+      "leda"
+    ],
+    "owner": "dietrich",
+    "unlocksClasses": [],
+    "unlocksCharacters": [
+      "fabio"
+    ],
+    "rewards": [
+      "Salamander"
+    ],
+    "missable": true
+  },
+  {
+    "id": "para-orchel",
+    "name": "Orchel's Regret",
+    "sources": [
+      "turam.dev",
+      "keengamer recruitment",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/paralogue-orchel/",
+      "https://www.rpgsite.net/guide/21387-fire-emblem-fortunes-weave-paralogues-how-to-access-all-paralogue-battles-where-to-find-them",
+      "https://gametyrant.com/news/how-to-get-all-paralogues-in-fire-emblem-fortunes-weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "spoiler": {
+      "part": 1
+    },
+    "note": "Finish 10/21-10/27 depending on route. KeenGamer: 'Complete Orchel's Paralogue in Part I to be safe'.",
+    "type": "paralogue",
+    "routes": [
+      "cai",
+      "dietrich",
+      "theodora",
+      "leda"
+    ],
+    "owner": "orchel",
+    "unlocksClasses": [],
+    "unlocksCharacters": [
+      "diego"
+    ],
+    "rewards": [
+      "Healing Staff"
+    ],
+    "missable": true
+  },
+  {
+    "id": "mentor-castor",
+    "name": "Castor Mentoring Quest (Special Request from Pop)",
+    "sources": [
+      "allthings.how",
+      "pockettactics",
+      "turam.dev",
+      "fortunesweave.co.uk",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/game8-lessons/",
+      "https://fortunesweave.co.uk/sidequests"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "spoiler": {
+      "part": 1
+    },
+    "notes": "turam.dev lists the reward as 8,000G.",
+    "note": "turam.dev (Game8 JP): Castor, Arena basement, Renown 7. Pocket Tactics: 'Complete Pop's request in Cai's route'. fortunesweave.co.uk: Ch7, deadline 27/11. Mapping of Castor=Pop is inferred from both unlocking Caladrius.",
+    "type": "classUnlock",
+    "routes": [
+      "cai"
+    ],
+    "owner": "castor",
+    "unlocksClasses": [
+      "caladrius"
+    ],
+    "unlocksCharacters": [],
+    "rewards": [
+      "Advanced License"
+    ],
+    "missable": true
+  },
+  {
+    "id": "mentor-aurora",
+    "name": "Aurora Mentoring Quest (Special Request from Mom)",
+    "sources": [
+      "allthings.how",
+      "pockettactics",
+      "turam.dev",
+      "fortunesweave.co.uk",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/game8-lessons/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "spoiler": {
+      "part": 1
+    },
+    "note": "turam.dev: Aurora, Aurora temple annex, Renown 8. fortunesweave.co.uk: Ch7, 8000 Gold, deadline 27/11.",
+    "type": "classUnlock",
+    "routes": [
+      "cai"
+    ],
+    "owner": "aurora",
+    "unlocksClasses": [
+      "dragoon"
+    ],
+    "unlocksCharacters": [],
+    "rewards": [],
+    "missable": true
+  },
+  {
+    "id": "mentor-bertrand",
+    "name": "Bertrand Mentoring Quest (White-Maned Demon's Request)",
+    "sources": [
+      "allthings.how",
+      "pockettactics",
+      "turam.dev",
+      "fortunesweave.co.uk",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/game8-lessons/",
+      "https://fortunesweave.co.uk/sidequests"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "spoiler": {
+      "part": 1
+    },
+    "notes": "turam.dev calls the reward an Advanced Seal.",
+    "note": "turam.dev: Bertrand, Arena basement, Renown 10. fortunesweave.co.uk: Ch7, deadline 27/11.",
+    "type": "classUnlock",
+    "routes": [
+      "cai"
+    ],
+    "owner": "bertrand",
+    "unlocksClasses": [
+      "troubadour"
+    ],
+    "unlocksCharacters": [],
+    "rewards": [
+      "Advanced License"
+    ],
+    "missable": true
+  },
+  {
+    "id": "supplies-steelfish-ladon",
+    "name": "Send Supplies: Steelfish / Ladon Loach",
+    "sources": [
+      "allthings.how",
+      "pockettactics",
+      "fortunesweave.co.uk"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "spoiler": {
+      "part": 1
+    },
+    "note": "Ch8, 5500 Gold, 320 Renown each, deadline 24/10. Class unlock per All Things How; fortunesweave.co.uk table rows show no class (one summary pass gave Ladon Loach->Guardian, inconsistent).",
+    "type": "classUnlock",
+    "routes": [
+      "theodora"
+    ],
+    "owner": null,
+    "unlocksClasses": [
+      "cataphract"
+    ],
+    "unlocksCharacters": [],
+    "rewards": [],
+    "missable": true
+  },
+  {
+    "id": "supplies-roca-kothagar",
+    "name": "Send Supplies: Roca / Kotha Gar",
+    "sources": [
+      "allthings.how",
+      "pockettactics",
+      "fortunesweave.co.uk"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "spoiler": {
+      "part": 1
+    },
+    "note": "Ch9, 5500 Gold, 320/350 Renown, deadline 24/10. fortunesweave.co.uk spells 'Kothar Gar'.",
+    "type": "classUnlock",
+    "routes": [
+      "theodora"
+    ],
+    "owner": null,
+    "unlocksClasses": [
+      "guardian"
+    ],
+    "unlocksCharacters": [],
+    "rewards": [],
+    "missable": true
+  },
+  {
+    "id": "supplies-lir-seastar",
+    "name": "Send Supplies: Lir Fish / Sea-Star Stone",
+    "sources": [
+      "allthings.how",
+      "pockettactics",
+      "fortunesweave.co.uk"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "spoiler": {
+      "part": 1
+    },
+    "note": "Ch11, 5500 Gold, 350 Renown, deadline 24/10.",
+    "type": "classUnlock",
+    "routes": [
+      "theodora"
+    ],
+    "owner": null,
+    "unlocksClasses": [
+      "dragoon"
+    ],
+    "unlocksCharacters": [],
+    "rewards": [],
+    "missable": true
+  },
+  {
+    "id": "dread-il-lara",
+    "name": "Dread Warrior Challenge: Il-Lara",
+    "sources": [
+      "allthings.how",
+      "fortunesweave.co.uk",
+      "pockettactics"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "spoiler": {
+      "part": 1
+    },
+    "note": "Ch8, 10000 Gold, 150 Renown, deadline 27/11. fortunesweave.co.uk lists route as 'Multiple'; Dread Warrior Challenges are a Dietrich-route feature per KeenGamer/All Things How.",
+    "type": "classUnlock",
+    "routes": [
+      "dietrich"
+    ],
+    "owner": null,
+    "unlocksClasses": [
+      "guardian"
+    ],
+    "unlocksCharacters": [],
+    "rewards": [
+      "Hidden Windpierce"
+    ],
+    "missable": true
+  },
+  {
+    "id": "dread-oko",
+    "name": "Dread Warrior Challenge: Oko",
+    "sources": [
+      "allthings.how",
+      "fortunesweave.co.uk",
+      "https://fortunesweave.co.uk/missables"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "spoiler": {
+      "part": 1
+    },
+    "note": "Ch12, 12000 Gold, 150 Renown, deadline 27/11.",
+    "type": "classUnlock",
+    "routes": [
+      "dietrich"
+    ],
+    "owner": null,
+    "unlocksClasses": [
+      "ranger"
+    ],
+    "unlocksCharacters": [],
+    "rewards": [
+      "Hidden Bladerule"
+    ],
+    "missable": true
+  },
+  {
+    "id": "great-dancers-successor",
+    "name": "Great Dancer's Successor",
+    "sources": [
+      "allthings.how",
+      "pockettactics",
+      "fortunesweave.co.uk"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "spoiler": {
+      "part": 1
+    },
+    "note": "Leda Ch9, deadline 15/10. Only one unit can hold Dancer at a time; Return Classification transfers it (100% pass).",
+    "type": "classUnlock",
+    "routes": [
+      "leda"
+    ],
+    "owner": null,
+    "unlocksClasses": [
+      "dancer"
+    ],
+    "unlocksCharacters": [],
+    "rewards": [
+      "Dancer's Necklace"
+    ],
+    "missable": true
+  },
+  {
+    "id": "elegant-drink-recipes",
+    "name": "Elegant Drink Recipes",
+    "sources": [
+      "allthings.how",
+      "pockettactics",
+      "fortunesweave.co.uk"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "spoiler": {
+      "part": 1
+    },
+    "note": "Ch10, 200 Renown, deadline 17/11.",
+    "type": "classUnlock",
+    "routes": [
+      "leda"
+    ],
+    "owner": null,
+    "unlocksClasses": [
+      "ranger",
+      "troubadour"
+    ],
+    "unlocksCharacters": [],
+    "rewards": [
+      "Song of Angels"
+    ],
+    "missable": true
+  },
+  {
+    "id": "blacksmith",
+    "name": "Blacksmith unlock (Smyrnos combat-art upgrades)",
+    "sources": [
+      "allthings.how",
+      "pockettactics"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "spoiler": {
+      "part": 1
+    },
+    "note": "Renown Lv.8, Smyrnos Lv.1, upgrade 10 Combat Arts (All Things How). Not a named quest.",
+    "type": "classUnlock",
+    "routes": [
+      "dietrich"
+    ],
+    "owner": null,
+    "unlocksClasses": [
+      "blacksmith"
+    ],
+    "unlocksCharacters": [],
+    "rewards": [],
+    "missable": false
+  },
+  {
+    "id": "my-late-sisters-accessory",
+    "name": "My Late Sister's Accessory",
+    "sources": [
+      "keengamer recruitment",
+      "fortunesweave.co.uk",
+      "gamefaqs"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "spoiler": {
+      "part": 1
+    },
+    "note": "Ch9, 3000 Gold, 100 Renown, deadline Chapter 9. fortunesweave.co.uk lists route as 'Multiple' (exact routes not stated). Part II recruits only exist on Dietrich's and Leda's routes (GameFAQs, 'Things to note for people heading for Part II'); fortunesweave.co.uk lists the quest itself as 'Multiple'.",
+    "type": "recruitment",
+    "routes": [
+      "dietrich",
+      "leda"
+    ],
+    "owner": null,
+    "unlocksClasses": [],
+    "unlocksCharacters": [
+      "creek",
+      "nathan"
+    ],
+    "rewards": [],
+    "missable": true
+  }
+]

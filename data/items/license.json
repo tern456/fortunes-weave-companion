@@ -1,0 +1,194 @@
+[
+  {
+    "id": "beginner-license",
+    "name": "Beginner License",
+    "sources": [
+      "https://fortunesweave.co.uk/items/class-change",
+      "https://www.pockettactics.com/fire-emblem-fortunes-weave/classes",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://nightlygamingbinge.com/fire-emblem-fortunes-weave-shop-items-guide/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "license",
+    "effect": "Required to take the certification exam for beginner classes",
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "License vendor (Dagsion); also found exploring towns/villages"
+      },
+      {
+        "type": "shop",
+        "where": "Mons (Braxithea) Market x3"
+      },
+      {
+        "type": "shop",
+        "where": "Regia (Elektra) Market x3"
+      },
+      {
+        "type": "shop",
+        "where": "Orens (Idyia) Market x3"
+      },
+      {
+        "type": "shop",
+        "where": "Raivo Port (Melias) Market x3"
+      },
+      {
+        "type": "shop",
+        "where": "Alecto (Saveilon) Market x3"
+      },
+      {
+        "type": "shop",
+        "where": "Megaira (Saveilon) Market x5"
+      },
+      {
+        "type": "shop",
+        "where": "Grand Aragon (Thaleia) Market x3"
+      }
+    ],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "specialty-license",
+    "name": "Specialty License",
+    "sources": [
+      "https://fortunesweave.co.uk/items/class-change",
+      "https://www.pockettactics.com/fire-emblem-fortunes-weave/classes",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://nightlygamingbinge.com/fire-emblem-fortunes-weave-shop-items-guide/",
+      "https://fortunesweave.co.uk/sidequests",
+      "https://www.rpgsite.net/guide/21392-fire-emblem-fortunes-weave-part-1-subquest-guide-how-subquests-work-where-to-find"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "license",
+    "effect": "Required to take the certification exam for mid-level, specialty classes",
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "License vendor (Dagsion); also found exploring towns/villages"
+      },
+      {
+        "type": "shop",
+        "where": "Mons (Braxithea) Market"
+      },
+      {
+        "type": "shop",
+        "where": "Regia (Elektra) Market"
+      },
+      {
+        "type": "shop",
+        "where": "Orens (Idyia) Market"
+      },
+      {
+        "type": "shop",
+        "where": "Raivo Port (Melias) Market"
+      },
+      {
+        "type": "shop",
+        "where": "Breston (Pasithea) Market x3"
+      },
+      {
+        "type": "shop",
+        "where": "Alecto (Saveilon) Market x2"
+      },
+      {
+        "type": "shop",
+        "where": "Megaira (Saveilon) Market x3"
+      },
+      {
+        "type": "shop",
+        "where": "Mahon Castle Town (Soldius) Market x3"
+      },
+      {
+        "type": "shop",
+        "where": "Grand Aragon (Thaleia) Market x2"
+      },
+      {
+        "type": "quest",
+        "where": "Part I Ch.8 subquest 'For the Empire's Safety' (Unmanned Storehouse): deliver Sealed Letter"
+      }
+    ],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "advanced-license",
+    "name": "Advanced License",
+    "sources": [
+      "https://fortunesweave.co.uk/items/class-change",
+      "https://www.pockettactics.com/fire-emblem-fortunes-weave/classes",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://nightlygamingbinge.com/fire-emblem-fortunes-weave-shop-items-guide/",
+      "https://fortunesweave.co.uk/sidequests"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "license",
+    "effect": "Required to take the certification exam for high-level advanced classes",
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Giant's-Print Fort (Part I)"
+      },
+      {
+        "type": "shop",
+        "where": "License vendor (Dagsion); also found exploring towns/villages"
+      },
+      {
+        "type": "shop",
+        "where": "Megaira (Saveilon) Market"
+      },
+      {
+        "type": "chest",
+        "where": "Part I Giant's-Print Fort dungeon chest"
+      },
+      {
+        "type": "quest",
+        "where": "Part I Ch.7 'Special Request from Pop' (Starbirth Garden, route-specific)"
+      },
+      {
+        "type": "quest",
+        "where": "Part I Ch.7-9 'White-Maned Demon's Request' (Galen Fort Ruins, route-specific)"
+      }
+    ],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "master-license",
+    "name": "Master License",
+    "sources": [
+      "https://www.pockettactics.com/fire-emblem-fortunes-weave/classes"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Existence from Pocket Tactics only; not in fortunesweave.co.uk class-change list.",
+    "kind": "license",
+    "effect": "Required for master-tier classes (tier named by Pocket Tactics)",
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "License vendor"
+      }
+    ],
+    "price": null,
+    "uses": null
+  },
+  {
+    "id": "elephant-license",
+    "name": "Elephant License",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624171"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "kind": "license",
+    "effect": "Needed for the Elephant Rider certification exam (level 35).",
+    "obtain": []
+  }
+]

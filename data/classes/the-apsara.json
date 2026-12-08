@@ -1,0 +1,99 @@
+{
+  "id": "the-apsara",
+  "name": "The Apsara",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-the-apsara/",
+    "https://fortunesweave.co.uk/classes/the-apsara",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624172"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "spoiler": {
+    "part": 3
+  },
+  "note": "Skill boosts: turam.dev shows Infantry +5; Sword and Bow boosts are unpublished placeholders.",
+  "tier": "divine",
+  "group": "red",
+  "unitTypes": [
+    "infantry"
+  ],
+  "weaponSkills": {
+    "swords": null,
+    "bows": null
+  },
+  "otherSkills": {
+    "infantry": 5
+  },
+  "abilities": [
+    {
+      "name": "Dance",
+      "effect": "Allows use of the Dance combat art."
+    },
+    {
+      "name": "Combat Arts +2",
+      "effect": "Unit can equip +2 combat arts."
+    }
+  ],
+  "mastery": {
+    "name": "Divine Dance",
+    "effect": "Grants Charm (Cha) +10.",
+    "requires": null,
+    "note": null
+  },
+  "growthModifiers": {
+    "hp": 15,
+    "str": 5,
+    "mag": 10,
+    "spd": 25,
+    "dex": 15,
+    "def": 5,
+    "res": 5,
+    "lck": 10,
+    "cha": 30
+  },
+  "statModifiers": {
+    "hp": 5,
+    "str": 2,
+    "mag": 4,
+    "spd": 7,
+    "dex": 5,
+    "def": 0,
+    "res": 0,
+    "lck": 0,
+    "cha": 9
+  },
+  "movementModifier": 2,
+  "exam": {
+    "license": null,
+    "renown": null,
+    "recommendedLevel": null,
+    "skillReqs": {
+      "allOf": {
+        "bows": "C",
+        "swords": "A"
+      },
+      "anyOf": {}
+    },
+    "note": "Requires unique item 'Muses' Necklace' from the Temple of the Diadem (Maiden's Chambers), Part III Section 4, opened with a Key of the Diadem. Exam success 100% when requirements are met."
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": true,
+    "note": "Only one unit may hold it at a time; Return Classification (return the item/certification to the Exam Proctor) frees it for another unit."
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": "Needs the Muses' Necklace, found in The Maiden's Chambers, Temple of the Diadem (opens Part III Section 4). One holder at a time; Return Certification frees it."
+  },
+  "canMount": false,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": null,
+  "unlockItem": "Muses' Necklace"
+}

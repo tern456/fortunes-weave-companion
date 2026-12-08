@@ -1,0 +1,46 @@
+{
+  "id": "maria",
+  "name": "Maria",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Maria_(Fortune%27s_Weave)",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": "Guest in Part I: Dietrich's Path Chapter 4 per FE Wiki list.",
+  "gender": "female",
+  "size": null,
+  "isGuest": true,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Guest Only",
+  "routes": [],
+  "recruitment": null,
+  "laterRecruitment": null,
+  "startingClass": "rogue",
+  "startingClassName": "Rogue",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": null,
+  "skills": {
+    "strengths": null,
+    "weaknesses": null,
+    "budding": null
+  },
+  "personalAbility": null,
+  "likes": [
+    "Dietrich"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/7/75/Ss_fe18_maria_crop.png",
+    "file": "Ss_fe18_maria_crop.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Guest combatant",
+  "conflicts": null,
+  "learnset": {},
+  "baseStatBonuses": null,
+  "skillRanksObserved": null
+}

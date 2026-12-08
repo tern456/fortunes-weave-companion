@@ -1,0 +1,97 @@
+{
+  "id": "rogue",
+  "name": "Rogue",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-rogue/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "note": null,
+  "tier": "specialty",
+  "group": "yellow",
+  "unitTypes": [
+    "infantry"
+  ],
+  "weaponSkills": {
+    "swords": 1,
+    "bows": 1
+  },
+  "otherSkills": {
+    "infantry": 2
+  },
+  "abilities": [
+    {
+      "name": "Combat Arts +1",
+      "effect": "Unit can equip +1 combat arts."
+    },
+    {
+      "name": "Locktouch",
+      "effect": "Allow the opening of chests even without keys."
+    },
+    {
+      "name": "Search",
+      "effect": "Search results are slightly more likely to be perfect."
+    }
+  ],
+  "mastery": {
+    "name": "In Shadow",
+    "effect": "Grants +10 avoidance after defeating a foe. Bonus lasts until the end of the unit's next combat.",
+    "requires": null,
+    "note": null
+  },
+  "growthModifiers": {
+    "hp": 10,
+    "str": 0,
+    "mag": 0,
+    "spd": 15,
+    "dex": 10,
+    "def": 0,
+    "res": 5,
+    "lck": 5,
+    "cha": 0
+  },
+  "statModifiers": {
+    "hp": 0,
+    "str": 0,
+    "mag": 0,
+    "spd": 3,
+    "dex": 1,
+    "def": 0,
+    "res": 1,
+    "lck": 1,
+    "cha": -1
+  },
+  "movementModifier": 1,
+  "exam": {
+    "license": "specialty",
+    "renown": 4,
+    "recommendedLevel": 20,
+    "skillReqs": {
+      "allOf": {},
+      "anyOf": {
+        "swords": "C",
+        "bows": "C"
+      }
+    },
+    "note": null
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": null
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": "Available to all once Renown/License requirements met."
+  },
+  "canMount": false,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": null
+}

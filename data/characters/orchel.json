@@ -1,0 +1,269 @@
+{
+  "id": "orchel",
+  "name": "Orchel",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Orchel",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/orchel/",
+    "https://fortunesweave.co.uk/characters/orchel",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "spoiler": {
+    "part": 3
+  },
+  "notes": "Personal ability: armored, cannot change class to cavalry or flying.",
+  "gender": "female",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Linaria Dewdrops",
+  "routes": [],
+  "recruitment": null,
+  "laterRecruitment": {
+    "part": 3,
+    "text": "Part III: Salvation, First Section - joins automatically. Complete Orchel's Paralogue in Part I to be safe."
+  },
+  "startingClass": "diviner",
+  "startingClassName": "Diviner",
+  "startingLevel": 6,
+  "baseStats": {
+    "hp": 23,
+    "str": 17,
+    "mag": 12,
+    "spd": 4,
+    "dex": 4,
+    "def": 14,
+    "res": 16,
+    "lck": 6,
+    "cha": 13,
+    "bld": 3
+  },
+  "growths": {
+    "hp": 30,
+    "str": 60,
+    "mag": 45,
+    "spd": 10,
+    "dex": 20,
+    "def": 60,
+    "res": 60,
+    "lck": 20,
+    "cha": 60
+  },
+  "skills": {
+    "strengths": [
+      "axes",
+      "whiteMagic",
+      "blackMagic"
+    ],
+    "weaknesses": [
+      "flying",
+      "riding",
+      "swords"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Solid and Sturdy",
+    "effect": "Grants Def+5. Unit is armored. Cannot change class to cavalry or flying"
+  },
+  "likes": [
+    "Animal interaction",
+    "cleaning",
+    "laundry",
+    "cooking",
+    "plant care",
+    "reading"
+  ],
+  "canRide": false,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/d/da/FEFW_Orchel_portrait.png",
+    "file": "FEFW_Orchel_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Joins outside the Part I recruitment table",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "fire",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "wind",
+        "status": "game8",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "bolganone",
+        "status": "game8",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "cutting-gale",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      },
+      {
+        "rank": "S",
+        "spell": "sagittae",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "recover",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ],
+        "note": "Game8 lists rank B."
+      },
+      {
+        "rank": "C",
+        "spell": "physic",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "seraphim",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "seraphim",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "recover",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "starlight",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "aura",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "S",
+        "spell": "fortify",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Predictive Sense",
+      "level": null,
+      "effect": "If unit attacks first, grants Hit+20 to magic during combat."
+    },
+    {
+      "name": "Harmonic Soul",
+      "level": null,
+      "effect": "When healing an ally with magic, restores a little HP to unit."
+    },
+    {
+      "name": "Harmonic Soul+",
+      "level": null,
+      "effect": "When healing an ally with magic, restores some HP to unit."
+    },
+    {
+      "name": "Self-Repair",
+      "level": null,
+      "effect": "At start of unit's phase during Overblaze, restores a lot of HP to unit."
+    }
+  ],
+  "birthday": "2/19",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "advanced": [
+        "bishop"
+      ],
+      "master": [
+        "wiseman"
+      ],
+      "divine": [
+        "the-avatar"
+      ]
+    }
+  },
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "close-quarters",
+    "crit-defense",
+    "axes-lv-3",
+    "white-magic-lv-4"
+  ],
+  "bloodmarks": [
+    {
+      "name": "Diadem of Duality",
+      "crest": "Gautier",
+      "effect": "Grants Atk+3 when attacking. Trigger % = 25."
+    },
+    {
+      "name": "Diadem of the Apostle",
+      "crest": "Aubin",
+      "effect": "Grants Hit+20 when attacking. Trigger % = 20."
+    }
+  ]
+}

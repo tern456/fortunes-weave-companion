@@ -1,0 +1,201 @@
+{
+  "id": "bertrand",
+  "name": "Bertrand",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Bertrand",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/bertrand/",
+    "https://fortunesweave.co.uk/characters/bertrand",
+    "https://serenesforest.net/2026/08/18/fortunes-weave-combined-social-media-info-part-6/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "spoiler": {
+    "part": 3
+  },
+  "notes": null,
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Fiery Mane",
+  "routes": [],
+  "recruitment": null,
+  "laterRecruitment": {
+    "part": 3,
+    "text": "Guest unit in Part II and full unit in Part III. Complete Bertrand's Paralogue in Part I to be safe."
+  },
+  "startingClass": "warrior",
+  "startingClassName": "Warrior",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 50,
+    "str": 55,
+    "mag": 15,
+    "spd": 45,
+    "dex": 50,
+    "def": 45,
+    "res": 20,
+    "lck": 30,
+    "cha": 50
+  },
+  "skills": {
+    "strengths": [
+      "authority",
+      "axes",
+      "gauntlets",
+      "swords"
+    ],
+    "weaknesses": [
+      "whiteMagic",
+      "blackMagic"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Requiem Style",
+    "effect": "Unit makes a follow-up regardless of AS during combat. Trigger % = 5"
+  },
+  "likes": [
+    "Smithing",
+    "salted meats",
+    "garum",
+    "well-crafted weapons"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/7/72/FEFW_Bertrand_portrait.png",
+    "file": "FEFW_Bertrand_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Joins outside the Part I recruitment table",
+  "conflicts": null,
+  "learnset": {
+    "axes": [
+      {
+        "rank": null,
+        "art": "enrage",
+        "status": "unmarked"
+      },
+      {
+        "rank": null,
+        "art": "riot",
+        "status": "unmarked"
+      }
+    ],
+    "gauntlets": [
+      {
+        "rank": null,
+        "art": "mighty-fist",
+        "status": "unmarked"
+      },
+      {
+        "rank": null,
+        "art": "battle-rush",
+        "status": "unmarked"
+      }
+    ],
+    "swords": [
+      {
+        "rank": null,
+        "art": "blaze-blow",
+        "status": "unmarked"
+      },
+      {
+        "rank": null,
+        "art": "tiger-slash",
+        "status": "unmarked"
+      }
+    ],
+    "blackMagic": [
+      {
+        "rank": "B",
+        "spell": "bolganone",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      },
+      {
+        "rank": "A",
+        "spell": "thoron",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "A",
+        "spell": "berserk",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Go No Sen",
+      "level": null,
+      "effect": "In enemy's phase, unit attacks first during combat. Trigger % = 25."
+    },
+    {
+      "name": "Sen No Sen",
+      "level": null,
+      "effect": "If unit attacks first, unit's follow-up occurs before foe's counter during combat. Trigger % = 25"
+    }
+  ],
+  "birthday": "8/16",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "advanced": [
+        "warrior"
+      ],
+      "master": [
+        "battlemaster"
+      ],
+      "divine": [
+        "the-eternal"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: Also has Authority as a strength (not in app skill set; omitted).",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "attack-formation",
+    "close-quarters",
+    "distraction-plus"
+  ],
+  "bloodmarks": [
+    {
+      "name": "Diadem of Duality",
+      "crest": "Gautier",
+      "effect": "Grants Atk+3 when attacking. Trigger % = 25."
+    },
+    {
+      "name": "Diadem of the Victor",
+      "crest": "Daphnel",
+      "effect": "Grants Atk+5 when attacking. Trigger % = 10."
+    }
+  ]
+}

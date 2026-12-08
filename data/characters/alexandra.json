@@ -1,0 +1,277 @@
+{
+  "id": "alexandra",
+  "name": "Alexandra",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Alexandra",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/alexandra/",
+    "https://fortunesweave.co.uk/characters/alexandra",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": "Rides a pegasus (Bucephalus).",
+  "gender": "female",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Other factions",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 2,
+      "renown": 7
+    },
+    "dietrich": {
+      "supportLevel": 3,
+      "renown": 8
+    },
+    "theodora": {
+      "supportLevel": 1,
+      "renown": 6
+    },
+    "leda": {
+      "supportLevel": 3,
+      "renown": 10
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "wing-soldier",
+  "startingClassName": "Wing Soldier",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 30,
+    "str": 35,
+    "mag": 35,
+    "spd": 55,
+    "dex": 45,
+    "def": 30,
+    "res": 40,
+    "lck": 50,
+    "cha": 50
+  },
+  "skills": {
+    "strengths": [
+      "flying",
+      "spears",
+      "swords"
+    ],
+    "weaknesses": [
+      "axes",
+      "blackMagic"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Silver Maiden",
+    "effect": "Grants Hit/Avo+5 to unit for each adjacent ally"
+  },
+  "likes": [
+    "Her parents",
+    "wonderful men",
+    "taking care of her steed"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/8/88/FEFW_Alexandra_portrait.png",
+    "file": "FEFW_Alexandra_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "wind",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "fire",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "bolganone",
+        "status": "unverified",
+        "note": "A community spell tier list (r/FE_Fortunes_Weave, 2026-10) gives A rank."
+      },
+      {
+        "rank": "A",
+        "spell": "cutting-gale",
+        "status": "unverified"
+      },
+      {
+        "rank": "S",
+        "spell": "excalibur",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "seraphim",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "ward",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "recover",
+        "status": "unverified"
+      }
+    ],
+    "swords": [
+      {
+        "rank": "D",
+        "art": "haze-slice",
+        "status": "unverified"
+      },
+      {
+        "rank": "D",
+        "art": "lightning-strike",
+        "status": "verified"
+      },
+      {
+        "rank": "C",
+        "art": "rend-armor",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "art": "gale-blow",
+        "status": "unverified"
+      }
+    ],
+    "spears": [
+      {
+        "rank": "D",
+        "art": "gale-spear",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "art": "flowing-spear",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "art": "brilliant-spear",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "art": "brilliant-strike",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "art": "flying-spear",
+        "status": "unverified"
+      }
+    ],
+    "axes": [
+      {
+        "rank": "D",
+        "art": "half-spike",
+        "status": "unverified"
+      }
+    ],
+    "bows": [
+      {
+        "rank": "D",
+        "art": "warning-shot",
+        "status": "verified"
+      }
+    ],
+    "gauntlets": [
+      {
+        "rank": "D",
+        "art": "cautious-blow",
+        "status": "verified"
+      }
+    ],
+    "support": [
+      {
+        "rank": "C",
+        "art": "lend-speed",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Soar",
+      "level": 20,
+      "effect": "If unit is on inaccessible terrain, grants AS+3."
+    },
+    {
+      "name": "Soar+",
+      "level": 35,
+      "effect": "If unit is on inaccessible terrain, grants AS+5."
+    }
+  ],
+  "birthday": "6/27",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "gladiator"
+      ],
+      "specialty": [
+        "wing-soldier"
+      ],
+      "advanced": [
+        "dragoon"
+      ],
+      "master": [
+        "celestial-trooper"
+      ]
+    }
+  },
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "read-the-winds",
+    "flitting-flier",
+    "airfighter",
+    "distraction",
+    "flitting-flier-plus",
+    "airfighter-plus"
+  ]
+}

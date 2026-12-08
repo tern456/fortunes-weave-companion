@@ -1,0 +1,208 @@
+{
+  "id": "leda",
+  "name": "Leda",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Leda",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/leda/",
+    "https://fortunesweave.co.uk/characters/leda",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": "Flame Lord; dancer.",
+  "gender": "female",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": true,
+  "isProtagonist": false,
+  "faction": "Rose Tempest",
+  "routes": [
+    "leda"
+  ],
+  "recruitment": {
+    "cai": null,
+    "dietrich": null,
+    "theodora": null,
+    "leda": {
+      "auto": true
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "commoner",
+  "startingClassName": "Commoner",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 40,
+    "str": 35,
+    "mag": 35,
+    "spd": 65,
+    "dex": 50,
+    "def": 30,
+    "res": 35,
+    "lck": 25,
+    "cha": 55
+  },
+  "skills": {
+    "strengths": [
+      "bows",
+      "whiteMagic",
+      "infantry",
+      "swords"
+    ],
+    "weaknesses": [
+      "spears"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Blindside",
+    "effect": "If unit attacks first, cannot be countered during combat. Trigger % = 5"
+  },
+  "likes": [
+    "Parents' memories",
+    "performing hometown songs",
+    "gemstones",
+    "applause"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/5/53/FEFW_Leda_portrait.png",
+    "file": "FEFW_Leda_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Flame Lord (route lord)",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "fire",
+        "status": "unverified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "blizzard",
+        "status": "unverified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "bolganone",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "ice-blade",
+        "status": "unverified"
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "nosferatu",
+        "status": "unverified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "seraphim",
+        "status": "unverified",
+        "confirmedBy": [
+          "GameFAQs thread"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "recover",
+        "status": "unverified",
+        "confirmedBy": [
+          "GameFAQs thread (A)"
+        ]
+      },
+      {
+        "rank": "S",
+        "spell": "fortify",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Improviso",
+      "level": 35,
+      "effect": "After using Blaze Arts during Overblaze, unit can attack."
+    }
+  ],
+  "birthday": "4/3",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "hunter"
+      ],
+      "specialty": [
+        "archer"
+      ],
+      "advanced": [
+        "dancer"
+      ],
+      "master": [
+        "shadow-seeker"
+      ],
+      "divine": [
+        "the-apsara"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: Sources differ (union used): turam strengths ['bows', 'whiteMagic', 'infantry', 'swords'] weaknesses []; fortunesweave.co.uk strengths ['bows', 'whiteMagic', 'infantry', 'swords'] weaknesses ['spears'].",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "read-the-winds",
+    "dodge",
+    "knightly-senses",
+    "evasion",
+    "distraction",
+    "swords-lv-2",
+    "bows-lv-2",
+    "dodge-plus",
+    "infantry-move-plus",
+    "pass",
+    "bowfaire"
+  ],
+  "bloodmarks": [
+    {
+      "name": "Diadem of the Earth",
+      "crest": "Dominic",
+      "effect": "Grants Atk+7 when attacking. Trigger % = 3."
+    }
+  ]
+}

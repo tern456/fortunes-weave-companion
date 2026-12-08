@@ -1,0 +1,677 @@
+[
+  {
+    "id": "battleblade-strike",
+    "name": "Battleblade Strike",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells",
+      "https://fireemblemwiki.org/wiki/Category:Combat_arts_of_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 7,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 5,
+    "effect": "After combat, grants Dex+2 until the end of the map. (Max +10)",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "blaze-blow",
+    "name": "Blaze Blow",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 7,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 5,
+    "effect": "Grants Atk+5 for the attack. Trigger % = Str / 2.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "bloodletting",
+    "name": "Bloodletting",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells",
+      "https://fireemblemwiki.org/wiki/Category:Combat_arts_of_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 3,
+    "hit": 0,
+    "avoid": null,
+    "crit": 20,
+    "range": "1",
+    "durabilityCost": 2,
+    "effect": "Very high Crit. Effective vs. dragons.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "chop",
+    "name": "Chop",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 8,
+    "hit": -30,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 2,
+    "effect": "Low Hit, High Mt.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "crosswise-cut",
+    "name": "Crosswise Cut",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells",
+      "https://fireemblemwiki.org/wiki/Category:Combat_arts_of_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 5,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 4,
+    "effect": "Grants a stacking buff of +2 dexterity to the user after combat. Maximum bonus +10.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "deadly-blade",
+    "name": "Deadly Blade",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells",
+      "https://fireemblemwiki.org/wiki/Category:Combat_arts_of_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 15,
+    "range": "1",
+    "durabilityCost": 2,
+    "effect": "High Crit.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "destreza",
+    "name": "Destreza",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells",
+      "https://fireemblemwiki.org/wiki/Category:Combat_arts_of_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 3,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 3,
+    "effect": "If foe's HP equals/ lower 50%, grants Atk+5, Crit+10 to unit.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "double-strike",
+    "name": "Double Strike",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": null,
+    "hit": null,
+    "avoid": null,
+    "crit": null,
+    "range": null,
+    "durabilityCost": null,
+    "effect": null,
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "ennea-fire-ex",
+    "name": "Ennea Fire EX",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": -5,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": null,
+    "durabilityCost": 10,
+    "effect": "Attacks a wide area using magic. Deals half damage.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "finesse-blade",
+    "name": "Finesse Blade",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 2,
+    "effect": "Deals at least 10 damage.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "flash-blow",
+    "name": "Flash Blow",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 7,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 5,
+    "effect": "Grants Atk+5 for the attack. Trigger % = Dex ÷ 2.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "gale-blow",
+    "name": "Gale Blow",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 7,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 5,
+    "effect": "Grants Atk+5 for the attack. Trigger % = Spd ÷ 2.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "grounder",
+    "name": "Grounder",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells",
+      "https://fireemblemwiki.org/wiki/Category:Combat_arts_of_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 3,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 3,
+    "effect": "Deals bonus damage to flying units.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "haze-slice",
+    "name": "Haze Slice",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells",
+      "https://fireemblemwiki.org/wiki/Category:Combat_arts_of_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 3,
+    "hit": 0,
+    "avoid": 10,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 2,
+    "effect": "Grants +10 avoid during combat.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "heat-haze",
+    "name": "Heat Haze",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 3,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 3,
+    "effect": "After defeating a foe, grants Avo+20 until unit's next phase.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "hexblade",
+    "name": "Hexblade",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 7,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 5,
+    "effect": "Treated as a magical attack.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "hidden-birdbane",
+    "name": "Hidden Birdbane",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells",
+      "https://fireemblemwiki.org/wiki/Category:Combat_arts_of_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 3,
+    "effect": "If foe is flying and unit's attack hits, inflicts Mov-3 on foe until unit's next phase.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "hidden-bladerule",
+    "name": "Hidden Bladerule",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 10,
+    "hit": 0,
+    "avoid": null,
+    "crit": 100,
+    "range": "1",
+    "durabilityCost": 3,
+    "effect": "Extremely high Crit. Sets Hit % to 10. Cannot make a follow-up.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "hidden-flowform",
+    "name": "Hidden Flowform",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 6,
+    "effect": "Avo+20 and a follow-up whatever the attack speed, but the user deals half damage.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "hidden-giantsbane",
+    "name": "Hidden Giantsbane",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 2,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 5,
+    "effect": "If foe is large scale, unit takes half damage during combat.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "hidden-twinblade",
+    "name": "Hidden Twinblade",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 5,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 4,
+    "effect": "Grants Ddg+20 to unit during combat and after combat until unit's next phase.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "lightning-strike",
+    "name": "Lightning Strike",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 8,
+    "hit": 20,
+    "avoid": null,
+    "crit": 0,
+    "range": "1-2",
+    "durabilityCost": 5,
+    "effect": "Unleashes powerful lightning from the blade. Treated as a magical attack.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "poison-harvest",
+    "name": "Poison Harvest",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": null,
+    "hit": null,
+    "avoid": null,
+    "crit": null,
+    "range": null,
+    "durabilityCost": 2,
+    "effect": null,
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "rend-armor",
+    "name": "Rend Armor",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 3,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 3,
+    "effect": "Effective vs. Armored",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "shadow-gambit",
+    "name": "Shadow Gambit",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 3,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 2,
+    "effect": "If foe is on favorable terrain, ignores those terrain effects.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "siphon-luck",
+    "name": "Siphon Luck",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 3,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 1,
+    "effect": "After defeating a foe, grants Lck+2 until the end of the map.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "skysplit",
+    "name": "Skysplit",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 1,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 5,
+    "effect": "Grants AS+5 during combat.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "subdue",
+    "name": "Subdue",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 1,
+    "effect": "If foe's HP is 2 or more, leaves foe with 1 HP. Cannot make a follow-up.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "sunder",
+    "name": "Sunder",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells",
+      "https://fireemblemwiki.org/wiki/Category:Combat_arts_of_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 4,
+    "hit": 0,
+    "avoid": null,
+    "crit": 10,
+    "range": "1",
+    "durabilityCost": 2,
+    "effect": "High Crit.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "tiger-slash",
+    "name": "Tiger Slash",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 3,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 3,
+    "effect": "Effective vs. cavalry.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "toxic-wind",
+    "name": "Toxic Wind",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 5,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1-2",
+    "durabilityCost": 2,
+    "effect": "If unit's attack hits, inflicts Poison on foe. Treated as a magical attack. Cannot make a follow-up",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "twin-blades",
+    "name": "Twin Blades",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 10,
+    "effect": "Strikes 2 times at 80% damage.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "twin-strike",
+    "name": "Twin Strike",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": null,
+    "hit": null,
+    "avoid": null,
+    "crit": null,
+    "range": null,
+    "durabilityCost": null,
+    "effect": null,
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "windsweep",
+    "name": "Windsweep",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 5,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 10,
+    "effect": "If unit's attack hits, cannot be countered. Trigger % = 20.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "wrath-strike",
+    "name": "Wrath Strike",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells",
+      "https://fireemblemwiki.org/wiki/Category:Combat_arts_of_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "swords",
+    "might": 4,
+    "hit": 10,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 2,
+    "effect": "High Hit.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  }
+]

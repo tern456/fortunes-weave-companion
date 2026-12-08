@@ -1,0 +1,250 @@
+{
+  "id": "nydine",
+  "name": "Nydine",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Nydine",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/nydine/",
+    "https://fortunesweave.co.uk/characters/nydine",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "female",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Mercenaries/Unaffiliated",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 1,
+      "renown": 6,
+      "note": "Give 2 Bronze Axes"
+    },
+    "dietrich": {
+      "supportLevel": 2,
+      "renown": 5,
+      "note": "Give 2 Bronze Axes"
+    },
+    "theodora": {
+      "supportLevel": 3,
+      "renown": 5,
+      "note": "Give 3 Iron Axes"
+    },
+    "leda": {
+      "supportLevel": 3,
+      "renown": 10,
+      "note": "Give 3 Iron Axes"
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "commoner",
+  "startingClassName": "Commoner",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 45,
+    "str": 40,
+    "mag": 30,
+    "spd": 45,
+    "dex": 40,
+    "def": 30,
+    "res": 25,
+    "lck": 35,
+    "cha": 35
+  },
+  "skills": {
+    "strengths": [
+      "axes",
+      "flying",
+      "blackMagic",
+      "riding"
+    ],
+    "weaknesses": [
+      "gauntlets",
+      "heavyArmor"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Barge Through",
+    "effect": "Can move through foe's space. (Cannot move through large-scale foes)"
+  },
+  "likes": [
+    "honoring her duties",
+    "caring for orniuses",
+    "improving her combat abilities",
+    "reading"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/4/49/FEFW_Nydine_portrait.png",
+    "file": "FEFW_Nydine_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": "FE Wiki page notes Cai route 'Negotiation (Moderate)'; KeenGamer: Give 2 Bronze Axes.",
+  "learnset": {
+    "axes": [
+      {
+        "rank": "C",
+        "art": "enrage",
+        "status": "verified"
+      },
+      {
+        "rank": null,
+        "art": "spike",
+        "status": "verified"
+      },
+      {
+        "rank": null,
+        "art": "power-spike",
+        "status": "verified"
+      }
+    ],
+    "swords": [
+      {
+        "rank": "D",
+        "art": "wrath-strike",
+        "status": "verified"
+      },
+      {
+        "rank": null,
+        "art": "battleblade-strike",
+        "status": "verified"
+      },
+      {
+        "rank": null,
+        "art": "tiger-slash",
+        "status": "verified"
+      }
+    ],
+    "gauntlets": [
+      {
+        "rank": null,
+        "art": "mighty-fist",
+        "status": "verified"
+      }
+    ],
+    "spears": [
+      {
+        "rank": null,
+        "art": "tempest-spear",
+        "status": "verified"
+      }
+    ],
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "thunder",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "wind",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "thoron",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "cutting-gale",
+        "status": "unverified"
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "laia",
+        "status": "verified",
+        "confirmedBy": [
+          "task brief: Nydine starts White Magic with Laia at D instead of Heal",
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "emergis",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "resquia",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "rescue",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "At a Gallop",
+      "level": 20,
+      "effect": "(Cavalry) Applies -1 to movement cost for terrain (cannot be reduced to below 1)."
+    },
+    {
+      "name": "At a Gallop+",
+      "level": 35,
+      "effect": "(Cavalry) Applies -2 movement cost for terrain (cannot be reduced below 1)."
+    }
+  ],
+  "birthday": "6/4",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "gladiator"
+      ],
+      "specialty": [
+        "wing-soldier"
+      ],
+      "advanced": [
+        "dragoon"
+      ],
+      "master": [
+        "celestial-trooper"
+      ]
+    }
+  },
+  "skillConflicts": "strengths: Game8 axes,flying,blackMagic,riding vs turam.dev/fortunesweave.co.uk/FE Wiki axes,flying,riding",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "read-the-winds",
+    "flitting-flier",
+    "knightly-senses",
+    "swords-lv-1",
+    "spears-lv-1",
+    "fists-lv-1",
+    "narrow-defense",
+    "defense-formation",
+    "armored-move",
+    "axes-lv-3",
+    "counter-cavalry"
+  ]
+}

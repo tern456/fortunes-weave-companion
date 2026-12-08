@@ -1,0 +1,323 @@
+{
+  "id": "peter",
+  "name": "Peter",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Peter",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/peter/",
+    "https://fortunesweave.co.uk/characters/peter",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Ribeira Winds",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "auto": true
+    },
+    "dietrich": {
+      "supportLevel": 3,
+      "renown": 8,
+      "note": "Complete recruitment quest"
+    },
+    "theodora": {
+      "supportLevel": 3,
+      "renown": 7,
+      "note": "Complete recruitment quest"
+    },
+    "leda": {
+      "supportLevel": 3,
+      "renown": 10,
+      "note": "Complete recruitment quest"
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "commoner",
+  "startingClassName": "Commoner",
+  "startingLevel": 1,
+  "baseStats": {
+    "hp": 25,
+    "str": 9,
+    "mag": 3,
+    "spd": 6,
+    "dex": 10,
+    "def": 5,
+    "res": 4,
+    "lck": 5,
+    "cha": 4,
+    "bld": 1
+  },
+  "growths": {
+    "hp": 40,
+    "str": 35,
+    "mag": 20,
+    "spd": 45,
+    "dex": 60,
+    "def": 30,
+    "res": 25,
+    "lck": 35,
+    "cha": 30
+  },
+  "skills": {
+    "strengths": [
+      "bows",
+      "infantry"
+    ],
+    "weaknesses": [
+      "heavyArmor"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Steady Aim",
+    "effect": "Grants Rng+1 when attacking with a bow combat art"
+  },
+  "likes": [
+    "Mother's cooking",
+    "ginji fruit",
+    "cloud-watching"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/b/b4/FEFW_Peter_portrait.png",
+    "file": "FEFW_Peter_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "wind",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "blizzard",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "cutting-gale",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "ice-blade",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "laia",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "restore",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "freeze",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      }
+    ],
+    "swords": [
+      {
+        "rank": "D",
+        "art": "sunder",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "art": "rend-armor",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "art": "flash-blow",
+        "status": "unverified"
+      }
+    ],
+    "spears": [
+      {
+        "rank": "D",
+        "art": "tempest-spear",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "art": "quick-thrust",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "art": "double-throw",
+        "status": "unverified"
+      }
+    ],
+    "axes": [
+      {
+        "rank": "D",
+        "art": "smash",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "art": "hurl",
+        "status": "unverified"
+      }
+    ],
+    "bows": [
+      {
+        "rank": "D",
+        "art": "curved-shot",
+        "status": "unverified"
+      },
+      {
+        "rank": "D",
+        "art": "deadeye",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "art": "vital-shot",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "art": "encloser",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "art": "spiral-shot",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "art": "leaden-draw",
+        "status": "unverified"
+      }
+    ],
+    "gauntlets": [
+      {
+        "rank": "D",
+        "art": "deal-death",
+        "status": "unverified"
+      }
+    ],
+    "support": [
+      {
+        "rank": "D",
+        "art": "swap",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "art": "lend-dexterity",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Correct for Drift",
+      "level": 20,
+      "effect": "If unit's hit percent is ≥ to 90%, grants Hit +10 during combat."
+    },
+    {
+      "name": "Correct for Drift+",
+      "level": 35,
+      "effect": "If unit's hit % ≥ 75%, grants Hit+20 during combat."
+    }
+  ],
+  "birthday": "12/2",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "hunter"
+      ],
+      "specialty": [
+        "archer"
+      ],
+      "advanced": [
+        "sniper"
+      ],
+      "master": [
+        "bow-adept"
+      ],
+      "divine": [
+        "the-calamity"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: fortunesweave.co.uk lists Heavy (Armor) Skill as non-ideal; FE Wiki template shows no weakness marker and turam.dev lists none. Used FE Wiki (no weaknesses).",
+  "baseStatBonuses": null,
+  "skillRanksObserved": "Bows D, others E",
+  "passives": [
+    "read-the-winds",
+    "vanguard",
+    "axes-lv-1",
+    "knightly-senses",
+    "swords-lv-1",
+    "narrow-defense",
+    "spears-lv-2",
+    "black-magic-lv-2",
+    "white-magic-lv-2",
+    "bows-lv-3",
+    "steady-shot-plus",
+    "infantry-move",
+    "positioning",
+    "armored-combat",
+    "vanguard-plus",
+    "counter-snipers"
+  ]
+}

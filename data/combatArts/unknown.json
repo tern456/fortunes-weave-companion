@@ -1,0 +1,23 @@
+[
+  {
+    "id": "mist-reaper",
+    "name": "Mist Reaper",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells",
+      "https://fireemblemwiki.org/wiki/Category:Combat_arts_of_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Weapon type not documented by source.",
+    "skill": "unknown",
+    "might": 2,
+    "hit": 0,
+    "avoid": 10,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 6,
+    "effect": "Grants Avo+10 during combat. Grants Crit+10 when making a follow-up.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  }
+]

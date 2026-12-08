@@ -1,0 +1,293 @@
+{
+  "id": "ninae",
+  "name": "Ninae",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Ninae",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/ninae/",
+    "https://fortunesweave.co.uk/characters/ninae",
+    "https://www.rpgsite.net/guide/21391-fire-emblem-fortunes-weave-recruitment-guide-all-characters-in-game-how-to-recruit-them",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": "rpgsite lists Renown 6 for Leda's Path; other sources say 8.",
+  "gender": "female",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Linaria Dewdrops",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 3,
+      "renown": 6,
+      "note": "Give 1 Paradise Fish"
+    },
+    "dietrich": {
+      "supportLevel": 3,
+      "renown": 8,
+      "note": "Give 1 Paradise Fish"
+    },
+    "theodora": {
+      "supportLevel": 3,
+      "renown": 6,
+      "note": "Give 1 Paradise Fish"
+    },
+    "leda": {
+      "supportLevel": 3,
+      "renown": 8,
+      "note": "Give 1 Paradise Fish"
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "commoner",
+  "startingClassName": "Commoner",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 45,
+    "str": 45,
+    "mag": 35,
+    "spd": 35,
+    "dex": 45,
+    "def": 35,
+    "res": 45,
+    "lck": 50,
+    "cha": 40
+  },
+  "skills": {
+    "strengths": [
+      "whiteMagic",
+      "riding",
+      "spears"
+    ],
+    "weaknesses": [
+      "bows"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Spirits' Voices",
+    "effect": "If foe uses magic, grants Hit/Avo+10 to unit during combat"
+  },
+  "likes": [
+    "pitiable people",
+    "her necklace",
+    "skygazing"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/e/ea/FEFW_Ninae_portrait.png",
+    "file": "FEFW_Ninae_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "fire",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "blizzard",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "bolganone",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "ice-blade",
+        "status": "unverified"
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "nosferatu",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "physic",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "ward",
+        "status": "unverified"
+      },
+      {
+        "rank": "S",
+        "spell": "aura",
+        "status": "unverified"
+      }
+    ],
+    "swords": [
+      {
+        "rank": "D",
+        "art": "wrath-strike",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "finesse-blade",
+        "status": "verified"
+      },
+      {
+        "rank": null,
+        "art": "ennea-fire-ex",
+        "status": "verified"
+      }
+    ],
+    "spears": [
+      {
+        "rank": "D",
+        "art": "tempest-spear",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "art": "defending-spear",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "art": "holy-spear",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "art": "brilliant-strike",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "windweave",
+        "status": "verified"
+      }
+    ],
+    "gauntlets": [
+      {
+        "rank": "D",
+        "art": "cautious-blow",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "mighty-fist",
+        "status": "verified"
+      }
+    ],
+    "support": [
+      {
+        "rank": "C",
+        "art": "lend-strength",
+        "status": "unverified"
+      }
+    ],
+    "axes": [
+      {
+        "rank": null,
+        "art": "smash",
+        "status": "verified"
+      },
+      {
+        "rank": "C",
+        "art": "hurl",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Spirits' Guidance",
+      "level": 20,
+      "effect": "Grants Spirits' Voices to adjacent allies."
+    },
+    {
+      "name": "Spirits' Guidance+",
+      "level": 35,
+      "effect": "Grants Spirits' Voices to allies within 2 spaces."
+    }
+  ],
+  "birthday": "10/21",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "diviner"
+      ],
+      "specialty": [
+        "priest"
+      ],
+      "advanced": [
+        "bishop"
+      ],
+      "master": [
+        "sentinel"
+      ],
+      "divine": [
+        "the-trident"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: fortunesweave.co.uk preferred: White Magic, Rider, Spear; turam.dev preferred: White Magic, Spear (no Riding). Used co.uk (superset); no FE Wiki/SF data.",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "read-the-winds",
+    "vanguard",
+    "knightly-senses",
+    "threaten",
+    "armored-move",
+    "vanguard-plus"
+  ],
+  "bloodmarks": [
+    {
+      "name": "Diadem of Reflection",
+      "crest": "Gloucester",
+      "effect": "Grants Hit+30 when attacking. Trigger % = 10."
+    }
+  ]
+}

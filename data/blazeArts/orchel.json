@@ -1,0 +1,32 @@
+[
+  {
+    "id": "strahl",
+    "name": "Strahl",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "orchel",
+    "blazeCost": null,
+    "requiredGauge": 1,
+    "range": null,
+    "effect": "Attacks foes in a wide area with a beam of light.",
+    "unlock": "Default"
+  },
+  {
+    "id": "lanze",
+    "name": "Lanze",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "orchel",
+    "blazeCost": null,
+    "requiredGauge": 1,
+    "range": "1-10",
+    "effect": "Pierces a foe with a beam of light. Effective vs. undead.",
+    "unlock": "Default"
+  }
+]

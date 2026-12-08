@@ -1,0 +1,3087 @@
+[
+  {
+    "id": "ahm-lu-cloth",
+    "name": "Ahm Lu Cloth",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Beauty",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "benditz",
+      "catania",
+      "dante",
+      "esmeralda",
+      "gaitz",
+      "ninae",
+      "tialla",
+      "ultand",
+      "ursula"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "alecto-garum",
+    "name": "Alecto Garum",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Who likes it isn't documented yet.",
+    "category": "Cooking",
+    "obtain": null,
+    "price": null,
+    "likedBy": [],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "antique-medal",
+    "name": "Antique Medal",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Military",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "noctula"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "aromatic-shosh",
+    "name": "Aromatic Shosh",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Fermented drinks",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "benditz",
+      "diego",
+      "gaitz",
+      "jester",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "arrowhead-gem",
+    "name": "Arrowhead Gem",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Fashion",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "anatolia",
+      "benditz",
+      "buccar",
+      "cai",
+      "catania",
+      "dadao",
+      "dante",
+      "dietrich",
+      "esmeralda",
+      "fianna",
+      "gaitz",
+      "inyoni",
+      "io",
+      "jasmine",
+      "jester",
+      "kiroc",
+      "leda",
+      "loretta",
+      "majide",
+      "mikaela",
+      "mu",
+      "nezha",
+      "ninae",
+      "noctula",
+      "nuzzuo",
+      "nydine",
+      "olympia",
+      "peter",
+      "simon",
+      "sirocco",
+      "theodora",
+      "tialla",
+      "ultand",
+      "ursula"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": [
+      "kiroc",
+      "majide",
+      "peter"
+    ]
+  },
+  {
+    "id": "blue-shosh",
+    "name": "Blue Shosh",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Who likes it isn't documented yet.",
+    "category": "Fermented drinks",
+    "obtain": null,
+    "price": null,
+    "likedBy": [],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "blue-rose-bouquet",
+    "name": "Blue-Rose Bouquet",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Flowers",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "benditz",
+      "catania",
+      "dante",
+      "esmeralda",
+      "fianna",
+      "gaitz",
+      "halvin",
+      "loretta",
+      "ninae",
+      "orchel",
+      "sofia",
+      "tialla",
+      "ultand",
+      "ursula"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "board-game-tactics",
+    "name": "Board-Game Tactics",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Board games",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "dadao",
+      "dietrich",
+      "gaitz",
+      "tialla"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "bow-repair-kit",
+    "name": "Bow Repair Kit",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Archery",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "diego",
+      "inyoni",
+      "nuzzuo"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "brined-fish-guts",
+    "name": "Brined Fish Guts",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Fish",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "diego",
+      "inyoni",
+      "nuzzuo"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "candy-crystals",
+    "name": "Candy Crystals",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://www.rpgsite.net/guide/21392-fire-emblem-fortunes-weave-part-1-subquest-guide-how-subquests-work-where-to-find",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Sweets",
+    "obtain": "Subquest reward: 'Can't Stay Home' (Part I Ch12, ends 10/24)",
+    "price": null,
+    "likedBy": [
+      "diego",
+      "mu",
+      "nuzzuo",
+      "sofia"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "ceremonial-spear",
+    "name": "Ceremonial Spear",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Weapons",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "anatolia",
+      "benditz",
+      "catania",
+      "dante",
+      "diego",
+      "esmeralda",
+      "gaitz",
+      "io",
+      "loretta",
+      "lysander",
+      "nezha",
+      "noctula",
+      "nuzzuo",
+      "seteth",
+      "sha-lan",
+      "talimun",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": [
+      "sha-lan"
+    ]
+  },
+  {
+    "id": "coffee-pastries",
+    "name": "Coffee Pastries",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likes merged from a guide entry that grouped \"Simple/Mellow/Fragrant/Coffee Pastries\".",
+    "category": "Sweets",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "benditz",
+      "catania",
+      "dante",
+      "esmeralda",
+      "gaitz",
+      "nuzzuo",
+      "ursula"
+    ],
+    "dislikedBy": [
+      "tialla"
+    ],
+    "uncertainFor": []
+  },
+  {
+    "id": "common-coffee",
+    "name": "Common Coffee",
+    "sources": [
+      "https://raiderking.com/?p=26384"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likes merged from a guide entry that grouped \"Common/Select/Southern Coffee\". Likes merged from a guide entry that grouped \"Common/Select/Southern/Orgus Coffee\".",
+    "category": "Coffee",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "benditz",
+      "catania",
+      "dante",
+      "gaitz",
+      "jester",
+      "ursula"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "concentrated-garum",
+    "name": "Concentrated Garum",
+    "sources": [
+      "https://raiderking.com/?p=26384"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likes merged from a guide entry that grouped \"Garum/Concentrated/Niiza Garum\".",
+    "category": "Cooking",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "crafting-knives",
+    "name": "Crafting Knives",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Listed as \"Craftin Knives\" in one gift guide.",
+    "category": "Crafting",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "catania",
+      "dante",
+      "gaitz",
+      "nuzzuo",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "crimson-bull-figure",
+    "name": "Crimson Bull Figure",
+    "sources": [
+      "https://raiderking.com/?p=26384"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likes merged from a guide entry that grouped \"Crimson Bull/Jade Panther Figure\".",
+    "category": "Art",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "catania",
+      "dante",
+      "gaitz",
+      "sirocco"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "crimson-ghosh",
+    "name": "Crimson Ghosh",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://www.rpgsite.net/guide/21392-fire-emblem-fortunes-weave-part-1-subquest-guide-how-subquests-work-where-to-find",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likes merged from a guide entry that grouped \"Volcano/Crimson Ghosh\".",
+    "category": "Fermented drinks",
+    "obtain": "Subquest reward: 'Missing Customer' (Part I Ch9, ends 11/3)",
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "benditz",
+      "bonaventure",
+      "buccar",
+      "cai",
+      "catania",
+      "dadao",
+      "dante",
+      "diego",
+      "fianna",
+      "gaitz",
+      "goliath",
+      "guzran",
+      "inyoni",
+      "jester",
+      "kiroc",
+      "leda",
+      "loretta",
+      "majide",
+      "noctula",
+      "nuzzuo",
+      "peppe",
+      "seteth",
+      "simon",
+      "sirocco",
+      "sofia",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": [
+      "bonaventure",
+      "kiroc",
+      "majide"
+    ]
+  },
+  {
+    "id": "dagda-beard-grass",
+    "name": "Dagda Beard Grass",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Horses",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "catania",
+      "gaitz"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "decorative-arrows",
+    "name": "Decorative Arrows",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Archery",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "benditz",
+      "catania",
+      "dante",
+      "diego",
+      "gaitz",
+      "loretta",
+      "nezha",
+      "ninae",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "divination-bagua",
+    "name": "Divination Bagua",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Fortune-telling",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "anatolia",
+      "catania",
+      "dante",
+      "gaitz",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "dual-fish-knives",
+    "name": "Dual Fish Knives",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Listed as \"Dual-Fish Knives\" in one gift guide.",
+    "category": "Cooking",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "bonaventure",
+      "buccar",
+      "catania",
+      "dante",
+      "diego",
+      "esmeralda",
+      "gaitz",
+      "majide",
+      "nuzzuo",
+      "sofia",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": [
+      "buccar",
+      "majide"
+    ]
+  },
+  {
+    "id": "eastern-black-silk",
+    "name": "Eastern Black Silk",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://www.rpgsite.net/guide/21392-fire-emblem-fortunes-weave-part-1-subquest-guide-how-subquests-work-where-to-find",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Fashion",
+    "obtain": "Subquest reward: 'Something a God Eats' (Part I Ch9, ends 11/6)",
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "anatolia",
+      "benditz",
+      "catania",
+      "dadao",
+      "dante",
+      "dietrich",
+      "esmeralda",
+      "fabio",
+      "fianna",
+      "gaitz",
+      "halvin",
+      "leda",
+      "loretta",
+      "ludia",
+      "ninae",
+      "nuzzuo",
+      "nydine",
+      "seteth",
+      "theodora",
+      "tialla",
+      "ultand",
+      "ursula"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": [
+      "halvin"
+    ]
+  },
+  {
+    "id": "eastern-board-game",
+    "name": "Eastern Board Game",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Listed as \"Ebony/Eastern Board Game\" in one gift guide.",
+    "category": "Board games",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "diego",
+      "gaitz",
+      "inyoni",
+      "sirocco",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "eastern-earrings",
+    "name": "Eastern Earrings",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Fashion",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "anatolia",
+      "benditz",
+      "catania",
+      "dietrich",
+      "esmeralda",
+      "fianna",
+      "halvin",
+      "jasmine",
+      "leda",
+      "lilian",
+      "ludia",
+      "mikaela",
+      "olympia",
+      "sirocco",
+      "theodora"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": [
+      "alexandra",
+      "benditz",
+      "catania",
+      "halvin",
+      "leda",
+      "ludia",
+      "olympia"
+    ]
+  },
+  {
+    "id": "eastern-love-story",
+    "name": "Eastern Love Story",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Books",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "anatolia",
+      "ludia"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": [
+      "ludia"
+    ]
+  },
+  {
+    "id": "eastern-tea-leaves",
+    "name": "Eastern Tea Leaves",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Tea",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "anatolia",
+      "benditz",
+      "bonaventure",
+      "catania",
+      "diego",
+      "fabio",
+      "fianna",
+      "inyoni",
+      "lilian",
+      "ludia",
+      "noctula",
+      "nuzzuo",
+      "olympia",
+      "sofia",
+      "theodora",
+      "yang-jie",
+      "zarcone"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": [
+      "benditz",
+      "catania",
+      "ludia",
+      "olympia",
+      "yang-jie",
+      "zarcone"
+    ]
+  },
+  {
+    "id": "ebony-game-board",
+    "name": "Ebony Game Board",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Board games",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "anatolia",
+      "dietrich",
+      "fabio",
+      "gaitz",
+      "loretta",
+      "ninae",
+      "nydine",
+      "simon",
+      "theodora",
+      "ultand",
+      "ursula"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "energizing-ghosh",
+    "name": "Energizing Ghosh",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Who likes it isn't documented yet.",
+    "category": "Fermented drinks",
+    "obtain": null,
+    "price": null,
+    "likedBy": [],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "everyday-scenes",
+    "name": "Everyday Scenes",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Who likes it isn't documented yet.",
+    "category": "Books",
+    "obtain": null,
+    "price": null,
+    "likedBy": [],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "exquisite-ring",
+    "name": "Exquisite Ring",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Fashion",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "benditz",
+      "catania",
+      "dante",
+      "esmeralda",
+      "gaitz",
+      "ninae",
+      "olympia",
+      "orchel",
+      "simon",
+      "talimun",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "flexible-fishing-rod",
+    "name": "Flexible Fishing Rod",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Fishing",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "inyoni",
+      "seteth"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "flower-painting",
+    "name": "Flower Painting",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://www.rpgsite.net/guide/21392-fire-emblem-fortunes-weave-part-1-subquest-guide-how-subquests-work-where-to-find",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Paintings",
+    "obtain": "Subquest reward: 'The Divine Sovereign's Secret' (Part I Ch12, ends 11/27)",
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "anatolia",
+      "benditz",
+      "buccar",
+      "cai",
+      "catania",
+      "dadao",
+      "dante",
+      "diego",
+      "dietrich",
+      "esmeralda",
+      "fabio",
+      "fianna",
+      "gaitz",
+      "halvin",
+      "io",
+      "jasmine",
+      "leda",
+      "loretta",
+      "ludia",
+      "lysander",
+      "mikaela",
+      "nezha",
+      "ninae",
+      "nuzzuo",
+      "olympia",
+      "orchel",
+      "seteth",
+      "simon",
+      "sirocco",
+      "sofia",
+      "theodora",
+      "tialla",
+      "ultand",
+      "ursula"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "fodlan-tea",
+    "name": "Fodlan Tea",
+    "sources": [
+      "https://raiderking.com/?p=26384"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likes merged from a guide entry that grouped \"Morfis/Fodlan Tea\".",
+    "category": "Tea",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "gaitz",
+      "goliath",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "fragrant-pastries",
+    "name": "Fragrant Pastries",
+    "sources": [
+      "https://raiderking.com/?p=26384"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likes merged from a guide entry that grouped \"Simple/Mellow/Fragrant Pastries\". Likes merged from a guide entry that grouped \"Simple/Mellow/Fragrant/Coffee Pastries\".",
+    "category": "Sweets",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "esmeralda",
+      "halvin"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "full-sewing-kit",
+    "name": "Full Sewing Kit",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Who likes it isn't documented yet.",
+    "category": "Fashion",
+    "obtain": null,
+    "price": null,
+    "likedBy": [],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "garum",
+    "name": "Garum",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likes merged from a guide entry that grouped \"Garum/Concentrated/Niiza Garum\". Likes merged from a guide entry that grouped \"Garum/Niiza Garum\".",
+    "category": "Cooking",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "bertrand",
+      "buccar",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "gaudy-bangle",
+    "name": "Gaudy Bangle",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Fashion",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "sirocco"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "ghosh",
+    "name": "Ghosh",
+    "sources": [
+      "https://raiderking.com/?p=26384"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Means any ghosh in the source guide.",
+    "category": "Fermented drinks",
+    "obtain": null,
+    "price": null,
+    "likedBy": [],
+    "dislikedBy": [
+      "tialla"
+    ],
+    "uncertainFor": []
+  },
+  {
+    "id": "ginji-cervi",
+    "name": "Ginji Cervi",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likes merged from a guide entry that grouped \"Weak/Strong/Ginji/Pure-White Cervi\".",
+    "category": "Sweets",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "dadao",
+      "dietrich",
+      "tialla"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "herbal-recipe-guide",
+    "name": "Herbal Recipe Guide",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Cooking",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "benditz",
+      "bonaventure",
+      "dante",
+      "gaitz",
+      "goliath",
+      "jester",
+      "nuzzuo",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "history-of-a-master",
+    "name": "History of a Master",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Books",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "anatolia",
+      "diego",
+      "noctula",
+      "sirocco"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "home-recipe-book",
+    "name": "Home-Recipe Book",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Cooking",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "anatolia",
+      "benditz",
+      "bonaventure",
+      "dante",
+      "fabio",
+      "gaitz",
+      "goliath",
+      "jester",
+      "mikaela",
+      "nuzzuo",
+      "orchel",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "honey-milk",
+    "name": "Honey Milk",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Sweets",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "dietrich"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "honey-pastries",
+    "name": "Honey Pastries",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Who likes it isn't documented yet.",
+    "category": "Sweets",
+    "obtain": null,
+    "price": null,
+    "likedBy": [],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "horse-grooming-kit",
+    "name": "Horse-Grooming Kit",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Horses",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "catania",
+      "dante",
+      "gaitz",
+      "nydine",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "huge-fish-eyeball",
+    "name": "Huge Fish Eyeball",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Fish",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "diego",
+      "jester"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "imitation-medal",
+    "name": "Imitation Medal",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Military",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "gaitz",
+      "jasmine",
+      "nezha",
+      "theodora",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "jade-ghosh",
+    "name": "Jade Ghosh",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likes merged from a guide entry that grouped \"Jade/Secret/Southern/Volcano Ghosh\". Likes merged from a guide entry that grouped \"Jade/Southern/Volcano Ghosh\".",
+    "category": "Fermented drinks",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "gaitz",
+      "jasmine",
+      "jester",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "jade-panther-figure",
+    "name": "Jade Panther Figure",
+    "sources": [
+      "https://raiderking.com/?p=26384"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likes merged from a guide entry that grouped \"Crimson Bull/Jade Panther Figure\".",
+    "category": "Art",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "catania",
+      "dante",
+      "gaitz",
+      "sirocco"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "jamel-milk",
+    "name": "Jamel Milk",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Milk and cervi",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "mu",
+      "tialla"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "joint-relief-gloves",
+    "name": "Joint-Relief Gloves",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Archery",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "benditz",
+      "catania",
+      "dante",
+      "gaitz",
+      "inyoni",
+      "nezha",
+      "nydine",
+      "simon",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "kitten-figurine",
+    "name": "Kitten Figurine",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Animals",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "catania",
+      "nydine"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "legendary-garum",
+    "name": "Legendary Garum",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Cooking",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "jester"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "light-shosh",
+    "name": "Light Shosh",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Who likes it isn't documented yet.",
+    "category": "Fermented drinks",
+    "obtain": null,
+    "price": null,
+    "likedBy": [],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "magic-trick-set",
+    "name": "Magic-Trick Set",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Spirituality",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "anatolia",
+      "bonaventure",
+      "dante"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": [
+      "dante"
+    ]
+  },
+  {
+    "id": "mane-ornament",
+    "name": "Mane Ornament",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://www.rpgsite.net/guide/21392-fire-emblem-fortunes-weave-part-1-subquest-guide-how-subquests-work-where-to-find",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Horses",
+    "obtain": "Subquest reward: 'Knowing More About Him' (Part I Ch4, ends 5/7)",
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "catania",
+      "gaitz"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "mature-dried-cervi",
+    "name": "Mature Dried Cervi",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Who likes it isn't documented yet.",
+    "category": "Milk and cervi",
+    "obtain": null,
+    "price": null,
+    "likedBy": [],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "mature-ghosh",
+    "name": "Mature Ghosh",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Who likes it isn't documented yet.",
+    "category": "Fermented drinks",
+    "obtain": null,
+    "price": null,
+    "likedBy": [],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "mature-shosh",
+    "name": "Mature Shosh",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Who likes it isn't documented yet.",
+    "category": "Fermented drinks",
+    "obtain": null,
+    "price": null,
+    "likedBy": [],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "meaty-delicacy",
+    "name": "Meaty Delicacy",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Meat",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "diego",
+      "nuzzuo",
+      "sofia"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "mellow-pastries",
+    "name": "Mellow Pastries",
+    "sources": [
+      "https://raiderking.com/?p=26384"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likes merged from a guide entry that grouped \"Simple/Mellow/Fragrant Pastries\". Likes merged from a guide entry that grouped \"Simple/Mellow/Fragrant/Coffee Pastries\".",
+    "category": "Sweets",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "esmeralda",
+      "halvin"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "morfis-almanac",
+    "name": "Morfis Almanac",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://www.rpgsite.net/guide/21392-fire-emblem-fortunes-weave-part-1-subquest-guide-how-subquests-work-where-to-find",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Books",
+    "obtain": "Subquest reward: 'The Hunter for Gisco's Treasure' (Part I Ch12, ends 10/24)",
+    "price": null,
+    "likedBy": [
+      "anatolia",
+      "bonaventure",
+      "fabio",
+      "fianna",
+      "gaitz",
+      "mu",
+      "ninae",
+      "noctula",
+      "seteth",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "morfis-tea",
+    "name": "Morfis Tea",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likes merged from a guide entry that grouped \"Morfis/Fodlan Tea\".",
+    "category": "Tea",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "benditz",
+      "dante",
+      "fianna",
+      "gaitz",
+      "goliath",
+      "inyoni",
+      "nuzzuo",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "niiza-garum",
+    "name": "Niiza Garum",
+    "sources": [
+      "https://raiderking.com/?p=26384"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likes merged from a guide entry that grouped \"Garum/Concentrated/Niiza Garum\". Likes merged from a guide entry that grouped \"Garum/Niiza Garum\".",
+    "category": "Cooking",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "buccar",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "odd-vegetable-seeds",
+    "name": "Odd Vegetable Seeds",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Farming",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "nuzzuo",
+      "sofia"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "orgus-coffee",
+    "name": "Orgus Coffee",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likes merged from a guide entry that grouped \"Common/Select/Southern/Orgus Coffee\".",
+    "category": "Coffee",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "anatolia",
+      "diego",
+      "gaitz",
+      "goliath",
+      "jasmine",
+      "jester",
+      "mu",
+      "olympia",
+      "seteth",
+      "sirocco",
+      "ultand",
+      "ursula"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "outdoor-cooking-set",
+    "name": "Outdoor Cooking Set",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Cooking",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "jester",
+      "nuzzuo",
+      "orchel",
+      "sofia",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "pack-of-pastels",
+    "name": "Pack of Pastels",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Crafting",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "benditz",
+      "buccar",
+      "cai",
+      "catania",
+      "dante",
+      "gaitz",
+      "halvin",
+      "sirocco",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "pastry-cookbook",
+    "name": "Pastry Cookbook",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Sweets",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "bonaventure",
+      "dietrich",
+      "jasmine",
+      "jester"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "pegasus-panorama",
+    "name": "Pegasus Panorama",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Paintings",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "anatolia",
+      "benditz",
+      "buccar",
+      "cai",
+      "catania",
+      "centurio",
+      "dante",
+      "diego",
+      "dietrich",
+      "fabio",
+      "fianna",
+      "gaitz",
+      "io",
+      "jasmine",
+      "loretta",
+      "ludia",
+      "lysander",
+      "mu",
+      "nezha",
+      "ninae",
+      "nuzzuo",
+      "nydine",
+      "olympia",
+      "peppe",
+      "theodora",
+      "tialla",
+      "ultand",
+      "ursula"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "pickled-bulbs",
+    "name": "Pickled Bulbs",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://www.rpgsite.net/guide/21392-fire-emblem-fortunes-weave-part-1-subquest-guide-how-subquests-work-where-to-find",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Vegetables",
+    "obtain": "Subquest reward: 'A Taste from Home' (Part I Ch7, ends 9/1)",
+    "price": null,
+    "likedBy": [
+      "tialla"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "pickled-vegetables",
+    "name": "Pickled Vegetables",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Vegetables",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "nuzzuo",
+      "sofia",
+      "zarcone"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "poems-of-the-greats",
+    "name": "Poems of the Greats",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Books",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "bonaventure",
+      "dadao",
+      "dante",
+      "dietrich",
+      "lilian",
+      "ninae",
+      "noctula",
+      "seteth",
+      "yang-jie"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": [
+      "dadao",
+      "yang-jie"
+    ]
+  },
+  {
+    "id": "portrait-of-yu-phas",
+    "name": "Portrait of Yu Phas",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Beauty",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "benditz",
+      "buccar",
+      "cai",
+      "catania",
+      "centurio",
+      "dadao",
+      "dante",
+      "diego",
+      "esmeralda",
+      "fianna",
+      "gaitz",
+      "io",
+      "jester",
+      "leda",
+      "loretta",
+      "ludia",
+      "lysander",
+      "nezha",
+      "ninae",
+      "olympia",
+      "orchel",
+      "peppe",
+      "seteth",
+      "sha-lan",
+      "simon",
+      "sirocco",
+      "tialla",
+      "ultand",
+      "ursula"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "potted-vegetables",
+    "name": "Potted Vegetables",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Vegetables",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "nuzzuo",
+      "tialla"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "protection-figurine",
+    "name": "Protection Figurine",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Listed as \"Kitten/Protection Figurine\" in one gift guide.",
+    "category": "Spirituality",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "anatolia",
+      "bonaventure",
+      "diego",
+      "gaitz",
+      "goliath",
+      "inyoni",
+      "jasmine",
+      "noctula",
+      "nuzzuo",
+      "tialla"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "pure-white-cervi",
+    "name": "Pure-White Cervi",
+    "sources": [
+      "https://raiderking.com/?p=26384"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likes merged from a guide entry that grouped \"Weak/Strong/Ginji/Pure-White Cervi\".",
+    "category": "Sweets",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "dadao",
+      "tialla"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "rancid-garum",
+    "name": "Rancid Garum",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Cooking",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "benditz",
+      "buccar",
+      "cai",
+      "centurio",
+      "dante",
+      "gaitz",
+      "goliath",
+      "peppe",
+      "simon",
+      "ultand"
+    ],
+    "dislikedBy": [
+      "alexandra",
+      "catania",
+      "leda",
+      "loretta",
+      "tialla"
+    ],
+    "uncertainFor": []
+  },
+  {
+    "id": "rare-southern-seeds",
+    "name": "Rare Southern Seeds",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Farming",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "bonaventure",
+      "diego",
+      "fabio",
+      "fianna",
+      "gaitz",
+      "goliath",
+      "inyoni",
+      "mu",
+      "noctula",
+      "nuzzuo",
+      "sirocco",
+      "sofia",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "rare-spices",
+    "name": "Rare Spices",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Spicy food",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "bonaventure",
+      "fianna",
+      "inyoni",
+      "jester",
+      "nuzzuo"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "red-hair-clip",
+    "name": "Red Hair Clip",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": null,
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "benditz",
+      "cai",
+      "catania",
+      "dante",
+      "esmeralda",
+      "gaitz",
+      "halvin",
+      "ludia",
+      "nezha",
+      "ninae",
+      "olympia",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "red-rose-bouquet",
+    "name": "Red-Rose Bouquet",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Listed as \"Red Rose Bouquet\" in one gift guide.",
+    "category": "Flowers",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "dietrich"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": [
+      "dietrich"
+    ]
+  },
+  {
+    "id": "rugged-blade",
+    "name": "Rugged Blade",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Weapons",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "anatolia",
+      "bonaventure",
+      "dadao",
+      "diego",
+      "dietrich",
+      "fabio",
+      "gaitz",
+      "jasmine",
+      "loretta",
+      "mikaela",
+      "nuzzuo",
+      "nydine",
+      "theodora",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "rustic-ghosh",
+    "name": "Rustic Ghosh",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Who likes it isn't documented yet.",
+    "category": "Fermented drinks",
+    "obtain": null,
+    "price": null,
+    "likedBy": [],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "saraminian-sweets",
+    "name": "Saraminian Sweets",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://www.rpgsite.net/guide/21392-fire-emblem-fortunes-weave-part-1-subquest-guide-how-subquests-work-where-to-find",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Sweets",
+    "obtain": "Subquest reward: 'The Divine Sovereign's Secret' (Part I Ch12, ends 11/27)",
+    "price": null,
+    "likedBy": [
+      "dadao",
+      "dietrich",
+      "esmeralda",
+      "jasmine",
+      "loretta",
+      "mu",
+      "nydine",
+      "orchel",
+      "sofia"
+    ],
+    "dislikedBy": [
+      "fianna"
+    ],
+    "uncertainFor": []
+  },
+  {
+    "id": "school-scandal",
+    "name": "School Scandal",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Books",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "bonaventure",
+      "gaitz",
+      "ninae",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "secret-ghosh",
+    "name": "Secret Ghosh",
+    "sources": [
+      "https://raiderking.com/?p=26384"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likes merged from a guide entry that grouped \"Jade/Secret/Southern/Volcano Ghosh\". Likes merged from a guide entry that grouped \"Secret/Southern Ghosh\".",
+    "category": "Fermented drinks",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "anatolia",
+      "jester"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "select-coffee",
+    "name": "Select Coffee",
+    "sources": [
+      "https://raiderking.com/?p=26384"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likes merged from a guide entry that grouped \"Common/Select/Southern Coffee\". Likes merged from a guide entry that grouped \"Common/Select/Southern/Orgus Coffee\".",
+    "category": "Coffee",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "benditz",
+      "catania",
+      "dante",
+      "gaitz",
+      "jester",
+      "ursula"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "sharp-dagger",
+    "name": "Sharp Dagger",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Weapons",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "catania",
+      "dante",
+      "gaitz",
+      "noctula",
+      "nuzzuo",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "sharp-fishhook",
+    "name": "Sharp Fishhook",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Fishing",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "benditz",
+      "bonaventure",
+      "cai",
+      "dante",
+      "gaitz",
+      "seteth",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "shield-portrait",
+    "name": "Shield Portrait",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Paintings",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "benditz",
+      "buccar",
+      "cai",
+      "catania",
+      "centurio",
+      "dante",
+      "diego",
+      "fianna",
+      "gaitz",
+      "guzran",
+      "inyoni",
+      "io",
+      "loretta",
+      "lysander",
+      "mu",
+      "nezha",
+      "ninae",
+      "noctula",
+      "olympia",
+      "orchel",
+      "peppe",
+      "seteth",
+      "simon",
+      "sirocco",
+      "tialla",
+      "ultand",
+      "ursula"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "simple-pastries",
+    "name": "Simple Pastries",
+    "sources": [
+      "https://raiderking.com/?p=26384"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likes merged from a guide entry that grouped \"Simple/Mellow/Fragrant Pastries\". Likes merged from a guide entry that grouped \"Simple/Mellow/Fragrant/Coffee Pastries\".",
+    "category": "Sweets",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "esmeralda",
+      "halvin"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "skin-balm",
+    "name": "Skin Balm",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Fashion",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "catania",
+      "dante",
+      "esmeralda",
+      "gaitz",
+      "halvin",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "smooth-garum",
+    "name": "Smooth Garum",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Who likes it isn't documented yet.",
+    "category": "Cooking",
+    "obtain": null,
+    "price": null,
+    "likedBy": [],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "solomon-coffee",
+    "name": "Solomon Coffee",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Who likes it isn't documented yet.",
+    "category": "Coffee",
+    "obtain": null,
+    "price": null,
+    "likedBy": [],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "southern-coffee",
+    "name": "Southern Coffee",
+    "sources": [
+      "https://raiderking.com/?p=26384"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likes merged from a guide entry that grouped \"Common/Select/Southern Coffee\". Likes merged from a guide entry that grouped \"Common/Select/Southern/Orgus Coffee\".",
+    "category": "Coffee",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "benditz",
+      "catania",
+      "dante",
+      "gaitz",
+      "jester",
+      "ursula"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "southern-ghosh",
+    "name": "Southern Ghosh",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likes merged from a guide entry that grouped \"Jade/Secret/Southern/Volcano Ghosh\". Likes merged from a guide entry that grouped \"Jade/Southern/Volcano Ghosh\". Likes merged from a guide entry that grouped \"Secret/Southern Ghosh\". Likes merged from a guide entry that grouped \"Southern/Volcano Ghosh\".",
+    "category": "Fermented drinks",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "anatolia",
+      "benditz",
+      "dante",
+      "gaitz",
+      "jester",
+      "theodora",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "special-medicine",
+    "name": "Special \"Medicine\"",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Fermented drinks",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "benditz",
+      "buccar",
+      "catania",
+      "gaitz",
+      "goliath",
+      "sha-lan",
+      "ultand"
+    ],
+    "dislikedBy": [
+      "tialla"
+    ],
+    "uncertainFor": []
+  },
+  {
+    "id": "spirit-board-game",
+    "name": "Spirit Board Game",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Board games",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "benditz",
+      "catania",
+      "dante",
+      "gaitz",
+      "ninae",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "strategy-manuscript",
+    "name": "Strategy Manuscript",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Training",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "anatolia",
+      "benditz",
+      "bonaventure",
+      "dadao",
+      "dietrich",
+      "fabio",
+      "goliath",
+      "guzran",
+      "inyoni",
+      "jasmine",
+      "lilian",
+      "ludia",
+      "mikaela",
+      "nezha",
+      "ninae",
+      "noctula",
+      "nuzzuo",
+      "nydine",
+      "seteth",
+      "tobias",
+      "yang-jie"
+    ],
+    "dislikedBy": [
+      "theodora"
+    ],
+    "uncertainFor": [
+      "alexandra",
+      "benditz",
+      "dadao",
+      "guzran",
+      "ludia",
+      "nezha",
+      "ninae",
+      "tobias",
+      "yang-jie"
+    ]
+  },
+  {
+    "id": "strong-cervi",
+    "name": "Strong Cervi",
+    "sources": [
+      "https://raiderking.com/?p=26384"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likes merged from a guide entry that grouped \"Weak/Strong/Ginji/Pure-White Cervi\".",
+    "category": "Milk and cervi",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "dadao",
+      "tialla"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "strong-seasonings",
+    "name": "Strong Seasonings",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Cooking",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "jester",
+      "nuzzuo",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "sturdy-rucksack",
+    "name": "Sturdy Rucksack",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Travel",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "benditz",
+      "dante",
+      "diego",
+      "gaitz",
+      "mikaela",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "sun-ghosh",
+    "name": "Sun Ghosh",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Who likes it isn't documented yet.",
+    "category": "Fermented drinks",
+    "obtain": null,
+    "price": null,
+    "likedBy": [],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "tales-of-adventure",
+    "name": "Tales of Adventure",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Books",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "anatolia",
+      "benditz",
+      "catania",
+      "dadao",
+      "dante",
+      "diego",
+      "esmeralda",
+      "fabio",
+      "gaitz",
+      "goliath",
+      "guzran",
+      "inyoni",
+      "leda",
+      "lilian",
+      "ludia",
+      "mikaela",
+      "mu",
+      "nezha",
+      "ninae",
+      "noctula",
+      "nydine",
+      "olympia",
+      "seteth",
+      "sirocco",
+      "sofia",
+      "tialla",
+      "tobias",
+      "ultand",
+      "yang-jie"
+    ],
+    "dislikedBy": [
+      "nuzzuo"
+    ],
+    "uncertainFor": [
+      "benditz",
+      "fabio",
+      "goliath",
+      "lilian",
+      "mikaela",
+      "nezha",
+      "nydine",
+      "tobias",
+      "yang-jie"
+    ]
+  },
+  {
+    "id": "tales-of-the-arena",
+    "name": "Tales of the Arena",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Books",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "bonaventure",
+      "mikaela",
+      "noctula",
+      "nydine"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "the-knight-s-suitors",
+    "name": "The Knight's Suitors",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Books",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "gaitz",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "the-works-of-dante",
+    "name": "The Works of Dante",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Listed as \"Works of Dante\" in one gift guide.",
+    "category": "Books",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "catania",
+      "dante",
+      "fabio",
+      "gaitz",
+      "mikaela",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "thick-foreign-tome",
+    "name": "Thick Foreign Tome",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Books",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "gaitz",
+      "ninae",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "tome-from-away",
+    "name": "Tome from Away",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Listed as \"Tome from away\" in one gift guide.",
+    "category": "Books",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "anatolia",
+      "bonaventure",
+      "esmeralda",
+      "fabio",
+      "fianna",
+      "gaitz",
+      "jasmine",
+      "mikaela",
+      "ninae",
+      "noctula",
+      "nydine",
+      "tialla",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "trader-s-handbook",
+    "name": "Trader's Handbook",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Who likes it isn't documented yet.",
+    "category": "Books",
+    "obtain": null,
+    "price": null,
+    "likedBy": [],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "training-bracelet",
+    "name": "Training Bracelet",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Who likes it isn't documented yet.",
+    "category": "Training",
+    "obtain": null,
+    "price": null,
+    "likedBy": [],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "training-pillar",
+    "name": "Training Pillar",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Training",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "dietrich",
+      "gaitz",
+      "jasmine",
+      "mikaela",
+      "ultand"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "training-weights",
+    "name": "Training Weights",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Training",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "dietrich",
+      "gaitz",
+      "io",
+      "jasmine",
+      "mikaela",
+      "noctula",
+      "nydine"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "village-recipes",
+    "name": "Village Recipes",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "category": "Cooking",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "nuzzuo"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "volcano-ghosh",
+    "name": "Volcano Ghosh",
+    "sources": [
+      "https://raiderking.com/?p=26384",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likes merged from a guide entry that grouped \"Jade/Secret/Southern/Volcano Ghosh\". Likes merged from a guide entry that grouped \"Jade/Southern/Volcano Ghosh\". Likes merged from a guide entry that grouped \"Southern/Volcano Ghosh\". Likes merged from a guide entry that grouped \"Volcano/Crimson Ghosh\".",
+    "category": "Fermented drinks",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "alexandra",
+      "benditz",
+      "bonaventure",
+      "buccar",
+      "dante",
+      "esmeralda",
+      "fabio",
+      "fianna",
+      "gaitz",
+      "goliath",
+      "guzran",
+      "jester",
+      "kiroc",
+      "leda",
+      "mikaela",
+      "noctula",
+      "nuzzuo",
+      "sirocco",
+      "sofia",
+      "talimun",
+      "tobias",
+      "ultand",
+      "yang-jie"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": [
+      "bonaventure",
+      "fabio",
+      "kiroc",
+      "mikaela",
+      "tobias",
+      "yang-jie"
+    ]
+  },
+  {
+    "id": "weak-cervi",
+    "name": "Weak Cervi",
+    "sources": [
+      "https://raiderking.com/?p=26384"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likes merged from a guide entry that grouped \"Weak/Strong/Ginji/Pure-White Cervi\".",
+    "category": "Milk and cervi",
+    "obtain": null,
+    "price": null,
+    "likedBy": [
+      "dadao",
+      "tialla"
+    ],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "wing-fletching",
+    "name": "Wing Fletching",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Who likes it isn't documented yet.",
+    "category": "Archery",
+    "obtain": null,
+    "price": null,
+    "likedBy": [],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "yarc-milk",
+    "name": "Yarc Milk",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Who likes it isn't documented yet.",
+    "category": "Milk and cervi",
+    "obtain": null,
+    "price": null,
+    "likedBy": [],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "young-ghosh",
+    "name": "Young Ghosh",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Who likes it isn't documented yet.",
+    "category": "Fermented drinks",
+    "obtain": null,
+    "price": null,
+    "likedBy": [],
+    "dislikedBy": [],
+    "uncertainFor": []
+  },
+  {
+    "id": "young-shosh",
+    "name": "Young Shosh",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621535"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Who likes it isn't documented yet.",
+    "category": "Fermented drinks",
+    "obtain": null,
+    "price": null,
+    "likedBy": [],
+    "dislikedBy": [],
+    "uncertainFor": []
+  }
+]

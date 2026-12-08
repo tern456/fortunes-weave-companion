@@ -1,0 +1,244 @@
+{
+  "id": "halvin",
+  "name": "Halvin",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Halvin",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/halvin/",
+    "https://fortunesweave.co.uk/characters/halvin",
+    "https://www.rpgsite.net/guide/21391-fire-emblem-fortunes-weave-recruitment-guide-all-characters-in-game-how-to-recruit-them",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": "rpgsite lists Renown 9 for Cai's Path; turam.dev and fortunesweave.co.uk say 5.",
+  "gender": "female",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Bridal Party of the Pale Raven",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 3,
+      "renown": 5,
+      "note": "Give 10 Dates"
+    },
+    "dietrich": {
+      "supportLevel": 3,
+      "renown": 9,
+      "note": "Give 10 Dates"
+    },
+    "theodora": {
+      "supportLevel": 3,
+      "renown": 7,
+      "note": "Give 10 Dates"
+    },
+    "leda": {
+      "supportLevel": 3,
+      "renown": 7,
+      "note": "Give 10 Dates"
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "hunter",
+  "startingClassName": "Hunter",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 35,
+    "str": 35,
+    "mag": 30,
+    "spd": 45,
+    "dex": 60,
+    "def": 30,
+    "res": 25,
+    "lck": 40,
+    "cha": 35
+  },
+  "skills": {
+    "strengths": [
+      "bows",
+      "riding"
+    ],
+    "weaknesses": [
+      "axes"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Adaptability",
+    "effect": "After combat, grants Hit+2 until end of map. (Max +30)"
+  },
+  "likes": [
+    "street performances",
+    "practicing magic tricks",
+    "cheering crowds",
+    "shopping",
+    "housekeeping"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/7/77/FEFW_Nintendo_Today_Halvin_profile.webp",
+    "file": "FEFW_Nintendo_Today_Halvin_profile.webp",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "fire",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "blizzard",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "cutting-gale",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "bolganone",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      },
+      {
+        "rank": "A",
+        "spell": "ice-blade",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "restore",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "resquia",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "berserk",
+        "status": "unverified"
+      }
+    ],
+    "axes": [
+      {
+        "rank": "D",
+        "art": "half-spike",
+        "status": "unverified"
+      }
+    ],
+    "bows": [
+      {
+        "rank": "D",
+        "art": "warning-shot",
+        "status": "verified"
+      },
+      {
+        "rank": "D",
+        "art": "leg-shot",
+        "status": "verified"
+      },
+      {
+        "rank": "B",
+        "art": "mighty-shot",
+        "status": "verified"
+      }
+    ],
+    "swords": [
+      {
+        "rank": "C",
+        "art": "sunder",
+        "status": "verified"
+      },
+      {
+        "rank": "C",
+        "art": "rend-armor",
+        "status": "verified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Halt Advance",
+      "level": 20,
+      "effect": "After combat, if unit attacked first, inflicts Spd-2 on foe through their next combat."
+    },
+    {
+      "name": "Halt Advance+",
+      "level": 35,
+      "effect": "After combat, if unit attacked first, inflicts Spd-3 on foe throughout their next combat."
+    }
+  ],
+  "birthday": "11/27",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "hunter"
+      ],
+      "specialty": [
+        "archer"
+      ],
+      "advanced": [
+        "forest-knight"
+      ],
+      "master": [
+        "bow-knight"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: Sources differ (union used): turam strengths ['bows', 'riding'] weaknesses []; fortunesweave.co.uk strengths ['bows', 'riding'] weaknesses ['axes'].",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "vanguard",
+    "knightly-senses",
+    "distraction",
+    "steady-shot",
+    "vanguard-plus"
+  ]
+}

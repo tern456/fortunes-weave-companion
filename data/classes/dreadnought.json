@@ -1,0 +1,97 @@
+{
+  "id": "dreadnought",
+  "name": "Dreadnought",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-dreadnought/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "note": null,
+  "tier": "advanced",
+  "group": "green",
+  "unitTypes": [
+    "armored",
+    "infantry"
+  ],
+  "weaponSkills": {
+    "spears": 2,
+    "axes": 2
+  },
+  "otherSkills": {
+    "infantry": 1,
+    "heavyArmor": 3
+  },
+  "abilities": [
+    {
+      "name": "Combat Arts +2",
+      "effect": "Unit can equip +2 combat arts."
+    },
+    {
+      "name": "Strike-Last Def +5",
+      "effect": "If foe attacks first, grants Prt+5 to unit during combat."
+    }
+  ],
+  "mastery": {
+    "name": "Focused Counter",
+    "effect": "If foe attacks first, grants Hit+10 to unit during combat.",
+    "requires": null,
+    "note": null
+  },
+  "growthModifiers": {
+    "hp": 15,
+    "str": 15,
+    "mag": -5,
+    "spd": -10,
+    "dex": 5,
+    "def": 30,
+    "res": -10,
+    "lck": 0,
+    "cha": 5
+  },
+  "statModifiers": {
+    "hp": 5,
+    "str": 3,
+    "mag": 0,
+    "spd": -5,
+    "dex": 0,
+    "def": 9,
+    "res": -1,
+    "lck": 0,
+    "cha": 0
+  },
+  "movementModifier": 0,
+  "exam": {
+    "license": "advanced",
+    "renown": 8,
+    "recommendedLevel": 35,
+    "skillReqs": {
+      "allOf": {
+        "heavyArmor": "D"
+      },
+      "anyOf": {
+        "spears": "B",
+        "axes": "B"
+      }
+    },
+    "note": null
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": null
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": "Available to all once Renown/License requirements met."
+  },
+  "canMount": false,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": null
+}

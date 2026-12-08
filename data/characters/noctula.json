@@ -1,0 +1,267 @@
+{
+  "id": "noctula",
+  "name": "Noctula",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Noctula",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/noctula/",
+    "https://fortunesweave.co.uk/characters/noctula",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "female",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Mercenaries/Unaffiliated",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 1,
+      "renown": 4
+    },
+    "dietrich": {
+      "supportLevel": 1,
+      "renown": 6
+    },
+    "theodora": {
+      "supportLevel": 1,
+      "renown": 3
+    },
+    "leda": {
+      "supportLevel": 3,
+      "renown": 8
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "commoner",
+  "startingClassName": "Commoner",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 50,
+    "str": 45,
+    "mag": 20,
+    "spd": 45,
+    "dex": 40,
+    "def": 40,
+    "res": 20,
+    "lck": 35,
+    "cha": 30
+  },
+  "skills": {
+    "strengths": [
+      "axes",
+      "gauntlets",
+      "infantry"
+    ],
+    "weaknesses": [
+      "whiteMagic",
+      "blackMagic",
+      "swords"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Warrior's Clarity",
+    "effect": "After combat, grants Avo+3 until unit's next phase"
+  },
+  "likes": [
+    "Urban life",
+    "urban people",
+    "fist-fighting",
+    "training"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/0/02/FEFW_Noctula_portrait.png",
+    "file": "FEFW_Noctula_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "thunder",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "blizzard",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "thoron",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "ice-blade",
+        "status": "unverified"
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "laia",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "nosferatu",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "freeze",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "barrier",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "silence",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "swords": [
+      {
+        "rank": "D",
+        "art": "wrath-strike",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "art": "shadow-gambit",
+        "status": "unverified"
+      }
+    ],
+    "spears": [
+      {
+        "rank": "D",
+        "art": "flowing-spear",
+        "status": "unverified"
+      },
+      {
+        "rank": "D",
+        "art": "jab",
+        "status": "unverified"
+      },
+      {
+        "rank": "D",
+        "art": "graceful-blow",
+        "status": "unverified"
+      }
+    ],
+    "axes": [
+      {
+        "rank": "D",
+        "art": "spike",
+        "status": "unverified"
+      },
+      {
+        "rank": "D",
+        "art": "enrage",
+        "status": "unverified"
+      }
+    ],
+    "bows": [
+      {
+        "rank": "D",
+        "art": "warning-shot",
+        "status": "unverified"
+      }
+    ],
+    "gauntlets": [
+      {
+        "rank": "D",
+        "art": "mighty-fist",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "art": "fading-blow",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "art": "battle-rush",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Attuned",
+      "level": 20,
+      "effect": "When Warrior's Clarity triggers, grants Avo+10 until unit's next phase. Trigger % = 10."
+    },
+    {
+      "name": "Attuned+",
+      "level": 35,
+      "effect": "When Warrior's Clarity triggers, grants Avo+10 until unit's next phase. Trigger % = 20."
+    }
+  ],
+  "birthday": "12/17",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "gladiator"
+      ],
+      "specialty": [
+        "brigand"
+      ],
+      "advanced": [
+        "warrior"
+      ],
+      "master": [
+        "battlemaster"
+      ]
+    }
+  },
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "dodge",
+    "rein",
+    "distraction",
+    "close-quarters",
+    "rein-plus",
+    "dodge-plus",
+    "fists-lv-3"
+  ]
+}

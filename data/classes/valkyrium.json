@@ -1,0 +1,104 @@
+{
+  "id": "valkyrium",
+  "name": "Valkyrium",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-valkyrium/",
+    "https://fortunesweave.co.uk/classes/valkyrium",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624171"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "spoiler": {
+    "part": 3
+  },
+  "note": null,
+  "tier": "master",
+  "group": "purple",
+  "unitTypes": [
+    "cavalry"
+  ],
+  "weaponSkills": {
+    "blackMagic": 3,
+    "whiteMagic": 2
+  },
+  "otherSkills": {
+    "riding": 2
+  },
+  "abilities": [
+    {
+      "name": "Mount/Dismount",
+      "effect": "Allows use of Mount and Dismount commands."
+    },
+    {
+      "name": "Magic Heal +10",
+      "effect": "When healing an ally with magic, restores +10 HP."
+    },
+    {
+      "name": "Magic Hit +5",
+      "effect": "When equipped with magic, grants Hit+5."
+    }
+  ],
+  "mastery": {
+    "name": "Song of Calm",
+    "effect": null,
+    "requires": null,
+    "note": "Name conflict: FEWiki class list says 'Song of Calm'; turam.dev says 'Song of Courage'. Effect undocumented."
+  },
+  "growthModifiers": {
+    "hp": 10,
+    "str": 0,
+    "mag": 15,
+    "spd": 5,
+    "dex": 5,
+    "def": 5,
+    "res": 10,
+    "lck": 15,
+    "cha": 10
+  },
+  "statModifiers": {
+    "hp": 2,
+    "str": 0,
+    "mag": 2,
+    "spd": 2,
+    "dex": 3,
+    "def": 2,
+    "res": 3,
+    "lck": 0,
+    "cha": 2
+  },
+  "movementModifier": 3,
+  "exam": {
+    "license": "master",
+    "renown": null,
+    "recommendedLevel": 45,
+    "skillReqs": {
+      "allOf": {
+        "riding": "D"
+      },
+      "anyOf": {
+        "whiteMagic": "A",
+        "blackMagic": "A"
+      }
+    },
+    "note": "Master tier available in Part III; no Renown level documented."
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": "Goliath cannot take this class: his personal ability 'Heavyweight Class' says 'Unit cannot change to cavalry or flying.'"
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": "Unlocks after Jura's Temple Restoration in Part III. Part III: rebuild Jura's temple, accept the quest, recover the glowing item at Dagsion's top level and return it (turam.dev). (Fire Emblem Wiki's unlock column names Eshmel.)"
+  },
+  "canMount": true,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": null
+}

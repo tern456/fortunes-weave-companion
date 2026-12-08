@@ -1,0 +1,233 @@
+{
+  "id": "ludia",
+  "name": "Ludia",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Ludia",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/ludia/",
+    "https://fortunesweave.co.uk/characters/ludia",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "female",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Tale of the Moon",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 3,
+      "renown": 9,
+      "note": "Complete recruitment quest"
+    },
+    "dietrich": {
+      "supportLevel": 3,
+      "renown": 9,
+      "note": "Complete recruitment quest"
+    },
+    "theodora": {
+      "supportLevel": 3,
+      "renown": 7,
+      "note": "Complete recruitment quest"
+    },
+    "leda": {
+      "supportLevel": 3,
+      "renown": 7,
+      "note": "Complete recruitment quest"
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": null,
+  "startingClassName": null,
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 40,
+    "str": 35,
+    "mag": 20,
+    "spd": 55,
+    "dex": 45,
+    "def": 30,
+    "res": 20,
+    "lck": 30,
+    "cha": 30
+  },
+  "skills": {
+    "strengths": [
+      "infantry",
+      "spears",
+      "swords"
+    ],
+    "weaknesses": [
+      "axes",
+      "blackMagic"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Falcon",
+    "effect": "If unit attacks first, grants AS+3 during combat"
+  },
+  "likes": [
+    "writing stories",
+    "appreciating art",
+    "discussing love",
+    "shopping"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/5/55/FEFW_Nintendo_Today_Ludia_profile.webp",
+    "file": "FEFW_Nintendo_Today_Ludia_profile.webp",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "wind",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "cutting-gale",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      },
+      {
+        "rank": "A",
+        "spell": "thoron",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "laia",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "nosferatu",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "berserk",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "swords": [
+      {
+        "rank": "D",
+        "art": "wrath-strike",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "art": "haze-slice",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "gale-blow",
+        "status": "unverified"
+      }
+    ],
+    "axes": [
+      {
+        "rank": "D",
+        "art": "half-spike",
+        "status": "unverified"
+      }
+    ],
+    "bows": [
+      {
+        "rank": "D",
+        "art": "curved-shot",
+        "status": "unverified"
+      }
+    ],
+    "gauntlets": [
+      {
+        "rank": "D",
+        "art": "mighty-fist",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Perception",
+      "level": 20,
+      "effect": "If unit can make a follow-up, grants Avo+10 during combat."
+    },
+    {
+      "name": "Perception+",
+      "level": 35,
+      "effect": "If unit can make a follow-up, grants Avo+20 during combat."
+    }
+  ],
+  "birthday": "9/30",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "gladiator"
+      ],
+      "specialty": [
+        "myrmidon"
+      ],
+      "advanced": [
+        "shido"
+      ],
+      "master": [
+        "swordmaster"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: Sources differ (union used): turam strengths ['infantry', 'swords'] weaknesses ['axes', 'blackMagic']; fortunesweave.co.uk strengths ['infantry', 'spears', 'swords'] weaknesses ['axes', 'blackMagic'].",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "evasion",
+    "close-quarters",
+    "sniper-evasion"
+  ]
+}

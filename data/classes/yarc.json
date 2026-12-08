@@ -1,0 +1,40 @@
+{
+  "id": "yarc",
+  "name": "Yarc",
+  "sources": [
+    "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/classes",
+    "https://fireemblemwiki.org/wiki/Bonus_damage"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "note": "Described as 'a beast class'.",
+  "tier": "enemy",
+  "group": null,
+  "unitTypes": [
+    "monster",
+    "beast"
+  ],
+  "weaponSkills": {},
+  "otherSkills": {},
+  "abilities": [],
+  "mastery": null,
+  "growthModifiers": null,
+  "statModifiers": null,
+  "movementModifier": null,
+  "exam": null,
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": null
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": null
+  },
+  "canMount": false,
+  "enemyOnly": true,
+  "keyStats": null,
+  "growthConflicts": null
+}

@@ -1,0 +1,158 @@
+{
+  "id": "tobias",
+  "name": "Tobias",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Tobias",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/tobias/",
+    "https://fortunesweave.co.uk/characters/tobias",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Megaira's Beacon",
+  "routes": [
+    "theodora"
+  ],
+  "recruitment": {
+    "cai": null,
+    "dietrich": null,
+    "theodora": {
+      "auto": true
+    },
+    "leda": null
+  },
+  "laterRecruitment": null,
+  "startingClass": "noble",
+  "startingClassName": "Noble",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 55,
+    "str": 60,
+    "mag": 15,
+    "spd": 25,
+    "dex": 30,
+    "def": 45,
+    "res": 20,
+    "lck": 40,
+    "cha": 35
+  },
+  "skills": {
+    "strengths": [
+      "axes",
+      "heavyArmor",
+      "riding"
+    ],
+    "weaknesses": [
+      "swords"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Power Arts",
+    "effect": "Grants Atk+3 when attacking with a combat art"
+  },
+  "likes": [
+    "alcohol",
+    "fighting",
+    "singing",
+    "socializing"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/0/0b/FEFW_Tobias_portrait.png",
+    "file": "FEFW_Tobias_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "thunder",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "blizzard",
+        "status": "unverified"
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "laia",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "nosferatu",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "All-Out Attack",
+      "level": 20,
+      "effect": "Multiplies damage by 1.3 when attacking with a combat art. Trigger % = 30."
+    },
+    {
+      "name": "All-Out Attack+",
+      "level": 35,
+      "effect": "Multiplies damage by 1.5 when attacking with a combat art. Trigger % = 30."
+    }
+  ],
+  "birthday": "2/6",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "gladiator"
+      ],
+      "specialty": [
+        "armored-ornius-rider"
+      ],
+      "advanced": [
+        "cataphract"
+      ],
+      "master": [
+        "great-knight"
+      ]
+    }
+  },
+  "skillConflicts": "strengths: Game8 axes,heavyArmor,riding vs turam.dev/fortunesweave.co.uk/FE Wiki axes,riding",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "read-the-winds",
+    "knightly-senses",
+    "avoid-fatality",
+    "build-plus5",
+    "threaten-plus",
+    "close-quarters-plus",
+    "axefaire"
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "id": "io",
+  "name": "Io",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Io",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/io/",
+    "https://fortunesweave.co.uk/characters/io",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": "Fights with his horse Rocinan.",
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Mercenaries/Unaffiliated",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 3,
+      "renown": 10,
+      "note": "Pay 4,000G"
+    },
+    "dietrich": {
+      "supportLevel": 2,
+      "renown": 3,
+      "note": "Pay 800G"
+    },
+    "theodora": {
+      "supportLevel": 3,
+      "renown": 10,
+      "note": "Pay 4,000G"
+    },
+    "leda": {
+      "supportLevel": 1,
+      "renown": 6,
+      "note": "Pay 1,500G"
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "light-cavalry",
+  "startingClassName": "Light Cavalry",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 45,
+    "str": 40,
+    "mag": 25,
+    "spd": 35,
+    "dex": 45,
+    "def": 40,
+    "res": 25,
+    "lck": 35,
+    "cha": 35
+  },
+  "skills": {
+    "strengths": [
+      "axes",
+      "riding",
+      "spears"
+    ],
+    "weaknesses": [
+      "whiteMagic",
+      "flying"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "With My Steed",
+    "effect": "If unit attacks first, grants Shld+3, Ddg+30 during combat"
+  },
+  "likes": [
+    "Chivalry",
+    "independence",
+    "caring for his horse Rocinan"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/6/67/FEFW_Nintendo_Today_Io_profile.webp",
+    "file": "FEFW_Nintendo_Today_Io_profile.webp",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": "FE Wiki page notes Cai route 'Moderate negotiation'; KeenGamer says Pay 4,000G.",
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "fire",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "thunder",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "bolganone",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "thoron",
+        "status": "unverified"
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "laia",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "restore",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "seraphim",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Mounted Push",
+      "level": 20,
+      "effect": "(Cavalry) If unit attacks first, grants Hit+10 during combat."
+    },
+    {
+      "name": "Mounted Push+",
+      "level": 35,
+      "effect": "(Cavalry) If unit attacks first, grants Hit+10, Atk+3 during combat."
+    }
+  ],
+  "birthday": "3/21",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "gladiator"
+      ],
+      "specialty": [
+        "light-cavalry"
+      ],
+      "advanced": [
+        "bardinger"
+      ],
+      "master": [
+        "orichalda"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: Sources differ (union used): turam strengths ['axes', 'riding', 'spears'] weaknesses []; fortunesweave.co.uk strengths ['axes', 'riding', 'spears'] weaknesses ['whiteMagic', 'flying'].",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "read-the-winds",
+    "vanguard",
+    "bows-lv-1",
+    "flitting-flier",
+    "axes-lv-1",
+    "knightly-senses",
+    "swords-lv-1",
+    "evasion",
+    "spears-lv-3",
+    "threaten",
+    "armored-move",
+    "counter-cavalry",
+    "attack-formation-plus",
+    "spearblock",
+    "vanguard-plus",
+    "cavalry-move"
+  ]
+}

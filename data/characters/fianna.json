@@ -1,0 +1,222 @@
+{
+  "id": "fianna",
+  "name": "Fianna",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Fianna",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/fianna/",
+    "https://fortunesweave.co.uk/characters/fianna",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "female",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Tale of the Moon",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 3,
+      "renown": 8,
+      "note": "Pay 3,000G"
+    },
+    "dietrich": {
+      "supportLevel": 3,
+      "renown": 7,
+      "note": "Pay 3,000G"
+    },
+    "theodora": {
+      "supportLevel": 3,
+      "renown": 9,
+      "note": "Pay 3,000G"
+    },
+    "leda": {
+      "supportLevel": 3,
+      "renown": 5,
+      "note": "Pay 3,000G"
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "commoner",
+  "startingClassName": "Commoner",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 30,
+    "str": 35,
+    "mag": 55,
+    "spd": 30,
+    "dex": 40,
+    "def": 20,
+    "res": 45,
+    "lck": 25,
+    "cha": 40
+  },
+  "skills": {
+    "strengths": [
+      "whiteMagic",
+      "blackMagic",
+      "riding"
+    ],
+    "weaknesses": [
+      "gauntlets",
+      "swords"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Graceful Light",
+    "effect": "When healing ally with magic, reduces cost to 0. Trigger % = Lck"
+  },
+  "likes": [
+    "Poetry",
+    "spicy food",
+    "coffee",
+    "trustworthy people"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/c/c4/FEFW_Nintendo_Today_Fianna_profile.webp",
+    "file": "FEFW_Nintendo_Today_Fianna_profile.webp",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "fire",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "thunder",
+        "status": "unmarked",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "bolganone",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "thoron",
+        "status": "unverified"
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "unmarked",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "seraphim",
+        "status": "unmarked",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "recover",
+        "status": "unmarked",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "regenera",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "S",
+        "spell": "rescue",
+        "status": "unverified"
+      }
+    ],
+    "support": [
+      {
+        "rank": "D",
+        "art": "lend-magic",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Gift of Faith",
+      "level": 20,
+      "effect": "When healing an ally with magic, restores +20 HP. Trigger % = Lck."
+    },
+    {
+      "name": "Gift of Faith+",
+      "level": 35,
+      "effect": "When healing an ally with magic, restores +30 HP. Trigger % = Lck."
+    }
+  ],
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "diviner"
+      ],
+      "specialty": [
+        "priest"
+      ],
+      "advanced": [
+        "bishop"
+      ],
+      "master": [
+        "wiseman"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: Sources differ (union used): turam strengths ['whiteMagic', 'blackMagic'] weaknesses ['gauntlets', 'swords']; fortunesweave.co.uk strengths ['whiteMagic', 'blackMagic', 'riding'] weaknesses ['gauntlets', 'swords'].",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "vanguard",
+    "knightly-senses",
+    "vanguard-plus"
+  ],
+  "bloodmarks": [
+    {
+      "name": "Diadem of Revival",
+      "crest": "Fraldarius",
+      "effect": "Restores a little HP to unit when attacking. Trigger % = 20."
+    }
+  ]
+}

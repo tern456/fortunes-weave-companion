@@ -1,0 +1,105 @@
+{
+  "id": "elephant-rider",
+  "name": "Elephant Rider",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-elephant-rider/",
+    "https://fortunesweave.co.uk/classes",
+    "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/classes"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": "Mov: fortunesweave.co.uk gives 5 (modifier 1); turam.dev gives 0.",
+  "note": "Occupies a 2x2 square and can attack multiple enemies in its path (Serenes Forest Direct analysis).",
+  "tier": "advanced",
+  "group": "green",
+  "unitTypes": [
+    "cavalry"
+  ],
+  "weaponSkills": {},
+  "otherSkills": {
+    "riding": 2
+  },
+  "abilities": [
+    {
+      "name": "War-Elephant Boots",
+      "effect": "Unit takes half damage when attacked. Unit cannot avoid attacks."
+    },
+    {
+      "name": "Elephant Tactics",
+      "effect": "Allows use of Mount and Dismount commands. Allows use of the Heavy Charge command."
+    },
+    {
+      "name": "Elephant Rider's Path",
+      "effect": "Unit's growth rates increases with level."
+    }
+  ],
+  "mastery": {
+    "name": "Elephant Vanguard",
+    "effect": "If unit is an elephant rider, grants Hit+10.",
+    "requires": "mounted",
+    "note": "Effect text conditions on being an elephant rider; FEWiki tags it 'Cavalry'."
+  },
+  "growthModifiers": {
+    "hp": 20,
+    "str": 10,
+    "mag": -5,
+    "spd": -10,
+    "dex": 20,
+    "def": 15,
+    "res": -5,
+    "lck": 5,
+    "cha": 10
+  },
+  "statModifiers": {
+    "hp": 10,
+    "str": 2,
+    "mag": 0,
+    "spd": -5,
+    "dex": 3,
+    "def": 7,
+    "res": 0,
+    "lck": 0,
+    "cha": 3
+  },
+  "movementModifier": 0,
+  "exam": {
+    "license": "elephant",
+    "renown": null,
+    "recommendedLevel": 35,
+    "skillReqs": {
+      "allOf": {
+        "riding": "C"
+      },
+      "anyOf": {}
+    },
+    "note": "Uses an Elephant License (Game8), not an Advanced License."
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": "Goliath cannot take this class: his personal ability 'Heavyweight Class' says 'Unit cannot change to cavalry or flying.'"
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": "FEWiki unlock column shows 'Part X' (placeholder). Requires the Salamis War Elephant mount (sub-quest reward per fortunesweave.co.uk); exact quest undocumented."
+  },
+  "canMount": true,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": {
+    "spd": {
+      "serenesforest": -10,
+      "keengamer": 20
+    },
+    "dex": {
+      "serenesforest": 20,
+      "keengamer": -10
+    }
+  }
+}

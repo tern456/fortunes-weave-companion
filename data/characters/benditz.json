@@ -1,0 +1,172 @@
+{
+  "id": "benditz",
+  "name": "Benditz",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Benditz",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/benditz/",
+    "https://fortunesweave.co.uk/characters/benditz",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune's_Weave",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": "Personal ability references charioteer class.",
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": null,
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 3,
+      "renown": 9
+    },
+    "dietrich": {
+      "supportLevel": 2,
+      "renown": 7
+    },
+    "theodora": {
+      "supportLevel": 1,
+      "renown": 8
+    },
+    "leda": {
+      "supportLevel": 3,
+      "renown": 7
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "charioteer",
+  "startingClassName": "Charioteer",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 50,
+    "str": 35,
+    "mag": 20,
+    "spd": 35,
+    "dex": 50,
+    "def": 35,
+    "res": 25,
+    "lck": 30,
+    "cha": 35
+  },
+  "skills": {
+    "strengths": [
+      "authority",
+      "bows",
+      "riding"
+    ],
+    "weaknesses": [
+      "infantry"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Wheeled Warrior",
+    "effect": "If unit is a charioteer, grants Hit+20"
+  },
+  "likes": [
+    "the Great August's tactics",
+    "up-and-coming young people",
+    "lecturing young people",
+    "reading"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/7/72/FEFW_Benditz_portrait.png",
+    "file": "FEFW_Benditz_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "wind",
+        "status": "unverified"
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "laia",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "physic",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "bows": [
+      {
+        "rank": "B",
+        "art": "spiral-shot",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "encloser",
+        "status": "unverified"
+      }
+    ],
+    "support": [
+      {
+        "rank": "D",
+        "art": "lend-dexterity",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Chariot Stagger",
+      "level": 20,
+      "effect": "If unit is a charioteer, grants +1 uses to staggering blows."
+    },
+    {
+      "name": "Chariot Stagger+",
+      "level": 35,
+      "effect": "If unit is charioteer, grants +2 uses to staggering blows."
+    }
+  ],
+  "birthday": "2/17",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "specialty": [
+        "charioteer"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: Sources differ (union used): turam strengths ['bows', 'riding'] weaknesses []; fortunesweave.co.uk strengths ['bows', 'riding'] weaknesses ['infantry']. Also has Authority as a strength (not in app skill set; omitted).",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "vanguard",
+    "knightly-senses",
+    "vanguard-plus"
+  ]
+}

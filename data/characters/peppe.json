@@ -1,0 +1,192 @@
+{
+  "id": "peppe",
+  "name": "Peppe",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Peppe",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/peppe/",
+    "https://fortunesweave.co.uk/characters/peppe",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": null,
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 1,
+      "renown": 9,
+      "note": "Clear Bertrand's Paralogue"
+    },
+    "dietrich": {
+      "supportLevel": 3,
+      "renown": 8,
+      "note": "Clear Bertrand's Paralogue"
+    },
+    "theodora": {
+      "supportLevel": 2,
+      "renown": 7,
+      "note": "Clear Bertrand's Paralogue"
+    },
+    "leda": null
+  },
+  "laterRecruitment": null,
+  "startingClass": "noble",
+  "startingClassName": "Noble",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 30,
+    "str": 30,
+    "mag": 25,
+    "spd": 60,
+    "dex": 45,
+    "def": 30,
+    "res": 30,
+    "lck": 45,
+    "cha": 30
+  },
+  "skills": {
+    "strengths": [
+      "bows",
+      "infantry",
+      "swords"
+    ],
+    "weaknesses": [
+      "whiteMagic"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Hunter's Snare",
+    "effect": "In enemy's phase, if foe is damaged, unit attacks first. Trigger % = 30"
+  },
+  "likes": [
+    "Spirits",
+    "the sun",
+    "his homeland",
+    "hunting",
+    "observing citizens"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/e/ea/FEFW_Nintendo_Today_Peppe_profile.webp",
+    "file": "FEFW_Nintendo_Today_Peppe_profile.webp",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "wind",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "blizzard",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "cutting-gale",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      },
+      {
+        "rank": "A",
+        "spell": "ice-blade",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "laia",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "torch",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "seraphim",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "King's Majesty",
+      "level": 20,
+      "effect": "If foe is damaged, grants Atk+2, Crit+5 during combat."
+    },
+    {
+      "name": "King's Majesty+",
+      "level": 35,
+      "effect": "If foe is damaged, grants Atk+4, Crit+10 during combat."
+    }
+  ],
+  "birthday": "8/30",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "hunter"
+      ],
+      "specialty": [
+        "archer"
+      ],
+      "advanced": [
+        "sniper"
+      ],
+      "master": [
+        "swordmaster"
+      ]
+    }
+  },
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "evasion"
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "id": "anatolia",
+  "name": "Anatolia",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Anatolia",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fireemblemwiki.org/w/index.php?title=Anatolia/Stats&action=raw",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/anatolia/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "spoiler": {
+    "part": 3
+  },
+  "notes": null,
+  "gender": "female",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Bridal Party of the Pale Raven",
+  "routes": [],
+  "recruitment": null,
+  "laterRecruitment": {
+    "part": 3,
+    "text": "Part III: Salvation, First Section - joins automatically. Complete Anatolia's Paralogue in Part I to be safe."
+  },
+  "startingClass": "diviner",
+  "startingClassName": "Diviner",
+  "startingLevel": null,
+  "baseStats": {
+    "hp": 29,
+    "str": 9,
+    "mag": 17,
+    "spd": 15,
+    "dex": 12,
+    "def": 9,
+    "res": 11,
+    "lck": 10,
+    "cha": 13,
+    "bld": 1
+  },
+  "growths": {
+    "hp": 40,
+    "str": 35,
+    "mag": 50,
+    "spd": 50,
+    "dex": 45,
+    "def": 35,
+    "res": 40,
+    "lck": 40,
+    "cha": 50
+  },
+  "skills": {
+    "strengths": [
+      "gauntlets",
+      "infantry",
+      "blackMagic"
+    ],
+    "weaknesses": [
+      "heavyArmor"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Celestial Flow",
+    "effect": "Grants Avo+3"
+  },
+  "likes": [
+    "hexagram divination",
+    "round objects",
+    "training in martial arts"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/1/13/FEFW_Anatolia_portrait.png",
+    "file": "FEFW_Anatolia_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Joins outside the Part I recruitment table",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "fire",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "D",
+        "spell": "glass-wheel",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "thunder",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "wandering-wall",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "earths-jaws",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "sword-of-judgment",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "glass-wheel",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "bolganone",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "thoron",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "silence",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "warp",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Continuum",
+      "level": 35,
+      "effect": "When unit avoid an attack, restores 5 HP to unit."
+    },
+    {
+      "name": "Continuum+",
+      "level": 50,
+      "effect": "When unit avoid an attack, restores 10 HP to unit."
+    }
+  ],
+  "birthday": "7/7",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "advanced": [
+        "ovate"
+      ],
+      "master": [
+        "druid"
+      ],
+      "divine": [
+        "the-avatar"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: Wiki values used (strengths ['gauntlets', 'blackMagic', 'infantry'], weaknesses ['heavyArmor']); turam: ['gauntlets', 'infantry', 'blackMagic'] / []; fortunesweave.co.uk: [] / []. Base stats are her guest-combatant stats (Part I: Cai's Path Chapter 5) from Fire Emblem Wiki; displayed values include Diviner class modifier (personal Mag 16, Res 10); Dex excludes +10 from Seven-Star Engine. startingClass Diviner is that guest-join class; turam.dev/co.uk only give recommended paths (Ovate -> Druid / Ovate -> Wiseman).",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "baseStatsAt": {
+    "level": 11,
+    "class": "Diviner"
+  },
+  "passives": [
+    "white-magic-lv-1",
+    "dodge",
+    "evasion",
+    "black-magic-lv-3",
+    "dodge-plus",
+    "meridian-expansion",
+    "fists-lv-3"
+  ]
+}

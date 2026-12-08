@@ -1,0 +1,99 @@
+{
+  "id": "warrior",
+  "name": "Warrior",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-warrior/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "note": null,
+  "tier": "advanced",
+  "group": "red",
+  "unitTypes": [
+    "infantry"
+  ],
+  "weaponSkills": {
+    "swords": 2,
+    "axes": 3,
+    "gauntlets": 2
+  },
+  "otherSkills": {
+    "infantry": 1
+  },
+  "abilities": [
+    {
+      "name": "Combat Arts +2",
+      "effect": "Unit can equip +2 combat arts."
+    },
+    {
+      "name": "Axe Hit +5",
+      "effect": "When equipped with an axe, grants Hit+5."
+    },
+    {
+      "name": "Brawl Hit +5",
+      "effect": "When equipped with gauntlets, grants Hit+5."
+    }
+  ],
+  "mastery": {
+    "name": "Practiced Art",
+    "effect": "Grants Hit+10 when attacking with a combat art.",
+    "requires": null,
+    "note": null
+  },
+  "growthModifiers": {
+    "hp": 20,
+    "str": 20,
+    "mag": -5,
+    "spd": 0,
+    "dex": 0,
+    "def": 5,
+    "res": -5,
+    "lck": 0,
+    "cha": 5
+  },
+  "statModifiers": {
+    "hp": 4,
+    "str": 4,
+    "mag": 0,
+    "spd": 1,
+    "dex": 0,
+    "def": 0,
+    "res": 0,
+    "lck": 0,
+    "cha": 0
+  },
+  "movementModifier": 1,
+  "exam": {
+    "license": "advanced",
+    "renown": 8,
+    "recommendedLevel": 35,
+    "skillReqs": {
+      "allOf": {},
+      "anyOf": {
+        "swords": "B",
+        "axes": "B",
+        "gauntlets": "B"
+      }
+    },
+    "note": null
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": null
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": "Available to all once Renown/License requirements met."
+  },
+  "canMount": false,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": null
+}

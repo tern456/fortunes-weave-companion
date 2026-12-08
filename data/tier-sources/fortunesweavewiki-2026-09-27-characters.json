@@ -1,0 +1,365 @@
+{
+  "id": "fortunesweavewiki-2026-09-27-characters",
+  "site": "fortunesweavewiki.wiki",
+  "url": "https://www.fortunesweavewiki.wiki/classes/Fortune-s-Weave-best-class",
+  "date": "2026-09-27",
+  "kind": "character",
+  "focus": "overall",
+  "weight": 0.5,
+  "enabled": false,
+  "difficulty": null,
+  "phase": "part1-2",
+  "gameVersion": "1.0.1",
+  "notes": "Community character tier list from a look-alike wiki. Stored but disabled: the plan's character consensus uses Pocket Tactics, KeenGamer and Game8 only. Enable it on the Tier lists screen to include it at half weight.",
+  "entries": [
+    {
+      "name": "Esmeralda",
+      "ids": [
+        "esmeralda"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Leda",
+      "ids": [
+        "leda"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Theodora",
+      "ids": [
+        "theodora"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Cai",
+      "ids": [
+        "cai"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Sirocco",
+      "ids": [
+        "sirocco"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Dietrich",
+      "ids": [
+        "dietrich"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Eshmel",
+      "ids": [
+        "eshmel"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Guzran",
+      "ids": [
+        "guzran"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Orchel",
+      "ids": [
+        "orchel"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Mu",
+      "ids": [
+        "mu"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Bonaventure",
+      "ids": [
+        "bonaventure"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Olympia",
+      "ids": [
+        "olympia"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Nezha",
+      "ids": [
+        "nezha"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Sofia",
+      "ids": [
+        "sofia"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Noctula",
+      "ids": [
+        "noctula"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Lilian",
+      "ids": [
+        "lilian"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Peter",
+      "ids": [
+        "peter"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Anatolia",
+      "ids": [
+        "anatolia"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Loretta",
+      "ids": [
+        "loretta"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Talimun",
+      "ids": [
+        "talimun"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Bertrand",
+      "ids": [
+        "bertrand"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Hong Hua",
+      "ids": [
+        "hong-hua"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Fabio",
+      "ids": [
+        "fabio"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Ultand",
+      "ids": [
+        "ultand"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Alexandra",
+      "ids": [
+        "alexandra"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Lysander",
+      "ids": [
+        "lysander"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Tobias",
+      "ids": [
+        "tobias"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Ursula",
+      "ids": [
+        "ursula"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Catania",
+      "ids": [
+        "catania"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "(and more - page truncates)",
+      "ids": [],
+      "letter": "B"
+    },
+    {
+      "name": "Ninae",
+      "ids": [
+        "ninae"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Dadao",
+      "ids": [
+        "dadao"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Mikaela",
+      "ids": [
+        "mikaela"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Dante",
+      "ids": [
+        "dante"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Diego",
+      "ids": [
+        "diego"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Fianna",
+      "ids": [
+        "fianna"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Sha Lan",
+      "ids": [
+        "sha-lan"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Io",
+      "ids": [
+        "io"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Seteth",
+      "ids": [
+        "seteth"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Majide",
+      "ids": [
+        "majide"
+      ],
+      "letter": "D"
+    },
+    {
+      "name": "Peppe",
+      "ids": [
+        "peppe"
+      ],
+      "letter": "D"
+    },
+    {
+      "name": "Zarcone",
+      "ids": [
+        "zarcone"
+      ],
+      "letter": "D"
+    },
+    {
+      "name": "Yang Jie",
+      "ids": [
+        "yang-jie"
+      ],
+      "letter": "D"
+    },
+    {
+      "name": "Jasmine",
+      "ids": [
+        "jasmine"
+      ],
+      "letter": "D"
+    },
+    {
+      "name": "Kiroc",
+      "ids": [
+        "kiroc"
+      ],
+      "letter": "D"
+    },
+    {
+      "name": "Nydine",
+      "ids": [
+        "nydine"
+      ],
+      "letter": "D"
+    },
+    {
+      "name": "Benditz",
+      "ids": [
+        "benditz"
+      ],
+      "letter": "D"
+    },
+    {
+      "name": "Halvin",
+      "ids": [
+        "halvin"
+      ],
+      "letter": "D"
+    },
+    {
+      "name": "Aswan",
+      "ids": [
+        "aswan"
+      ],
+      "letter": "D"
+    },
+    {
+      "name": "Ludia",
+      "ids": [
+        "ludia"
+      ],
+      "letter": "D"
+    }
+  ],
+  "bestClassVotes": []
+}

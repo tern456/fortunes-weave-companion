@@ -1,0 +1,416 @@
+{
+  "id": "pockettactics-2026-09-24",
+  "site": "Pocket Tactics",
+  "url": "https://www.pockettactics.com/fire-emblem-fortunes-weave/tier-list",
+  "date": "2026-09-24",
+  "kind": "character",
+  "focus": "overall",
+  "weight": 1,
+  "enabled": true,
+  "difficulty": null,
+  "phase": null,
+  "gameVersion": "1.0.1",
+  "notes": "Lords not ranked. No class recommendations.",
+  "entries": [
+    {
+      "name": "Esmeralda",
+      "ids": [
+        "esmeralda"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Fabio",
+      "ids": [
+        "fabio"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Guzran",
+      "ids": [
+        "guzran"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Sirocco",
+      "ids": [
+        "sirocco"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Sofia",
+      "ids": [
+        "sofia"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Peter",
+      "ids": [
+        "peter"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Tialla",
+      "ids": [
+        "tialla"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Bonaventure",
+      "ids": [
+        "bonaventure"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Talimun",
+      "ids": [
+        "talimun"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Orchel",
+      "ids": [
+        "orchel"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Anatolia",
+      "ids": [
+        "anatolia"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Bertrand",
+      "ids": [
+        "bertrand"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Mu",
+      "ids": [
+        "mu"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Lilian",
+      "ids": [
+        "lilian"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Hong Hua",
+      "ids": [
+        "hong-hua"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Dante",
+      "ids": [
+        "dante"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Diego",
+      "ids": [
+        "diego"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Catania",
+      "ids": [
+        "catania"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Gaitz",
+      "ids": [
+        "gaitz"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Ultand",
+      "ids": [
+        "ultand"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Alexandra",
+      "ids": [
+        "alexandra"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Creek",
+      "ids": [
+        "creek"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Olympia",
+      "ids": [
+        "olympia"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Nathan",
+      "ids": [
+        "nathan"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Nuzzuo",
+      "ids": [
+        "nuzzuo"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Goliath",
+      "ids": [
+        "goliath"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Aswan",
+      "ids": [
+        "aswan"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Inyoni",
+      "ids": [
+        "inyoni"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Jasmine",
+      "ids": [
+        "jasmine"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Troy",
+      "ids": [
+        "troy"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Seteth",
+      "ids": [
+        "seteth"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Tobias",
+      "ids": [
+        "tobias"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Ursula",
+      "ids": [
+        "ursula"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Simon",
+      "ids": [
+        "simon"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Ludia",
+      "ids": [
+        "ludia"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Halvin",
+      "ids": [
+        "halvin"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Buccar",
+      "ids": [
+        "buccar"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Fianna",
+      "ids": [
+        "fianna"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Nezha",
+      "ids": [
+        "nezha"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Ninae",
+      "ids": [
+        "ninae"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Mikaela",
+      "ids": [
+        "mikaela"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Kiroc",
+      "ids": [
+        "kiroc"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Dadao",
+      "ids": [
+        "dadao"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Jester",
+      "ids": [
+        "jester"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Yang Jie",
+      "ids": [
+        "yang-jie"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Io",
+      "ids": [
+        "io"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Noctula",
+      "ids": [
+        "noctula"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Nydine",
+      "ids": [
+        "nydine"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Peppe",
+      "ids": [
+        "peppe"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Loretta",
+      "ids": [
+        "loretta"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Lysander",
+      "ids": [
+        "lysander"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Sha Lan",
+      "ids": [
+        "sha-lan"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Centurio",
+      "ids": [
+        "centurio"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Tahonia",
+      "ids": [
+        "tahonia"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Zarcone",
+      "ids": [
+        "zarcone"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Majide",
+      "ids": [
+        "majide"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Benditz",
+      "ids": [
+        "benditz"
+      ],
+      "letter": "C"
+    }
+  ],
+  "bestClassVotes": []
+}

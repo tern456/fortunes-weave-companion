@@ -1,0 +1,79 @@
+{
+  "id": "commoner",
+  "name": "Commoner",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-commoner/",
+    "https://fortunesweave.co.uk/wiki/abilities",
+    "https://allthings.how/fire-emblem-fortune-s-weave-class-guide-all-tiers-and-masteries/",
+    "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/classes"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "note": null,
+  "tier": "base",
+  "group": null,
+  "unitTypes": [
+    "infantry"
+  ],
+  "weaponSkills": {},
+  "otherSkills": {},
+  "abilities": [],
+  "mastery": {
+    "name": "Combat Basics",
+    "effect": "Grants Hit/Avo+3",
+    "requires": null,
+    "note": "Effect text from fortunesweave.co.uk/wiki/abilities (marked unverified, 'Acquired by: not yet documented'); turam.dev names Combat Basics as Commoner mastery."
+  },
+  "growthModifiers": {
+    "hp": 0,
+    "str": 0,
+    "mag": 0,
+    "spd": 0,
+    "dex": 0,
+    "def": 0,
+    "res": 0,
+    "lck": 0,
+    "cha": 0
+  },
+  "statModifiers": {
+    "hp": 0,
+    "str": 0,
+    "mag": 0,
+    "spd": 0,
+    "dex": 0,
+    "def": 0,
+    "res": 0,
+    "lck": 0,
+    "cha": 0
+  },
+  "movementModifier": 0,
+  "exam": {
+    "license": null,
+    "renown": null,
+    "recommendedLevel": null,
+    "skillReqs": {
+      "allOf": {},
+      "anyOf": {}
+    },
+    "note": null
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": null
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": "Starting class (Noble for Theodora, Bonaventure, Tobias, Peppe; Commoner for others per turam.dev)."
+  },
+  "canMount": false,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": null
+}

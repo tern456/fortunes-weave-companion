@@ -1,0 +1,444 @@
+{
+  "id": "reddit-learned-spells-2026-10-26",
+  "site": "r/FE_Fortunes_Weave (community)",
+  "url": "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/",
+  "date": "2026-10-26",
+  "kind": "character",
+  "focus": "magic",
+  "weight": 0.5,
+  "enabled": true,
+  "difficulty": null,
+  "phase": null,
+  "gameVersion": "1.0.1",
+  "notes": "Unit Learned Spells Tier List. Rates only each unit's natural Black and White Magic spell lists; the author says availability and growths are deliberately ignored, and tiers are unordered. So it feeds only magic classes' fit, not the overall character ranking. Author has cleared Hard Classic on every Flame Lord route. Pasted by the user (Reddit can't be fetched here); date is when it was added, the post's own date wasn't given. Physic access puts a unit at A or higher by the author's rule.",
+  "entries": [
+    {
+      "name": "Tialla",
+      "ids": [
+        "tialla"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Fabio",
+      "ids": [
+        "fabio"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Olympia",
+      "ids": [
+        "olympia"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Anatolia",
+      "ids": [
+        "anatolia"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Orchel",
+      "ids": [
+        "orchel"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Catania",
+      "ids": [
+        "catania"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Eshmel",
+      "ids": [
+        "eshmel"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Cai",
+      "ids": [
+        "cai"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Peter",
+      "ids": [
+        "peter"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Theodora",
+      "ids": [
+        "theodora"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Lilian",
+      "ids": [
+        "lilian"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Sirocco",
+      "ids": [
+        "sirocco"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Mu",
+      "ids": [
+        "mu"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Dante",
+      "ids": [
+        "dante"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Jester",
+      "ids": [
+        "jester"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Talimun",
+      "ids": [
+        "talimun"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Ninae",
+      "ids": [
+        "ninae"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Creek",
+      "ids": [
+        "creek"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Benditz",
+      "ids": [
+        "benditz"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Yang Jie",
+      "ids": [
+        "yang-jie"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Sofia",
+      "ids": [
+        "sofia"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Hong Hua",
+      "ids": [
+        "hong-hua"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Troy",
+      "ids": [
+        "troy"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Ultand",
+      "ids": [
+        "ultand"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Mikaela",
+      "ids": [
+        "mikaela"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Bonaventure",
+      "ids": [
+        "bonaventure"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Lysander",
+      "ids": [
+        "lysander"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Leda",
+      "ids": [
+        "leda"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Gaitz",
+      "ids": [
+        "gaitz"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Ursula",
+      "ids": [
+        "ursula"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Ludia",
+      "ids": [
+        "ludia"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Fianna",
+      "ids": [
+        "fianna"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Sha Lan",
+      "ids": [
+        "sha-lan"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Loretta",
+      "ids": [
+        "loretta"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Seteth",
+      "ids": [
+        "seteth"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Aswan",
+      "ids": [
+        "aswan"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Nathan",
+      "ids": [
+        "nathan"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Alexandra",
+      "ids": [
+        "alexandra"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Majide",
+      "ids": [
+        "majide"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Zarcone",
+      "ids": [
+        "zarcone"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Kiroc",
+      "ids": [
+        "kiroc"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Dietrich",
+      "ids": [
+        "dietrich"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Esmeralda",
+      "ids": [
+        "esmeralda"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Buccar",
+      "ids": [
+        "buccar"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Simon",
+      "ids": [
+        "simon"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Nezha",
+      "ids": [
+        "nezha"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Dadao",
+      "ids": [
+        "dadao"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Nydine",
+      "ids": [
+        "nydine"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Io",
+      "ids": [
+        "io"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Noctula",
+      "ids": [
+        "noctula"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Centurio",
+      "ids": [
+        "centurio"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Inyoni",
+      "ids": [
+        "inyoni"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Bertrand",
+      "ids": [
+        "bertrand"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Goliath",
+      "ids": [
+        "goliath"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Nuzzuo",
+      "ids": [
+        "nuzzuo"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Peppe",
+      "ids": [
+        "peppe"
+      ],
+      "letter": "D"
+    },
+    {
+      "name": "Tobias",
+      "ids": [
+        "tobias"
+      ],
+      "letter": "D"
+    },
+    {
+      "name": "Halvin",
+      "ids": [
+        "halvin"
+      ],
+      "letter": "D"
+    },
+    {
+      "name": "Diego",
+      "ids": [
+        "diego"
+      ],
+      "letter": "D"
+    },
+    {
+      "name": "Guzran",
+      "ids": [
+        "guzran"
+      ],
+      "letter": "D"
+    },
+    {
+      "name": "Jasmine",
+      "ids": [
+        "jasmine"
+      ],
+      "letter": "D"
+    }
+  ],
+  "bestClassVotes": []
+}

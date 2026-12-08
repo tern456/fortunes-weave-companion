@@ -1,0 +1,221 @@
+{
+  "id": "dietrich",
+  "name": "Dietrich",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Dietrich",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/dietrich/",
+    "https://fortunesweave.co.uk/characters/dietrich",
+    "https://fireemblemwiki.org/wiki/Dietrich/Stats",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": "Flame Lord.",
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": true,
+  "isProtagonist": false,
+  "faction": "House Lamine",
+  "routes": [
+    "dietrich"
+  ],
+  "recruitment": {
+    "cai": null,
+    "dietrich": {
+      "auto": true
+    },
+    "theodora": null,
+    "leda": null
+  },
+  "laterRecruitment": null,
+  "startingClass": "commoner",
+  "startingClassName": "Commoner",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 50,
+    "str": 45,
+    "mag": 30,
+    "spd": 50,
+    "dex": 60,
+    "def": 40,
+    "res": 30,
+    "lck": 50,
+    "cha": 60
+  },
+  "skills": {
+    "strengths": [
+      "infantry",
+      "swords"
+    ],
+    "weaknesses": [
+      "whiteMagic"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Murderous Intent",
+    "effect": "If unit attacks first, grants Crit+5 during combat"
+  },
+  "likes": [
+    "Beautiful things",
+    "sweets",
+    "his sister Elfrida (per Japanese profile)"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/a/af/FEFW_Dietrich_portrait.png",
+    "file": "FEFW_Dietrich_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Flame Lord (route lord)",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "blizzard",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread (first spell)",
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "thunder",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "ice-blade",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "thoron",
+        "status": "unverified"
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "nosferatu",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "silence",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "berserk",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Bestial Impulse",
+      "level": 5,
+      "effect": "After combat, grants Crit+2 until a unit makes a critical."
+    }
+  ],
+  "birthday": "9/10",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "gladiator"
+      ],
+      "specialty": [
+        "myrmidon"
+      ],
+      "advanced": [
+        "shido"
+      ],
+      "master": [
+        "swordmaster"
+      ],
+      "divine": [
+        "the-blade"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: Sources differ (union used): turam strengths ['infantry', 'swords'] weaknesses []; fortunesweave.co.uk strengths ['infantry', 'swords'] weaknesses ['whiteMagic'].",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "guestStats": {
+    "stats": {
+      "hp": 33,
+      "str": 17,
+      "mag": 9,
+      "spd": 15,
+      "dex": 17,
+      "def": 10,
+      "res": 7,
+      "lck": 14,
+      "cha": 16,
+      "bld": 3
+    },
+    "note": "As a guest on Cai's Path ch. 5 (Lv11 Gladiator); his own route's starting stats aren't published.",
+    "bonuses": {
+      "dex": 5
+    },
+    "at": {
+      "level": 11,
+      "class": "Gladiator"
+    }
+  },
+  "passives": [
+    "read-the-winds",
+    "vanguard",
+    "bows-lv-1",
+    "flitting-flier",
+    "axes-lv-1",
+    "knightly-senses",
+    "evasion",
+    "spears-lv-1",
+    "fists-lv-1",
+    "narrow-defense",
+    "threaten",
+    "infantry-move",
+    "armored-combat",
+    "vanguard-plus",
+    "threaten-plus",
+    "infantry-move-plus",
+    "close-quarters-plus",
+    "pass"
+  ],
+  "bloodmarks": [
+    {
+      "name": "Diadem of the Endless",
+      "crest": "Lamine",
+      "effect": "Restores some HP to unit when attacking. Trigger % = 10."
+    }
+  ]
+}

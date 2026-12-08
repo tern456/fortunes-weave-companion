@@ -1,0 +1,136 @@
+{
+  "id": "allthingshow-2026-09-28",
+  "site": "All Things How",
+  "url": "https://allthings.how/fire-emblem-fortune-s-weave-class-guide-all-tiers-and-masteries/",
+  "date": "2026-09-28",
+  "kind": "class",
+  "focus": "overall",
+  "weight": 1,
+  "enabled": true,
+  "difficulty": "hard",
+  "phase": "part1-2",
+  "gameVersion": "1.0.1",
+  "notes": "Page states rankings reflect Hard mode for Parts 1 and 2. No per-character best-class suggestions.",
+  "entries": [
+    {
+      "name": "Dancer",
+      "ids": [
+        "dancer"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Guardian",
+      "ids": [
+        "guardian"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Charioteer",
+      "ids": [
+        "charioteer"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Bishop",
+      "ids": [
+        "bishop"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Warrior",
+      "ids": [
+        "warrior"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Shido",
+      "ids": [
+        "shido"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Dreadnought",
+      "ids": [
+        "dreadnought"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Dragoon",
+      "ids": [
+        "dragoon"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Caladrius",
+      "ids": [
+        "caladrius"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Ovate",
+      "ids": [
+        "ovate"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Forest Knight",
+      "ids": [
+        "forest-knight"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Ranger",
+      "ids": [
+        "ranger"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Troubadour",
+      "ids": [
+        "troubadour"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Sniper",
+      "ids": [
+        "sniper"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Cataphract",
+      "ids": [
+        "cataphract"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Blacksmith",
+      "ids": [
+        "blacksmith"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Bardinger",
+      "ids": [
+        "bardinger"
+      ],
+      "letter": "D"
+    }
+  ],
+  "bestClassVotes": []
+}

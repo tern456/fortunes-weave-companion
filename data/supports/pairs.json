@@ -1,0 +1,3053 @@
+[
+  {
+    "id": "alexandra--cai",
+    "name": "Alexandra & Cai",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/cai/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "alexandra",
+    "b": "cai",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "alexandra--eshmel",
+    "name": "Alexandra & Eshmel",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "alexandra",
+    "b": "eshmel",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "alexandra--gaitz",
+    "name": "Alexandra & Gaitz",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/gaitz/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "alexandra",
+    "b": "gaitz",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "alexandra--olympia",
+    "name": "Alexandra & Olympia",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/olympia/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "alexandra",
+    "b": "olympia",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "alexandra--sirocco",
+    "name": "Alexandra & Sirocco",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/sirocco/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "alexandra",
+    "b": "sirocco",
+    "maxLevel": "C",
+    "pairedEnding": false
+  },
+  {
+    "id": "alexandra--theodora",
+    "name": "Alexandra & Theodora",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/theodora/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "alexandra",
+    "b": "theodora",
+    "maxLevel": "C",
+    "pairedEnding": false
+  },
+  {
+    "id": "anatolia--cai",
+    "name": "Anatolia & Cai",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/cai/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "anatolia",
+    "b": "cai",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "anatolia--dante",
+    "name": "Anatolia & Dante",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/dante/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "anatolia",
+    "b": "dante",
+    "maxLevel": "C",
+    "pairedEnding": false
+  },
+  {
+    "id": "anatolia--fabio",
+    "name": "Anatolia & Fabio",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/fabio/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "anatolia",
+    "b": "fabio",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "anatolia--sirocco",
+    "name": "Anatolia & Sirocco",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/sirocco/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "anatolia",
+    "b": "sirocco",
+    "maxLevel": "C",
+    "pairedEnding": false
+  },
+  {
+    "id": "anatolia--tobias",
+    "name": "Anatolia & Tobias",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/tobias/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "anatolia",
+    "b": "tobias",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "anatolia--yang-jie",
+    "name": "Anatolia & Yang Jie",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/anatolia/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "anatolia",
+    "b": "yang-jie",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "benditz--eshmel",
+    "name": "Benditz & Eshmel",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "benditz",
+    "b": "eshmel",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "benditz--ludia",
+    "name": "Benditz & Ludia",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/ludia/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "benditz",
+    "b": "ludia",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "bertrand--cai",
+    "name": "Bertrand & Cai",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/cai/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "bertrand",
+    "b": "cai",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "bertrand--talimun",
+    "name": "Bertrand & Talimun",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/bertrand/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "bertrand",
+    "b": "talimun",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "bertrand--theodora",
+    "name": "Bertrand & Theodora",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/theodora/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "bertrand",
+    "b": "theodora",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "bonaventure--eshmel",
+    "name": "Bonaventure & Eshmel",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "bonaventure",
+    "b": "eshmel",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "bonaventure--halvin",
+    "name": "Bonaventure & Halvin",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/bonaventure/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "bonaventure",
+    "b": "halvin",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "bonaventure--lilian",
+    "name": "Bonaventure & Lilian",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/bonaventure/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "bonaventure",
+    "b": "lilian",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "bonaventure--lysander",
+    "name": "Bonaventure & Lysander",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/bonaventure/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "bonaventure",
+    "b": "lysander",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "bonaventure--nydine",
+    "name": "Bonaventure & Nydine",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/bonaventure/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "bonaventure",
+    "b": "nydine",
+    "maxLevel": "C",
+    "pairedEnding": false
+  },
+  {
+    "id": "bonaventure--orchel",
+    "name": "Bonaventure & Orchel",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/bonaventure/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "bonaventure",
+    "b": "orchel",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "bonaventure--theodora",
+    "name": "Bonaventure & Theodora",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/theodora/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "bonaventure",
+    "b": "theodora",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "bonaventure--tialla",
+    "name": "Bonaventure & Tialla",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/tialla/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "bonaventure",
+    "b": "tialla",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "bonaventure--tobias",
+    "name": "Bonaventure & Tobias",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/bonaventure/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "bonaventure",
+    "b": "tobias",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "bonaventure--ursula",
+    "name": "Bonaventure & Ursula",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/bonaventure/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "bonaventure",
+    "b": "ursula",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "buccar--dadao",
+    "name": "Buccar & Dadao",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/buccar/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "buccar",
+    "b": "dadao",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "buccar--dietrich",
+    "name": "Buccar & Dietrich",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/dietrich/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "buccar",
+    "b": "dietrich",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "buccar--eshmel",
+    "name": "Buccar & Eshmel",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "buccar",
+    "b": "eshmel",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "buccar--jasmine",
+    "name": "Buccar & Jasmine",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/buccar/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "buccar",
+    "b": "jasmine",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "buccar--jester",
+    "name": "Buccar & Jester",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/buccar/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "buccar",
+    "b": "jester",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "buccar--leda",
+    "name": "Buccar & Leda",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/leda/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "buccar",
+    "b": "leda",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "buccar--ludia",
+    "name": "Buccar & Ludia",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/buccar/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "buccar",
+    "b": "ludia",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "buccar--mu",
+    "name": "Buccar & Mu",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/buccar/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "buccar",
+    "b": "mu",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "buccar--olympia",
+    "name": "Buccar & Olympia",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/buccar/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "buccar",
+    "b": "olympia",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "buccar--sirocco",
+    "name": "Buccar & Sirocco",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/buccar/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "buccar",
+    "b": "sirocco",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "cai--centurio",
+    "name": "Cai & Centurio",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/cai/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "cai",
+    "b": "centurio",
+    "maxLevel": "C",
+    "pairedEnding": false
+  },
+  {
+    "id": "cai--dietrich",
+    "name": "Cai & Dietrich",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/cai/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "cai",
+    "b": "dietrich",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "cai--eshmel",
+    "name": "Cai & Eshmel",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/cai/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "cai",
+    "b": "eshmel",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "cai--esmeralda",
+    "name": "Cai & Esmeralda",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/cai/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "cai",
+    "b": "esmeralda",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "cai--goliath",
+    "name": "Cai & Goliath",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/cai/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "cai",
+    "b": "goliath",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "cai--leda",
+    "name": "Cai & Leda",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/cai/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "cai",
+    "b": "leda",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "cai--mu",
+    "name": "Cai & Mu",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/cai/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "cai",
+    "b": "mu",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "cai--ninae",
+    "name": "Cai & Ninae",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/cai/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "cai",
+    "b": "ninae",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "cai--peter",
+    "name": "Cai & Peter",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/cai/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "cai",
+    "b": "peter",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "cai--theodora",
+    "name": "Cai & Theodora",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/cai/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "cai",
+    "b": "theodora",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "cai--tialla",
+    "name": "Cai & Tialla",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/cai/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "cai",
+    "b": "tialla",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "cai--ultand",
+    "name": "Cai & Ultand",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/cai/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "cai",
+    "b": "ultand",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "catania--dietrich",
+    "name": "Catania & Dietrich",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/dietrich/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "catania",
+    "b": "dietrich",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "catania--eshmel",
+    "name": "Catania & Eshmel",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "catania",
+    "b": "eshmel",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "catania--lysander",
+    "name": "Catania & Lysander",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/lysander/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "catania",
+    "b": "lysander",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "centurio--ultand",
+    "name": "Centurio & Ultand",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/ultand/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "centurio",
+    "b": "ultand",
+    "maxLevel": "C",
+    "pairedEnding": false
+  },
+  {
+    "id": "dadao--eshmel",
+    "name": "Dadao & Eshmel",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "dadao",
+    "b": "eshmel",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "dadao--esmeralda",
+    "name": "Dadao & Esmeralda",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/esmeralda/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "dadao",
+    "b": "esmeralda",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "dadao--inyoni",
+    "name": "Dadao & Inyoni",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/dadao/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "dadao",
+    "b": "inyoni",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "dadao--nezha",
+    "name": "Dadao & Nezha",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/nezha/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "dadao",
+    "b": "nezha",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "dadao--peter",
+    "name": "Dadao & Peter",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/peter/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "dadao",
+    "b": "peter",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "dadao--seteth",
+    "name": "Dadao & Seteth",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/seteth/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "dadao",
+    "b": "seteth",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "dante--eshmel",
+    "name": "Dante & Eshmel",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "dante",
+    "b": "eshmel",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "dante--gaitz",
+    "name": "Dante & Gaitz",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/gaitz/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "dante",
+    "b": "gaitz",
+    "maxLevel": "C",
+    "pairedEnding": false
+  },
+  {
+    "id": "dante--goliath",
+    "name": "Dante & Goliath",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/goliath/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "dante",
+    "b": "goliath",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "dante--jester",
+    "name": "Dante & Jester",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/jester/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "dante",
+    "b": "jester",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "dante--leda",
+    "name": "Dante & Leda",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/leda/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "dante",
+    "b": "leda",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "dante--nydine",
+    "name": "Dante & Nydine",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/dante/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "dante",
+    "b": "nydine",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "dante--seteth",
+    "name": "Dante & Seteth",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/dante/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "dante",
+    "b": "seteth",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "dante--sirocco",
+    "name": "Dante & Sirocco",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/sirocco/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "dante",
+    "b": "sirocco",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "dante--talimun",
+    "name": "Dante & Talimun",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/dante/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "dante",
+    "b": "talimun",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "diego--eshmel",
+    "name": "Diego & Eshmel",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "diego",
+    "b": "eshmel",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "diego--esmeralda",
+    "name": "Diego & Esmeralda",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/esmeralda/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "diego",
+    "b": "esmeralda",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "diego--halvin",
+    "name": "Diego & Halvin",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/diego/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "diego",
+    "b": "halvin",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "diego--io",
+    "name": "Diego & Io",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/diego/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "diego",
+    "b": "io",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "diego--lilian",
+    "name": "Diego & Lilian",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/lilian/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "diego",
+    "b": "lilian",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "diego--ninae",
+    "name": "Diego & Ninae",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/diego/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "diego",
+    "b": "ninae",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "diego--nuzzuo",
+    "name": "Diego & Nuzzuo",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/diego/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "diego",
+    "b": "nuzzuo",
+    "maxLevel": "C",
+    "pairedEnding": false
+  },
+  {
+    "id": "diego--seteth",
+    "name": "Diego & Seteth",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/diego/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "diego",
+    "b": "seteth",
+    "maxLevel": "C",
+    "pairedEnding": false
+  },
+  {
+    "id": "diego--sha-lan",
+    "name": "Diego & Sha Lan",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/diego/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "diego",
+    "b": "sha-lan",
+    "maxLevel": "C",
+    "pairedEnding": false
+  },
+  {
+    "id": "diego--theodora",
+    "name": "Diego & Theodora",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/theodora/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "diego",
+    "b": "theodora",
+    "maxLevel": "C",
+    "pairedEnding": false
+  },
+  {
+    "id": "dietrich--eshmel",
+    "name": "Dietrich & Eshmel",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "dietrich",
+    "b": "eshmel",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "dietrich--esmeralda",
+    "name": "Dietrich & Esmeralda",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/dietrich/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "dietrich",
+    "b": "esmeralda",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "dietrich--fabio",
+    "name": "Dietrich & Fabio",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/dietrich/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "dietrich",
+    "b": "fabio",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "dietrich--halvin",
+    "name": "Dietrich & Halvin",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/dietrich/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "dietrich",
+    "b": "halvin",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "dietrich--leda",
+    "name": "Dietrich & Leda",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/dietrich/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "dietrich",
+    "b": "leda",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "dietrich--mikaela",
+    "name": "Dietrich & Mikaela",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/dietrich/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "dietrich",
+    "b": "mikaela",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "dietrich--seteth",
+    "name": "Dietrich & Seteth",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/dietrich/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "dietrich",
+    "b": "seteth",
+    "maxLevel": "C",
+    "pairedEnding": false
+  },
+  {
+    "id": "dietrich--talimun",
+    "name": "Dietrich & Talimun",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/dietrich/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "dietrich",
+    "b": "talimun",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "dietrich--theodora",
+    "name": "Dietrich & Theodora",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/dietrich/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "dietrich",
+    "b": "theodora",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "eshmel--esmeralda",
+    "name": "Eshmel & Esmeralda",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "esmeralda",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--fabio",
+    "name": "Eshmel & Fabio",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "fabio",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--fianna",
+    "name": "Eshmel & Fianna",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "fianna",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--gaitz",
+    "name": "Eshmel & Gaitz",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "gaitz",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--goliath",
+    "name": "Eshmel & Goliath",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "goliath",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--guzran",
+    "name": "Eshmel & Guzran",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "guzran",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--halvin",
+    "name": "Eshmel & Halvin",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "halvin",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--hong-hua",
+    "name": "Eshmel & Hong Hua",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Only the paired ending is documented; C/B/A conversations are not.",
+    "a": "eshmel",
+    "b": "hong-hua",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--inyoni",
+    "name": "Eshmel & Inyoni",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "inyoni",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--io",
+    "name": "Eshmel & Io",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "io",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--jasmine",
+    "name": "Eshmel & Jasmine",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "jasmine",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--jester",
+    "name": "Eshmel & Jester",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "jester",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--leda",
+    "name": "Eshmel & Leda",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "leda",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--lilian",
+    "name": "Eshmel & Lilian",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "lilian",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--loretta",
+    "name": "Eshmel & Loretta",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "loretta",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--ludia",
+    "name": "Eshmel & Ludia",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "ludia",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--lysander",
+    "name": "Eshmel & Lysander",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "lysander",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--majide",
+    "name": "Eshmel & Majide",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "majide",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--mikaela",
+    "name": "Eshmel & Mikaela",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "mikaela",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--mu",
+    "name": "Eshmel & Mu",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "mu",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--nezha",
+    "name": "Eshmel & Nezha",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "nezha",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--ninae",
+    "name": "Eshmel & Ninae",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "ninae",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--noctula",
+    "name": "Eshmel & Noctula",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "noctula",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--nydine",
+    "name": "Eshmel & Nydine",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "nydine",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--olympia",
+    "name": "Eshmel & Olympia",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "olympia",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--peppe",
+    "name": "Eshmel & Peppe",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "peppe",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--peter",
+    "name": "Eshmel & Peter",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "peter",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--sha-lan",
+    "name": "Eshmel & Sha Lan",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "sha-lan",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--simon",
+    "name": "Eshmel & Simon",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "simon",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--sirocco",
+    "name": "Eshmel & Sirocco",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "sirocco",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--sofia",
+    "name": "Eshmel & Sofia",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "sofia",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--theodora",
+    "name": "Eshmel & Theodora",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "theodora",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--tialla",
+    "name": "Eshmel & Tialla",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "tialla",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--tobias",
+    "name": "Eshmel & Tobias",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "tobias",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--ultand",
+    "name": "Eshmel & Ultand",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "ultand",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--ursula",
+    "name": "Eshmel & Ursula",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "ursula",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--yang-jie",
+    "name": "Eshmel & Yang Jie",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "yang-jie",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "eshmel--zarcone",
+    "name": "Eshmel & Zarcone",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/eshmel/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/628208"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "eshmel",
+    "b": "zarcone",
+    "maxLevel": "S",
+    "pairedEnding": true
+  },
+  {
+    "id": "esmeralda--fabio",
+    "name": "Esmeralda & Fabio",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/esmeralda/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "esmeralda",
+    "b": "fabio",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "esmeralda--kiroc",
+    "name": "Esmeralda & Kiroc",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/esmeralda/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "esmeralda",
+    "b": "kiroc",
+    "maxLevel": "C",
+    "pairedEnding": false
+  },
+  {
+    "id": "esmeralda--leda",
+    "name": "Esmeralda & Leda",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/leda/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "esmeralda",
+    "b": "leda",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "esmeralda--ludia",
+    "name": "Esmeralda & Ludia",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/esmeralda/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "esmeralda",
+    "b": "ludia",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "esmeralda--lysander",
+    "name": "Esmeralda & Lysander",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/esmeralda/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "esmeralda",
+    "b": "lysander",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "esmeralda--mikaela",
+    "name": "Esmeralda & Mikaela",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/esmeralda/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "esmeralda",
+    "b": "mikaela",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "fabio--halvin",
+    "name": "Fabio & Halvin",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/fabio/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "fabio",
+    "b": "halvin",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "fabio--mikaela",
+    "name": "Fabio & Mikaela",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/fabio/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "fabio",
+    "b": "mikaela",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "fabio--nezha",
+    "name": "Fabio & Nezha",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/fabio/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "fabio",
+    "b": "nezha",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "fabio--tobias",
+    "name": "Fabio & Tobias",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/fabio/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "fabio",
+    "b": "tobias",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "fianna--ludia",
+    "name": "Fianna & Ludia",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/ludia/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "fianna",
+    "b": "ludia",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "fianna--lysander",
+    "name": "Fianna & Lysander",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/lysander/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "fianna",
+    "b": "lysander",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "fianna--olympia",
+    "name": "Fianna & Olympia",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/olympia/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "fianna",
+    "b": "olympia",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "fianna--orchel",
+    "name": "Fianna & Orchel",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/fianna/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "fianna",
+    "b": "orchel",
+    "maxLevel": "C",
+    "pairedEnding": false
+  },
+  {
+    "id": "fianna--simon",
+    "name": "Fianna & Simon",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/simon/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "fianna",
+    "b": "simon",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "fianna--talimun",
+    "name": "Fianna & Talimun",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/talimun/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "fianna",
+    "b": "talimun",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "fianna--ursula",
+    "name": "Fianna & Ursula",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/ursula/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "fianna",
+    "b": "ursula",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "gaitz--goliath",
+    "name": "Gaitz & Goliath",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/gaitz/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "gaitz",
+    "b": "goliath",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "gaitz--lilian",
+    "name": "Gaitz & Lilian",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/lilian/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "gaitz",
+    "b": "lilian",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "gaitz--ludia",
+    "name": "Gaitz & Ludia",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/gaitz/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "gaitz",
+    "b": "ludia",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "gaitz--ursula",
+    "name": "Gaitz & Ursula",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/gaitz/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "gaitz",
+    "b": "ursula",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "gaitz--zarcone",
+    "name": "Gaitz & Zarcone",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/gaitz/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "gaitz",
+    "b": "zarcone",
+    "maxLevel": "C",
+    "pairedEnding": false
+  },
+  {
+    "id": "goliath--jester",
+    "name": "Goliath & Jester",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/goliath/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "goliath",
+    "b": "jester",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "goliath--loretta",
+    "name": "Goliath & Loretta",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/goliath/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "goliath",
+    "b": "loretta",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "goliath--noctula",
+    "name": "Goliath & Noctula",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/goliath/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "goliath",
+    "b": "noctula",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "goliath--olympia",
+    "name": "Goliath & Olympia",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/olympia/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "goliath",
+    "b": "olympia",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "goliath--ultand",
+    "name": "Goliath & Ultand",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/ultand/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "goliath",
+    "b": "ultand",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "guzran--leda",
+    "name": "Guzran & Leda",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/leda/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "guzran",
+    "b": "leda",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "guzran--mikaela",
+    "name": "Guzran & Mikaela",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/mikaela/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "guzran",
+    "b": "mikaela",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "guzran--mu",
+    "name": "Guzran & Mu",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/mu/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "guzran",
+    "b": "mu",
+    "maxLevel": "C",
+    "pairedEnding": false
+  },
+  {
+    "id": "halvin--jester",
+    "name": "Halvin & Jester",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/jester/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "halvin",
+    "b": "jester",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "halvin--nezha",
+    "name": "Halvin & Nezha",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/nezha/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "halvin",
+    "b": "nezha",
+    "maxLevel": "C",
+    "pairedEnding": false
+  },
+  {
+    "id": "halvin--sha-lan",
+    "name": "Halvin & Sha Lan",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/sha-lan/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "halvin",
+    "b": "sha-lan",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "halvin--zarcone",
+    "name": "Halvin & Zarcone",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/halvin/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "halvin",
+    "b": "zarcone",
+    "maxLevel": "C",
+    "pairedEnding": false
+  },
+  {
+    "id": "io--tialla",
+    "name": "Io & Tialla",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/tialla/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "io",
+    "b": "tialla",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "jasmine--olympia",
+    "name": "Jasmine & Olympia",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/olympia/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "jasmine",
+    "b": "olympia",
+    "maxLevel": "C",
+    "pairedEnding": false
+  },
+  {
+    "id": "jasmine--ursula",
+    "name": "Jasmine & Ursula",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/ursula/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "jasmine",
+    "b": "ursula",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "jester--leda",
+    "name": "Jester & Leda",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/leda/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "jester",
+    "b": "leda",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "jester--mikaela",
+    "name": "Jester & Mikaela",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/mikaela/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "jester",
+    "b": "mikaela",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "jester--noctula",
+    "name": "Jester & Noctula",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/jester/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "jester",
+    "b": "noctula",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "jester--peter",
+    "name": "Jester & Peter",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/peter/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "jester",
+    "b": "peter",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "leda--mu",
+    "name": "Leda & Mu",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/leda/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "leda",
+    "b": "mu",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "leda--olympia",
+    "name": "Leda & Olympia",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/leda/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "leda",
+    "b": "olympia",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "leda--orchel",
+    "name": "Leda & Orchel",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/leda/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "leda",
+    "b": "orchel",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "leda--sirocco",
+    "name": "Leda & Sirocco",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/leda/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "leda",
+    "b": "sirocco",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "leda--talimun",
+    "name": "Leda & Talimun",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/leda/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "leda",
+    "b": "talimun",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "leda--theodora",
+    "name": "Leda & Theodora",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/theodora/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "leda",
+    "b": "theodora",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "lilian--lysander",
+    "name": "Lilian & Lysander",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/lysander/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "lilian",
+    "b": "lysander",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "lilian--mu",
+    "name": "Lilian & Mu",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/lilian/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "lilian",
+    "b": "mu",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "lilian--nydine",
+    "name": "Lilian & Nydine",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/lilian/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "lilian",
+    "b": "nydine",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "lilian--simon",
+    "name": "Lilian & Simon",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/lilian/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "lilian",
+    "b": "simon",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "lilian--talimun",
+    "name": "Lilian & Talimun",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/lilian/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "lilian",
+    "b": "talimun",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "lilian--theodora",
+    "name": "Lilian & Theodora",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/theodora/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "lilian",
+    "b": "theodora",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "lilian--tobias",
+    "name": "Lilian & Tobias",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/tobias/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "lilian",
+    "b": "tobias",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "loretta--mikaela",
+    "name": "Loretta & Mikaela",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/mikaela/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "loretta",
+    "b": "mikaela",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "loretta--seteth",
+    "name": "Loretta & Seteth",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/loretta/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "loretta",
+    "b": "seteth",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "loretta--sha-lan",
+    "name": "Loretta & Sha Lan",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/loretta/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "loretta",
+    "b": "sha-lan",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "loretta--tobias",
+    "name": "Loretta & Tobias",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/tobias/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "loretta",
+    "b": "tobias",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "loretta--ultand",
+    "name": "Loretta & Ultand",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/ultand/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "loretta",
+    "b": "ultand",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "loretta--yang-jie",
+    "name": "Loretta & Yang Jie",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/loretta/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "loretta",
+    "b": "yang-jie",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "ludia--seteth",
+    "name": "Ludia & Seteth",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/ludia/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "ludia",
+    "b": "seteth",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "ludia--simon",
+    "name": "Ludia & Simon",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/simon/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "ludia",
+    "b": "simon",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "ludia--tialla",
+    "name": "Ludia & Tialla",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/tialla/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "ludia",
+    "b": "tialla",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "lysander--ninae",
+    "name": "Lysander & Ninae",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/lysander/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "lysander",
+    "b": "ninae",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "lysander--theodora",
+    "name": "Lysander & Theodora",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/theodora/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "lysander",
+    "b": "theodora",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "lysander--tobias",
+    "name": "Lysander & Tobias",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/tobias/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "lysander",
+    "b": "tobias",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "majide--nezha",
+    "name": "Majide & Nezha",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/nezha/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "majide",
+    "b": "nezha",
+    "maxLevel": "C",
+    "pairedEnding": false
+  },
+  {
+    "id": "majide--orchel",
+    "name": "Majide & Orchel",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/orchel/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "majide",
+    "b": "orchel",
+    "maxLevel": "C",
+    "pairedEnding": false
+  },
+  {
+    "id": "mikaela--mu",
+    "name": "Mikaela & Mu",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/mikaela/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "mikaela",
+    "b": "mu",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "mikaela--simon",
+    "name": "Mikaela & Simon",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/mikaela/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "mikaela",
+    "b": "simon",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "mikaela--sofia",
+    "name": "Mikaela & Sofia",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/mikaela/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "mikaela",
+    "b": "sofia",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "mu--olympia",
+    "name": "Mu & Olympia",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/mu/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "mu",
+    "b": "olympia",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "mu--peppe",
+    "name": "Mu & Peppe",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/mu/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "mu",
+    "b": "peppe",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "mu--peter",
+    "name": "Mu & Peter",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/peter/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "mu",
+    "b": "peter",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "mu--sirocco",
+    "name": "Mu & Sirocco",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/mu/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "mu",
+    "b": "sirocco",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "nezha--sha-lan",
+    "name": "Nezha & Sha Lan",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/sha-lan/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "nezha",
+    "b": "sha-lan",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "nezha--theodora",
+    "name": "Nezha & Theodora",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/theodora/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "nezha",
+    "b": "theodora",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "nezha--ultand",
+    "name": "Nezha & Ultand",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/ultand/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "nezha",
+    "b": "ultand",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "ninae--orchel",
+    "name": "Ninae & Orchel",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/orchel/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "ninae",
+    "b": "orchel",
+    "maxLevel": "C",
+    "pairedEnding": false
+  },
+  {
+    "id": "ninae--peppe",
+    "name": "Ninae & Peppe",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/ninae/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "ninae",
+    "b": "peppe",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "ninae--peter",
+    "name": "Ninae & Peter",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/peter/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "ninae",
+    "b": "peter",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "ninae--simon",
+    "name": "Ninae & Simon",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/simon/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "ninae",
+    "b": "simon",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "ninae--sirocco",
+    "name": "Ninae & Sirocco",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/sirocco/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "ninae",
+    "b": "sirocco",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "olympia--sirocco",
+    "name": "Olympia & Sirocco",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/olympia/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "olympia",
+    "b": "sirocco",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "olympia--tobias",
+    "name": "Olympia & Tobias",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/tobias/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "olympia",
+    "b": "tobias",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "orchel--ultand",
+    "name": "Orchel & Ultand",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/ultand/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "orchel",
+    "b": "ultand",
+    "maxLevel": "C",
+    "pairedEnding": false
+  },
+  {
+    "id": "peppe--ultand",
+    "name": "Peppe & Ultand",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/ultand/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "peppe",
+    "b": "ultand",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "peter--sofia",
+    "name": "Peter & Sofia",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/peter/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "peter",
+    "b": "sofia",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "peter--tialla",
+    "name": "Peter & Tialla",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/tialla/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "peter",
+    "b": "tialla",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "peter--ultand",
+    "name": "Peter & Ultand",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/peter/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "peter",
+    "b": "ultand",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "peter--ursula",
+    "name": "Peter & Ursula",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/peter/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "peter",
+    "b": "ursula",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "seteth--tialla",
+    "name": "Seteth & Tialla",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/tialla/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "seteth",
+    "b": "tialla",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "sha-lan--sirocco",
+    "name": "Sha Lan & Sirocco",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/sirocco/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "sha-lan",
+    "b": "sirocco",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "sha-lan--yang-jie",
+    "name": "Sha Lan & Yang Jie",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/sha-lan/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "sha-lan",
+    "b": "yang-jie",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "simon--talimun",
+    "name": "Simon & Talimun",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/talimun/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "simon",
+    "b": "talimun",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "simon--theodora",
+    "name": "Simon & Theodora",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/theodora/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "simon",
+    "b": "theodora",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "simon--ursula",
+    "name": "Simon & Ursula",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/ursula/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "simon",
+    "b": "ursula",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "simon--zarcone",
+    "name": "Simon & Zarcone",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/simon/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "simon",
+    "b": "zarcone",
+    "maxLevel": "C",
+    "pairedEnding": false
+  },
+  {
+    "id": "sirocco--ursula",
+    "name": "Sirocco & Ursula",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/sirocco/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "sirocco",
+    "b": "ursula",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "sofia--tobias",
+    "name": "Sofia & Tobias",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/tobias/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "sofia",
+    "b": "tobias",
+    "maxLevel": "C",
+    "pairedEnding": false
+  },
+  {
+    "id": "talimun--theodora",
+    "name": "Talimun & Theodora",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/theodora/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "talimun",
+    "b": "theodora",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "talimun--tialla",
+    "name": "Talimun & Tialla",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/tialla/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "talimun",
+    "b": "tialla",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "theodora--tialla",
+    "name": "Theodora & Tialla",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/tialla/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "theodora",
+    "b": "tialla",
+    "maxLevel": "B",
+    "pairedEnding": false
+  },
+  {
+    "id": "theodora--tobias",
+    "name": "Theodora & Tobias",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/theodora/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "theodora",
+    "b": "tobias",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "tialla--ultand",
+    "name": "Tialla & Ultand",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/tialla/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "tialla",
+    "b": "ultand",
+    "maxLevel": "A",
+    "pairedEnding": false
+  },
+  {
+    "id": "tobias--ultand",
+    "name": "Tobias & Ultand",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/ultand/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "a": "tobias",
+    "b": "ultand",
+    "maxLevel": "B",
+    "pairedEnding": false
+  }
+]

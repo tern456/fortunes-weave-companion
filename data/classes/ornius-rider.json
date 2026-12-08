@@ -1,0 +1,96 @@
+{
+  "id": "ornius-rider",
+  "name": "Ornius Rider",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-ornius-rider/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "note": "Classified Cavalry but gains Flying experience; dismounting converts to infantry.",
+  "tier": "beginner",
+  "group": "blue",
+  "unitTypes": [
+    "cavalry"
+  ],
+  "weaponSkills": {
+    "spears": 1
+  },
+  "otherSkills": {
+    "riding": 1,
+    "flying": 1
+  },
+  "abilities": [
+    {
+      "name": "Mount/Dismount",
+      "effect": "Allows use of Mount and Dismount commands."
+    }
+  ],
+  "mastery": {
+    "name": "Offense Basics",
+    "effect": "Grants +1 strength and +1 magic.",
+    "requires": null,
+    "note": null
+  },
+  "growthModifiers": {
+    "hp": 10,
+    "str": 0,
+    "mag": 0,
+    "spd": 10,
+    "dex": 0,
+    "def": 0,
+    "res": 5,
+    "lck": 5,
+    "cha": 0
+  },
+  "statModifiers": {
+    "hp": 0,
+    "str": 0,
+    "mag": 0,
+    "spd": 3,
+    "dex": 1,
+    "def": 0,
+    "res": 0,
+    "lck": 1,
+    "cha": 0
+  },
+  "movementModifier": 1,
+  "exam": {
+    "license": "beginner",
+    "renown": 1,
+    "recommendedLevel": 5,
+    "skillReqs": {
+      "allOf": {
+        "riding": "E+"
+      },
+      "anyOf": {
+        "spears": "D",
+        "axes": "D"
+      }
+    },
+    "note": null
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": "Goliath cannot take this class: his personal ability 'Heavyweight Class' says 'Unit cannot change to cavalry or flying.'"
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": "Available to all once Renown/License requirements met."
+  },
+  "canMount": true,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": {
+    "dex": {
+      "serenesforest": 0,
+      "keengamer": 5
+    }
+  }
+}

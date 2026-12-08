@@ -1,0 +1,73 @@
+{
+  "parts": [
+    {
+      "id": "part1",
+      "name": "Part I",
+      "deploymentLimit": {
+        "min": 6,
+        "max": 9,
+        "note": "6–9 depending on chapter; Ch1 is 3 (Cai) / 2 (Dietrich)"
+      },
+      "licenses": null,
+      "autoLevel": null
+    },
+    {
+      "id": "part2",
+      "name": "Part II: War",
+      "deploymentLimit": {
+        "min": 13,
+        "max": 13,
+        "note": "13 from Chapter 2 on; reportedly 14 on Theodora's route (unconfirmed)",
+        "byRoute": {
+          "theodora": 14
+        },
+        "byRouteConfirmed": false
+      },
+      "licenses": {
+        "beginner": 5,
+        "specialty": 5,
+        "advanced": 5,
+        "note": "Convoy doesn't carry over; no free time between battles"
+      },
+      "autoLevel": {
+        "chapter1": 33
+      },
+      "chapters": [
+        "The Battle of Klytius Plains",
+        "Showdown at Agris Stronghold",
+        "Beyond the Salt Road",
+        "The Battle of Alcineus Span",
+        "Divine Emperor Dagda",
+        "The Underworld Incarnate"
+      ],
+      "skippable": true,
+      "chapterNote": "Fire Emblem Wiki lists Ch4 as 'The Battle of Alcineus Span'; fortunesweave.co.uk lists 'The Storming of Dagsion'."
+    },
+    {
+      "id": "part3",
+      "name": "Part III: Salvation",
+      "deploymentLimit": null,
+      "licenses": null,
+      "autoLevel": null,
+      "chapters": [
+        "The Liberation of Dagsion",
+        "True Strength",
+        "Battle vs. Shenlo",
+        "Battle vs. Baozi",
+        "Battle vs. Hanno",
+        "Battle vs. Drake",
+        "Battle vs. Cohen",
+        "Battle vs. Mahadu",
+        "To the Edge of Twilight",
+        "The Final Battle (Balor's Last Stand)",
+        "The Final Battle (Malice's End)"
+      ],
+      "poolRule": "Combines recruits from every finished Part I route",
+      "chapterNote": "Fire Emblem Wiki organizes Part III into First–Sixth Sections."
+    }
+  ],
+  "prologue": [
+    "The White Bird",
+    "The Ruined Land"
+  ]
+}

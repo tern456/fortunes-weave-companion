@@ -1,0 +1,122 @@
+[
+  {
+    "id": "song-of-passion",
+    "name": "Song of Passion",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "leda",
+    "blazeCost": 2,
+    "requiredGauge": null,
+    "range": "1-2",
+    "effect": "Grants Str/Mag+4 to allies in range until unit's next phase.",
+    "unlock": "Part I Chapter 1"
+  },
+  {
+    "id": "song-of-passion-plus",
+    "name": "Song of Passion+",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "leda",
+    "blazeCost": 2,
+    "requiredGauge": null,
+    "range": "1-2",
+    "effect": "Grants Str/Mag+7 to allies in range until unit's next phase. Replaces Song of Passion.",
+    "unlock": "Popular Drink Recipes Perform Quest"
+  },
+  {
+    "id": "song-of-icewater",
+    "name": "Song of Icewater",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "leda",
+    "blazeCost": 2,
+    "requiredGauge": null,
+    "range": "1-2",
+    "effect": "Grants Def/Res+4 to allies in range until unit's next phase.",
+    "unlock": "Dance at the Tavern Perform Quest"
+  },
+  {
+    "id": "song-of-icewater-plus",
+    "name": "Song of Icewater+",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "leda",
+    "blazeCost": 2,
+    "requiredGauge": null,
+    "range": "1-2",
+    "effect": "Grants Def/Res+7 to allies in range until unit's next phase. Replaces Song of Icewater.",
+    "unlock": "Captains' Drink Recipes Perform Quest"
+  },
+  {
+    "id": "song-of-madness",
+    "name": "Song of Madness",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "leda",
+    "blazeCost": 3,
+    "requiredGauge": 6,
+    "range": "1-3",
+    "effect": "Inflicts Confusion on foes in range. (Once per map.)",
+    "unlock": "Simple Drink Recipes Perform Quest"
+  },
+  {
+    "id": "song-of-abjuring",
+    "name": "Song of Abjuring",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "leda",
+    "blazeCost": 2,
+    "requiredGauge": null,
+    "range": "1-2",
+    "effect": "Grants \"effective vs. undead\" to allies in range until unit's next phase.",
+    "unlock": "Lv. 10"
+  },
+  {
+    "id": "song-of-beasts",
+    "name": "Song of Beasts",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "leda",
+    "blazeCost": 4,
+    "requiredGauge": 6,
+    "range": "Self",
+    "effect": "Summons a Demonic Beast. (Once per map.)",
+    "unlock": "Part I Chapter 8"
+  },
+  {
+    "id": "song-of-angels",
+    "name": "Song of Angels",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "leda",
+    "blazeCost": 4,
+    "requiredGauge": 6,
+    "range": "1",
+    "effect": "Allows allies in range to act again. (Once per map.)",
+    "unlock": "Elegant Drink Recipes Perform Quest"
+  }
+]

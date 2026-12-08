@@ -1,0 +1,16 @@
+{
+  "id": "game8-best-characters",
+  "site": "Game8",
+  "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624024",
+  "date": null,
+  "kind": "character",
+  "focus": "overall",
+  "weight": 1,
+  "enabled": false,
+  "difficulty": null,
+  "phase": null,
+  "gameVersion": "1.0.1",
+  "notes": "game8.co is blocked for this agent (WebFetch: robots.txt fetch failure; shell proxy: CONNECT 403; archive/cache mirrors blocked). Entries left empty rather than invented. Game8 'Best Classes for Each Character' (archives/624119) also unreachable, so the Ovate->Sirocco / Shido->Guzran votes from the brief could NOT be verified here.",
+  "entries": [],
+  "bestClassVotes": []
+}

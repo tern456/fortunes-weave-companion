@@ -1,0 +1,104 @@
+{
+  "id": "high-savant",
+  "name": "High Savant",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-high-savant/",
+    "https://fortunesweave.co.uk/classes/high-savant",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624171",
+    "https://fortunesweave.co.uk/wiki/abilities"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "spoiler": {
+    "part": 3
+  },
+  "note": null,
+  "tier": "master",
+  "group": "red",
+  "unitTypes": [
+    "cavalry"
+  ],
+  "weaponSkills": {
+    "swords": 3,
+    "blackMagic": 2
+  },
+  "otherSkills": {
+    "riding": 2
+  },
+  "abilities": [
+    {
+      "name": "Mount/Dismount",
+      "effect": "Allows use of Mount and Dismount commands."
+    },
+    {
+      "name": "Combat Arts +2",
+      "effect": "Unit can equip +2 combat arts."
+    },
+    {
+      "name": "Black-Magic Seeker",
+      "effect": "Multiplies black magic uses by 2."
+    }
+  ],
+  "mastery": {
+    "name": "Dark Moon",
+    "effect": "Halves foe's Shld when attacking. Trigger % = 10.",
+    "requires": null,
+    "note": "marked unverified; Acquired by: High Savant"
+  },
+  "growthModifiers": {
+    "hp": 10,
+    "str": 15,
+    "mag": 15,
+    "spd": 10,
+    "dex": 5,
+    "def": 5,
+    "res": 5,
+    "lck": 5,
+    "cha": 5
+  },
+  "statModifiers": {
+    "hp": 5,
+    "str": 2,
+    "mag": 2,
+    "spd": 3,
+    "dex": 3,
+    "def": 2,
+    "res": 0,
+    "lck": 0,
+    "cha": 0
+  },
+  "movementModifier": 3,
+  "exam": {
+    "license": "master",
+    "renown": null,
+    "recommendedLevel": 45,
+    "skillReqs": {
+      "allOf": {
+        "riding": "D",
+        "blackMagic": "D",
+        "swords": "B"
+      },
+      "anyOf": {}
+    },
+    "note": "Master tier available in Part III; no Renown level documented."
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": "Goliath cannot take this class: his personal ability 'Heavyweight Class' says 'Unit cannot change to cavalry or flying.'"
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": "Unlocks after Smyrnos' Temple Restoration in Part III. FEWiki lists 'Eshmel' in unlock column; fortunesweave.co.uk: 'Level 45 recommended, Part 3+, additional quest requirements'. (Fire Emblem Wiki's unlock column names Eshmel.)"
+  },
+  "canMount": true,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": null
+}

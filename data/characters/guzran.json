@@ -1,0 +1,315 @@
+{
+  "id": "guzran",
+  "name": "Guzran",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Guzran",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/guzran/",
+    "https://fortunesweave.co.uk/characters/guzran",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Mercenaries/Unaffiliated",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "auto": true,
+      "note": "Automatic through Recruitment Tutorial"
+    },
+    "dietrich": {
+      "supportLevel": 3,
+      "renown": 8
+    },
+    "theodora": {
+      "supportLevel": 3,
+      "renown": 8
+    },
+    "leda": {
+      "supportLevel": 1,
+      "renown": 3
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "gladiator",
+  "startingClassName": "Gladiator",
+  "startingLevel": 5,
+  "baseStats": {
+    "hp": 29,
+    "str": 13,
+    "mag": 4,
+    "spd": 11,
+    "dex": 8,
+    "def": 7,
+    "res": 3,
+    "lck": 10,
+    "cha": 6,
+    "bld": 2
+  },
+  "growths": {
+    "hp": 45,
+    "str": 45,
+    "mag": 20,
+    "spd": 50,
+    "dex": 45,
+    "def": 35,
+    "res": 20,
+    "lck": 45,
+    "cha": 30
+  },
+  "skills": {
+    "strengths": [
+      "gauntlets",
+      "infantry",
+      "swords"
+    ],
+    "weaknesses": [
+      "whiteMagic",
+      "blackMagic"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Hot-Headed",
+    "effect": "Grants one of Hit+10, Avo+10 or Crit+10 during combat"
+  },
+  "likes": [
+    "Alcohol",
+    "women",
+    "interesting people",
+    "young greenhorns"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/2/27/FEFW_Guzran_portrait.png",
+    "file": "FEFW_Guzran_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "fire",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "thunder",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "bolganone",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "thoron",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "laia",
+        "status": "unmarked",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "nosferatu",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "emergis",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "recover",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "swords": [
+      {
+        "rank": "D",
+        "art": "wrath-strike",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "art": "grounder",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "art": "blaze-blow",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "art": "double-strike",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "art": "twin-blades",
+        "status": "unmarked"
+      }
+    ],
+    "axes": [
+      {
+        "rank": "D",
+        "art": "spike",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "art": "hurl",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "art": "riot",
+        "status": "unmarked"
+      },
+      {
+        "rank": null,
+        "art": "power-spike",
+        "status": "unmarked"
+      }
+    ],
+    "gauntlets": [
+      {
+        "rank": "D",
+        "art": "mighty-fist",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "art": "beatdown",
+        "status": "unverified"
+      }
+    ],
+    "support": [
+      {
+        "rank": "C",
+        "art": "lend-strength",
+        "status": "unverified"
+      }
+    ],
+    "bows": [
+      {
+        "rank": "D",
+        "art": "curved-shot",
+        "status": "unmarked"
+      },
+      {
+        "rank": "C",
+        "art": "breakaway-shot",
+        "status": "unmarked"
+      }
+    ],
+    "spears": [
+      {
+        "rank": "D",
+        "art": "tempest-spear",
+        "status": "unmarked"
+      },
+      {
+        "rank": "C",
+        "art": "jab",
+        "status": "unmarked"
+      },
+      {
+        "rank": "B",
+        "art": "protective-storm",
+        "status": "unmarked"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Top Form",
+      "level": 20,
+      "effect": "Changes the Effect of Hot-Headed to grant +15"
+    },
+    {
+      "name": "Top Form+",
+      "level": 35,
+      "effect": "Changes the effect of Hot-Headed to grant +20."
+    }
+  ],
+  "birthday": "9/17",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "gladiator"
+      ],
+      "specialty": [
+        "myrmidon"
+      ],
+      "advanced": [
+        "shido"
+      ],
+      "master": [
+        "swordmaster"
+      ],
+      "divine": [
+        "the-blade"
+      ]
+    }
+  },
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "read-the-winds",
+    "axes-lv-1",
+    "knightly-senses",
+    "evasion",
+    "fists-lv-1",
+    "distraction",
+    "narrow-defense",
+    "close-quarters",
+    "swords-lv-2",
+    "infantry-move",
+    "close-quarters-plus"
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "id": "jasmine",
+  "name": "Jasmine",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Jasmine",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/jasmine/",
+    "https://fortunesweave.co.uk/characters/jasmine",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "female",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": null,
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 1,
+      "renown": 8,
+      "note": "Pay 2,000G"
+    },
+    "dietrich": {
+      "supportLevel": 3,
+      "renown": 9,
+      "note": "Pay 5,000G"
+    },
+    "theodora": {
+      "supportLevel": 3,
+      "renown": 8,
+      "note": "Pay 5,000G"
+    },
+    "leda": {
+      "supportLevel": 2,
+      "renown": 4,
+      "note": "Pay 500G"
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "soldier",
+  "startingClassName": "Soldier",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 50,
+    "str": 40,
+    "mag": 20,
+    "spd": 30,
+    "dex": 45,
+    "def": 45,
+    "res": 25,
+    "lck": 40,
+    "cha": 45
+  },
+  "skills": {
+    "strengths": [
+      "axes",
+      "heavyArmor",
+      "spears"
+    ],
+    "weaknesses": [
+      "flying",
+      "swords"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Expert Counter",
+    "effect": "If foe attacks first, grants Hit+20 to unit during combat"
+  },
+  "likes": [
+    "memories of her spouse",
+    "her mercenary comrades",
+    "talking about making money",
+    "counting money"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/a/af/FEFW_Nintendo_Today_Jasmine_profile.webp",
+    "file": "FEFW_Nintendo_Today_Jasmine_profile.webp",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "fire",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "laia",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "resquia",
+        "status": "game8",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "rescue",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "axes": [
+      {
+        "rank": "D",
+        "art": "guard-spike",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "spike",
+        "status": "verified"
+      },
+      {
+        "rank": null,
+        "art": "discerning-blow",
+        "status": "verified"
+      },
+      {
+        "rank": null,
+        "art": "reflecting-dance",
+        "status": "verified"
+      },
+      {
+        "rank": null,
+        "art": "stormstep",
+        "status": "verified"
+      }
+    ],
+    "bows": [
+      {
+        "rank": null,
+        "art": "curved-shot",
+        "status": "verified"
+      }
+    ],
+    "gauntlets": [
+      {
+        "rank": null,
+        "art": "mighty-fist",
+        "status": "verified"
+      },
+      {
+        "rank": null,
+        "art": "battle-blow",
+        "status": "verified"
+      }
+    ],
+    "spears": [
+      {
+        "rank": "C",
+        "art": "armored-blow",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "art": "protective-storm",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "tempest-spear",
+        "status": "verified"
+      }
+    ],
+    "swords": [
+      {
+        "rank": "D",
+        "art": "wrath-strike",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "grounder",
+        "status": "verified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Raging Counter",
+      "level": 20,
+      "effect": "If foe attacks first, grants Atk+3 to unit during combat."
+    },
+    {
+      "name": "Raging Counter+",
+      "level": 35,
+      "effect": "If foe attacks first, grants Atk+3, Crit+10 to unit during combat."
+    }
+  ],
+  "birthday": "11/10",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "ornius-rider"
+      ],
+      "specialty": [
+        "wing-soldier"
+      ],
+      "advanced": [
+        "dragoon"
+      ],
+      "master": [
+        "castle-knight"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: turam.dev starting class: \"Soldier\" (Lance D or Axe D).",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "swords-lv-1",
+    "spears-lv-1",
+    "armored-move",
+    "positioning",
+    "axes-lv-3",
+    "armored-combat",
+    "pursuit-defense",
+    "build-plus5"
+  ]
+}

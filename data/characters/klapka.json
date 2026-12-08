@@ -1,0 +1,116 @@
+{
+  "id": "klapka",
+  "name": "Klapka",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Klapka",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/klapka/",
+    "https://fortunesweave.co.uk/characters/klapka"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "spoiler": {
+    "part": 3
+  },
+  "notes": null,
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Post Heroic Games Recruits",
+  "routes": [],
+  "recruitment": null,
+  "laterRecruitment": {
+    "part": 3,
+    "text": "Part III: Salvation, Sixth Section - keep Klapka alive as a guest unit during Part III: Salvation, Fifth Section."
+  },
+  "startingClass": "guardian",
+  "startingClassName": "Guardian",
+  "startingLevel": 63,
+  "baseStats": {
+    "hp": 60,
+    "str": 38,
+    "mag": 6,
+    "spd": 19,
+    "dex": 35,
+    "def": 50,
+    "res": 20,
+    "lck": 19,
+    "cha": 25,
+    "bld": 7
+  },
+  "growths": {
+    "hp": 40,
+    "str": 40,
+    "mag": 10,
+    "spd": 25,
+    "dex": 45,
+    "def": 50,
+    "res": 15,
+    "lck": 25,
+    "cha": 35
+  },
+  "skills": {
+    "strengths": [
+      "whiteMagic",
+      "infantry",
+      "spears"
+    ],
+    "weaknesses": [],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Spirit of Silver",
+    "effect": "After combat, grants Def+1 to unit until end of map. (Max +10) Trigger % = Def"
+  },
+  "likes": [
+    "Mosa pride",
+    "his wife",
+    "tales of heroism"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/b/b4/Medium_portrait_klapka_fe18.png",
+    "file": "Medium_portrait_klapka_fe18.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Joins outside the Part I recruitment table",
+  "conflicts": "FE Wiki Klapka bases (Lv63 Guardian): HP60 Str38 Mag6 Skl35 Spd19 Lck19 Def50 Res20 Cha25 Bld7 - order given uses 'Skl' so mapping uncertain; stored in notes only.",
+  "learnset": {
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "laia",
+        "status": "game8",
+        "confirmedBy": [
+          "game8"
+        ]
+      }
+    ]
+  },
+  "birthday": "2/13",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "advanced": [
+        "guardian"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: Base stats from fortunesweave.co.uk: \"Base stats as recorded at Level 63 (Guardian), before class modifiers.\" Level 63 is as written (unverified); Build not given. Strengths only from co.uk (turam lists none).",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "baseStatsAt": {
+    "level": 63,
+    "class": "Guardian"
+  }
+}

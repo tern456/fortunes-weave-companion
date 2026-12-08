@@ -1,0 +1,287 @@
+{
+  "id": "loretta",
+  "name": "Loretta",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Loretta",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/loretta/",
+    "https://fortunesweave.co.uk/characters/loretta",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "female",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Linaria Dewdrops",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 3,
+      "renown": 7,
+      "note": "Give 3 Iron Swords"
+    },
+    "dietrich": {
+      "supportLevel": 3,
+      "renown": 9,
+      "note": "Give 3 Iron Swords"
+    },
+    "theodora": {
+      "supportLevel": 3,
+      "renown": 5,
+      "note": "Give 3 Iron Swords"
+    },
+    "leda": {
+      "supportLevel": 3,
+      "renown": 5,
+      "note": "Give 3 Iron Swords"
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "commoner",
+  "startingClassName": "Commoner",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 35,
+    "str": 35,
+    "mag": 35,
+    "spd": 55,
+    "dex": 40,
+    "def": 30,
+    "res": 40,
+    "lck": 30,
+    "cha": 30
+  },
+  "skills": {
+    "strengths": [
+      "flying",
+      "spears",
+      "swords"
+    ],
+    "weaknesses": [
+      "heavyArmor"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Steadfast",
+    "effect": "If unit's HP ≥ 50%, grants Avo+10 during combat"
+  },
+  "likes": [
+    "dependable people",
+    "sweets",
+    "her friends",
+    "sword-training",
+    "fishing"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/7/7c/FEFW_Loretta_portrait.png",
+    "file": "FEFW_Loretta_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "fire",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "thunder",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "bolganone",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "thoron",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "restore",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "seraphim",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      },
+      {
+        "rank": "S",
+        "spell": "rescue",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "swords": [
+      {
+        "rank": "D",
+        "art": "haze-slice",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "art": "chop",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "art": "heat-haze",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "art": "gale-blow",
+        "status": "unverified"
+      }
+    ],
+    "spears": [
+      {
+        "rank": "D",
+        "art": "tempest-spear",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "art": "quick-thrust",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "art": "khamsin",
+        "status": "unverified"
+      }
+    ],
+    "axes": [
+      {
+        "rank": "D",
+        "art": "half-spike",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "art": "spike",
+        "status": "unverified"
+      }
+    ],
+    "bows": [
+      {
+        "rank": "D",
+        "art": "warning-shot",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "art": "snipe",
+        "status": "unverified"
+      }
+    ],
+    "gauntlets": [
+      {
+        "rank": "D",
+        "art": "beatdown",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "art": "fading-blow",
+        "status": "unverified"
+      }
+    ],
+    "support": [
+      {
+        "rank": null,
+        "art": "shove",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Peak Form",
+      "level": 20,
+      "effect": "If unit HP = 100%, grants Atk+3 during combat."
+    },
+    {
+      "name": "Peak Form+",
+      "level": 35,
+      "effect": "If unit's HP = 100%, grants Atk+3, Avo+10 during combat."
+    }
+  ],
+  "birthday": "8/23",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "ornius-rider"
+      ],
+      "specialty": [
+        "wing-soldier"
+      ],
+      "advanced": [
+        "bardinger"
+      ],
+      "master": [
+        "celestial-trooper"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: Sources differ (union used): turam strengths ['spears', 'swords'] weaknesses []; fortunesweave.co.uk strengths ['flying', 'spears', 'swords'] weaknesses ['heavyArmor'].",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "read-the-winds",
+    "flitting-flier",
+    "distraction"
+  ]
+}

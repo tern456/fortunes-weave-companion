@@ -1,0 +1,77 @@
+[
+  {
+    "id": "purifying-flash",
+    "name": "Purifying Flash",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "eshmel",
+    "blazeCost": 1,
+    "requiredGauge": null,
+    "range": "0-3",
+    "effect": "Pierces foes with a spear of holy light. Effective vs. undead.",
+    "unlock": "Prologue: Descent"
+  },
+  {
+    "id": "purifying-flash-plus",
+    "name": "Purifying Flash+",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "eshmel",
+    "blazeCost": 2,
+    "requiredGauge": 2,
+    "range": "0-3",
+    "effect": "Pierces foes with a spear of holy light. Effective vs. undead. Guaranteed to hit.",
+    "unlock": "Start of Part III"
+  },
+  {
+    "id": "nine-sky-strike",
+    "name": "Nine-Sky Strike",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "eshmel",
+    "blazeCost": 6,
+    "requiredGauge": 6,
+    "range": "0-3",
+    "effect": "Pierces foes with a spear of holy light. Effective vs. undead.",
+    "unlock": "Start of Part III"
+  },
+  {
+    "id": "nine-sky-strike-plus",
+    "name": "Nine-Sky Strike+",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "eshmel",
+    "blazeCost": 6,
+    "requiredGauge": 9,
+    "range": "0-3",
+    "effect": "Pierces foes with a spear of holy light. Effective+ vs. undead. Guaranteed to hit.",
+    "unlock": "Start of Part III"
+  },
+  {
+    "id": "cleave-heaven",
+    "name": "Cleave Heaven",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "eshmel",
+    "blazeCost": 6,
+    "requiredGauge": 11,
+    "range": "0-3",
+    "effect": "Pierces foes with a spear of holy light. Effective+ vs. undead. Guaranteed to hit.",
+    "unlock": "Start of Part III"
+  }
+]

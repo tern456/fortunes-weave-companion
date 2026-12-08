@@ -1,0 +1,400 @@
+[
+  {
+    "id": "cai-paralogue-friendly-match-with-brigid-s-king-b",
+    "name": "Paralogue 'Friendly Match with Brigid's King' (Bertrand's) - window 9/17-9/25.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21387-fire-emblem-fortunes-weave-paralogues-how-to-access-all-paralogue-battles-where-to-find-them"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "cai",
+    "part": 1,
+    "chapter": 10,
+    "kind": "paralogue",
+    "howToAvoid": "Talk to Bertrand in Dagsion between 9/17 and 9/25.",
+    "consequence": "Lose rewards; required for Peppe recruitment.",
+    "characters": [
+      "bertrand",
+      "peppe"
+    ]
+  },
+  {
+    "id": "cai-paralogue-secret-of-the-vanished-carriage-tal",
+    "name": "Paralogue 'Secret of the Vanished Carriage' (Talimun's) - 9/17-9/22 or 10/1-10/10 (deadline 10/12). Not on Leda's route.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21387-fire-emblem-fortunes-weave-paralogues-how-to-access-all-paralogue-battles-where-to-find-them"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "cai",
+    "part": 1,
+    "chapter": 10,
+    "kind": "paralogue",
+    "howToAvoid": "Talk to Talimun in Dagsion during one of the two windows.",
+    "consequence": "Lose Cleansing Blade, 20,000G, 150R; Talimun's paralogue completion in Part I is required for Talimun to join in Part III and for Ursula's recruitment.",
+    "characters": [
+      "talimun",
+      "ursula",
+      "leda"
+    ]
+  },
+  {
+    "id": "cai-paralogue-golden-secret-anna-s-window-9-24",
+    "name": "Paralogue 'Golden Secret' (Anna's) - window 9/24-10/5, deadline 10/5. Not on Leda's route.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21387-fire-emblem-fortunes-weave-paralogues-how-to-access-all-paralogue-battles-where-to-find-them"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "cai",
+    "part": 1,
+    "chapter": 10,
+    "kind": "paralogue",
+    "howToAvoid": "Accept before 10/5.",
+    "consequence": "Lose Orichalcum, 20,000G, 150R.",
+    "characters": [
+      "anna",
+      "leda"
+    ]
+  },
+  {
+    "id": "cai-paralogue-orchel-s-regret-orchel-s-window",
+    "name": "Paralogue 'Orchel's Regret' (Orchel's) - window 10/18-10/19 (rpgsite walkthrough: 10/18-10/20), deadline 10/21. Cai's window is extremely short.",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/category/paralogue/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "cai",
+    "part": 1,
+    "chapter": 11,
+    "kind": "paralogue",
+    "howToAvoid": "Be in Dagsion on 10/18 and accept immediately.",
+    "consequence": "Lose Healing Staff, 20,000G, 150R; Orchel's paralogue is required for Orchel to join in Part III and for Diego's recruitment.",
+    "characters": [
+      "orchel",
+      "diego",
+      "cai"
+    ]
+  },
+  {
+    "id": "cai-mentorship-special-request-from-pop-renown-7",
+    "name": "Mentorship 'Special Request from Pop' (Renown 7), ends 11/27.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "cai",
+    "part": 1,
+    "chapter": 5,
+    "kind": "quest",
+    "howToAvoid": "Reach Renown 7 and complete before 11/27.",
+    "consequence": "Lose Caladrius class unlock, 8000G.",
+    "characters": []
+  },
+  {
+    "id": "cai-mentorship-special-request-from-mom-renown-8",
+    "name": "Mentorship 'Special Request from Mom' (Renown 8), ends 11/27.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "cai",
+    "part": 1,
+    "chapter": 8,
+    "kind": "quest",
+    "howToAvoid": "Reach Renown 8 and complete before 11/27.",
+    "consequence": "Lose Dragoon class unlock, 8000G.",
+    "characters": []
+  },
+  {
+    "id": "cai-mentorship-the-white-maned-demon-s-request-re",
+    "name": "Mentorship 'The White-Maned Demon's Request' (Renown 10), ends 11/27.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "cai",
+    "part": 1,
+    "chapter": 9,
+    "kind": "quest",
+    "howToAvoid": "Reach Renown 10 and complete before 11/27.",
+    "consequence": "Lose Advanced License.",
+    "characters": []
+  },
+  {
+    "id": "cai-kindness-quest-lost-hair-clip-ends-2-28",
+    "name": "Kindness Quest 'Lost Hair Clip' (ends 2/28).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "cai",
+    "part": 1,
+    "chapter": 3,
+    "kind": "quest",
+    "howToAvoid": "Complete before 2/28.",
+    "consequence": "Lose 550G, 100R.",
+    "characters": []
+  },
+  {
+    "id": "cai-kindness-quest-furious-vengeance-ends-2-28",
+    "name": "Kindness Quest 'Furious Vengeance' (ends 2/28).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "cai",
+    "part": 1,
+    "chapter": 3,
+    "kind": "quest",
+    "howToAvoid": "Complete before 2/28.",
+    "consequence": "Lose 550G, 130R.",
+    "characters": []
+  },
+  {
+    "id": "cai-kindness-quest-the-fabled-sunset-ends-2-28",
+    "name": "Kindness Quest 'The Fabled Sunset' (ends 2/28).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "cai",
+    "part": 1,
+    "chapter": 3,
+    "kind": "quest",
+    "howToAvoid": "Complete before 2/28.",
+    "consequence": "Lose 550G, 130R.",
+    "characters": []
+  },
+  {
+    "id": "cai-kindness-quest-the-missing-granddaughter-ends",
+    "name": "Kindness Quest 'The Missing Granddaughter' (ends 3/7).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "cai",
+    "part": 1,
+    "chapter": 4,
+    "kind": "quest",
+    "howToAvoid": "Complete before 3/7.",
+    "consequence": "Lose 1500G, 100R.",
+    "characters": []
+  },
+  {
+    "id": "cai-kindness-quest-cleaning-an-abandoned-house-en",
+    "name": "Kindness Quest 'Cleaning an Abandoned House' (ends 4/10).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "cai",
+    "part": 1,
+    "chapter": 4,
+    "kind": "quest",
+    "howToAvoid": "Complete before 4/10.",
+    "consequence": "Lose 1500G, 130R.",
+    "characters": []
+  },
+  {
+    "id": "cai-kindness-quest-hidden-memories-ends-7-9",
+    "name": "Kindness Quest 'Hidden Memories' (ends 7/9).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "cai",
+    "part": 1,
+    "chapter": 5,
+    "kind": "quest",
+    "howToAvoid": "Complete before 7/9.",
+    "consequence": "Lose 2000G, 100R.",
+    "characters": []
+  },
+  {
+    "id": "cai-kindness-quest-request-to-capture-orniuses-en",
+    "name": "Kindness Quest 'Request to Capture Orniuses' (ends 9/1).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "cai",
+    "part": 1,
+    "chapter": 5,
+    "kind": "quest",
+    "howToAvoid": "Complete before 9/1.",
+    "consequence": "Lose 2000G, 200R.",
+    "characters": []
+  },
+  {
+    "id": "cai-kindness-quest-a-peculiar-message-ends-5-20",
+    "name": "Kindness Quest 'A Peculiar Message' (ends 5/20).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "cai",
+    "part": 1,
+    "chapter": 5,
+    "kind": "quest",
+    "howToAvoid": "Complete before 5/20.",
+    "consequence": "Lose 2000G, 180R.",
+    "characters": []
+  },
+  {
+    "id": "cai-kindness-quest-vegetables-for-saramis-guests",
+    "name": "Kindness Quest 'Vegetables for Saramis Guests' (ends 11/27).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "cai",
+    "part": 1,
+    "chapter": 6,
+    "kind": "quest",
+    "howToAvoid": "Complete before 11/27.",
+    "consequence": "Lose 2500G, 200R.",
+    "characters": []
+  },
+  {
+    "id": "cai-kindness-quest-lost-temple-cat-ends-5-20",
+    "name": "Kindness Quest 'Lost Temple Cat' (ends 5/20).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "cai",
+    "part": 1,
+    "chapter": 6,
+    "kind": "quest",
+    "howToAvoid": "Complete before 5/20.",
+    "consequence": "Lose 2500G, 130R.",
+    "characters": []
+  },
+  {
+    "id": "cai-kindness-quest-a-bouquet-of-eternal-love-ends",
+    "name": "Kindness Quest 'A Bouquet of Eternal Love' (ends 9/1).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "cai",
+    "part": 1,
+    "chapter": 6,
+    "kind": "quest",
+    "howToAvoid": "Complete before 9/1.",
+    "consequence": "Lose 2500G, 130R.",
+    "characters": []
+  },
+  {
+    "id": "cai-kindness-quest-helping-a-bug-hater-ends-9-1",
+    "name": "Kindness Quest 'Helping a Bug Hater' (ends 9/1).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "cai",
+    "part": 1,
+    "chapter": 6,
+    "kind": "quest",
+    "howToAvoid": "Complete before 9/1.",
+    "consequence": "Lose 2500G, 100R.",
+    "characters": []
+  },
+  {
+    "id": "cai-kindness-quest-trouble-at-the-gate-ends-11-27",
+    "name": "Kindness Quest 'Trouble at the Gate' (ends 11/27).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "cai",
+    "part": 1,
+    "chapter": 7,
+    "kind": "quest",
+    "howToAvoid": "Complete before 11/27.",
+    "consequence": "Lose 3000G, 100R.",
+    "characters": []
+  },
+  {
+    "id": "cai-kindness-quest-the-artisans-of-megaira-ends-1",
+    "name": "Kindness Quest 'The Artisans of Megaira' (ends 11/27).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "cai",
+    "part": 1,
+    "chapter": 7,
+    "kind": "quest",
+    "howToAvoid": "Complete before 11/27.",
+    "consequence": "Lose 5000G, 130R.",
+    "characters": []
+  },
+  {
+    "id": "cai-kindness-quest-help-my-feelings-take-wing-end",
+    "name": "Kindness Quest 'Help My Feelings Take Wing' (ends 7/9).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "cai",
+    "part": 1,
+    "chapter": 7,
+    "kind": "quest",
+    "howToAvoid": "Complete before 7/9.",
+    "consequence": "Lose 3000G, 130R.",
+    "characters": []
+  },
+  {
+    "id": "cai-kindness-quest-fish-are-gross-ends-10-23",
+    "name": "Kindness Quest 'Fish Are Gross' (ends 10/23).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "cai",
+    "part": 1,
+    "chapter": 7,
+    "kind": "quest",
+    "howToAvoid": "Complete before 10/23.",
+    "consequence": "Lose 3000G, 180R.",
+    "characters": []
+  },
+  {
+    "id": "cai-kindness-quest-a-flying-steed-ends-11-27",
+    "name": "Kindness Quest 'A Flying Steed' (ends 11/27).",
+    "sources": [
+      "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "cai",
+    "part": 1,
+    "chapter": 11,
+    "kind": "quest",
+    "howToAvoid": "Complete before 11/27.",
+    "consequence": "Lose 4000G, 130R.",
+    "characters": []
+  }
+]

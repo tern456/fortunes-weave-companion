@@ -1,0 +1,284 @@
+{
+  "id": "olympia",
+  "name": "Olympia",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Olympia",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/olympia/",
+    "https://fortunesweave.co.uk/characters/olympia",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "female",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Rose Tempest",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 3,
+      "renown": 8,
+      "note": "Complete 3 quests"
+    },
+    "dietrich": {
+      "supportLevel": 3,
+      "renown": 6,
+      "note": "Complete 3 quests"
+    },
+    "theodora": {
+      "supportLevel": 3,
+      "renown": 9,
+      "note": "Complete 3 quests"
+    },
+    "leda": {
+      "auto": true
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "diviner",
+  "startingClassName": "Diviner",
+  "startingLevel": 5,
+  "baseStats": {
+    "hp": 25,
+    "str": 6,
+    "mag": 14,
+    "spd": 8,
+    "dex": 7,
+    "def": 6,
+    "res": 8,
+    "lck": 8,
+    "cha": 9,
+    "bld": 1
+  },
+  "growths": {
+    "hp": 35,
+    "str": 35,
+    "mag": 50,
+    "spd": 35,
+    "dex": 35,
+    "def": 30,
+    "res": 40,
+    "lck": 40,
+    "cha": 40
+  },
+  "skills": {
+    "strengths": [
+      "axes",
+      "whiteMagic"
+    ],
+    "weaknesses": [
+      "spears"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Competitive Zeal",
+    "effect": "When equipped with magic, grants Crit +10"
+  },
+  "likes": [
+    "studying song and dance",
+    "getting attention"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/0/0e/FEFW_Olympia_portrait.png",
+    "file": "FEFW_Olympia_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "thunder",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "blizzard",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "thoron",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "ice-blade",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "S",
+        "spell": "bolting",
+        "status": "unverified"
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "D",
+        "spell": "nosferatu",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "emergis",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "physic",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "silence",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "S",
+        "spell": "berserk",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      }
+    ],
+    "support": [
+      {
+        "rank": null,
+        "art": "song-of-feeling",
+        "status": "unverified"
+      }
+    ],
+    "axes": [
+      {
+        "rank": "D",
+        "art": "spike",
+        "status": "unverified"
+      }
+    ],
+    "gauntlets": [
+      {
+        "rank": "D",
+        "art": "mighty-fist",
+        "status": "unverified"
+      }
+    ],
+    "swords": [
+      {
+        "rank": "D",
+        "art": "wrath-strike",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Ardent Nosferatu",
+      "level": 20,
+      "effect": "When using Nosferatu, grants Atk+3, Crit+5 during combat."
+    },
+    {
+      "name": "Ardent Nosferatu+",
+      "level": 35,
+      "effect": "When using Nosferatu, grants Atk+5, Crit+10 during combat."
+    }
+  ],
+  "birthday": "4/11",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "diviner"
+      ],
+      "specialty": [
+        "shaman"
+      ],
+      "advanced": [
+        "ovate"
+      ],
+      "master": [
+        "wiseman"
+      ],
+      "divine": [
+        "the-avatar"
+      ]
+    }
+  },
+  "baseStatBonuses": null,
+  "skillRanksObserved": "Black Magic E+, White Magic D, others E",
+  "passives": [
+    "read-the-winds",
+    "black-magic-lv-1",
+    "axes-lv-1",
+    "knightly-senses",
+    "attack-formation",
+    "evasion",
+    "black-magic-lv-3",
+    "steady-shot",
+    "white-magic-lv-3",
+    "armored-combat",
+    "threaten-plus",
+    "white-magic-mastery"
+  ]
+}

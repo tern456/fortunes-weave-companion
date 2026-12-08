@@ -1,0 +1,102 @@
+{
+  "id": "theodora",
+  "name": "Theodora's Path",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Fire_Emblem:_Fortune%27s_Weave",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://fortunesweave.co.uk/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "lord": "theodora",
+  "obelisk": "Wolf Obelisk",
+  "chapters": [
+    {
+      "part": 1,
+      "n": 1,
+      "name": "Theodora, the Iron Bastion"
+    },
+    {
+      "part": 1,
+      "n": 2,
+      "name": "Dyan's Uprising"
+    },
+    {
+      "part": 1,
+      "n": 3,
+      "name": "Tumult at the Imperial Capital"
+    },
+    {
+      "part": 1,
+      "n": 4,
+      "name": "Unlikely Alliances"
+    },
+    {
+      "part": 1,
+      "n": 5,
+      "name": "An Ominous Clash"
+    },
+    {
+      "part": 1,
+      "n": 6,
+      "name": "The Treasure Hunter"
+    },
+    {
+      "part": 1,
+      "n": 7,
+      "name": "A Voice from the Darkness"
+    },
+    {
+      "part": 1,
+      "n": 8,
+      "name": "Rendezvous with Troy"
+    },
+    {
+      "part": 1,
+      "n": 9,
+      "name": "To the Forbidden Land"
+    },
+    {
+      "part": 1,
+      "n": 10,
+      "name": "The Queen and the Merchant"
+    },
+    {
+      "part": 1,
+      "n": 11,
+      "name": "A Sudden Turn"
+    },
+    {
+      "part": 1,
+      "n": 12,
+      "name": "The War of Zanbar"
+    }
+  ],
+  "perks": [
+    "Battalion recruitment from town nodes; Assigned Battalions give bonus stats; Gambits for area effects and healing (KeenGamer)",
+    "Collection runs to gather resources; Send Supplies quest chain (Ch5-11, all deadline 24/10) (KeenGamer; fortunesweave.co.uk)",
+    "Sea travel access (KeenGamer)"
+  ],
+  "routeLockedClasses": [
+    "cataphract"
+  ],
+  "alsoUnlockable": [
+    "guardian",
+    "dragoon"
+  ],
+  "paralogues": [
+    "Diversionary Tactics",
+    "Friendly Match with Brigid's King",
+    "Secret of the Vanished Carriage",
+    "Golden Secret",
+    "Great Escape",
+    "Sealed-Off Past",
+    "Orchel's Regret"
+  ],
+  "deployment": {
+    "part1Chapter1": null,
+    "part2": 14,
+    "part2Confirmed": false
+  },
+  "part2Recruits": []
+}

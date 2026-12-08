@@ -1,0 +1,211 @@
+[
+  {
+    "id": "vandhal-trading-co-dagsion-all",
+    "route": "all",
+    "chapterOrLocation": "Vandhal Trading Co. - Dagsion",
+    "sells": [
+      "iron-sword",
+      "da-mina-sword",
+      "levin-sword"
+    ],
+    "type": "exchange",
+    "notes": "Inventory scales with renown; also shields, rings, amulets.",
+    "source": "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/"
+  },
+  {
+    "id": "vandhal-trading-co-gaura-grassland-amalthea-all",
+    "route": "all",
+    "chapterOrLocation": "Vandhal Trading Co. - Gaura Grassland (Amalthea)",
+    "sells": [
+      "concoction"
+    ],
+    "type": "exchange",
+    "notes": "Also Da Mina Shield, Victory Gem",
+    "source": "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/"
+  },
+  {
+    "id": "vandhal-trading-co-santana-bridge-amalthea-all",
+    "route": "all",
+    "chapterOrLocation": "Vandhal Trading Co. - Santana Bridge (Amalthea)",
+    "sells": [
+      "vulnerary",
+      "concoction",
+      "antitoxin",
+      "simple-weapon-crate",
+      "quality-weapon-crate"
+    ],
+    "type": "exchange",
+    "source": "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/"
+  },
+  {
+    "id": "vandhal-trading-co-valley-of-black-wings-idiya-all",
+    "route": "all",
+    "chapterOrLocation": "Vandhal Trading Co. - Valley of Black Wings (Idiya)",
+    "sells": [
+      "da-mina-bow",
+      "dew-of-protection"
+    ],
+    "type": "exchange",
+    "notes": "Also masks, Giants' Meat",
+    "source": "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/"
+  },
+  {
+    "id": "vandhal-trading-co-fina-reef-castalia-all",
+    "route": "all",
+    "chapterOrLocation": "Vandhal Trading Co. - Fina Reef (Castalia)",
+    "sells": [
+      "da-mina-spear",
+      "concoction"
+    ],
+    "type": "exchange",
+    "notes": "Also Talisman Shield, Scourge Gem",
+    "source": "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/"
+  },
+  {
+    "id": "vandhal-trading-co-peluza-cape-elektra-all",
+    "route": "all",
+    "chapterOrLocation": "Vandhal Trading Co. - Peluza Cape (Elektra)",
+    "sells": [
+      "quality-weapon-crate"
+    ],
+    "type": "exchange",
+    "notes": "Also Wander Gem, Spirit Gem, Zamir",
+    "source": "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/"
+  },
+  {
+    "id": "vandhal-trading-co-alecto-saveilon-all",
+    "route": "all",
+    "chapterOrLocation": "Vandhal Trading Co. - Alecto (Saveilon)",
+    "sells": [
+      "da-mina-axe",
+      "concoction"
+    ],
+    "type": "exchange",
+    "source": "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/"
+  },
+  {
+    "id": "vandhal-trading-co-raivo-port-melias-all",
+    "route": "all",
+    "chapterOrLocation": "Vandhal Trading Co. - Raivo Port (Melias)",
+    "sells": [],
+    "type": "exchange",
+    "notes": "Challenge Gem, amulets, weapon crates",
+    "source": "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/"
+  },
+  {
+    "id": "vandhal-trading-co-zeet-lake-thaleia-all",
+    "route": "all",
+    "chapterOrLocation": "Vandhal Trading Co. - Zeet Lake (Thaleia)",
+    "sells": [
+      "da-mina-gauntlets",
+      "hunters-ring",
+      "sacred-gem",
+      "sea-star-stone"
+    ],
+    "type": "exchange",
+    "source": "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/"
+  },
+  {
+    "id": "vandhal-trading-co-mahon-castle-town-solidus-all",
+    "route": "all",
+    "chapterOrLocation": "Vandhal Trading Co. - Mahon Castle Town (Solidus)",
+    "sells": [],
+    "type": "exchange",
+    "notes": "Poisonbane/Poisonhunt Gems, weapon/manual/ore crates",
+    "source": "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/"
+  },
+  {
+    "id": "vandhal-trading-co-smiling-stone-lambush-all",
+    "route": "all",
+    "chapterOrLocation": "Vandhal Trading Co. - Smiling Stone (Lambush)",
+    "sells": [
+      "concoction"
+    ],
+    "type": "exchange",
+    "notes": "Nullwind Gem, Gift Box, Luxury Vegetable Crate",
+    "source": "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/"
+  },
+  {
+    "id": "cleansing-blade-exchange-vandhal-trading-co-osiris-ch-6-all",
+    "route": "all",
+    "chapterOrLocation": "Cleansing Blade exchange (Vandhal Trading Co./Osiris), Ch.6",
+    "sells": [
+      "cleansing-blade"
+    ],
+    "type": "exchange",
+    "notes": "Cost 3x Ladon Pike",
+    "source": "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+  },
+  {
+    "id": "ch-6-zoste-or-callianeria-port-leda",
+    "route": "leda",
+    "chapterOrLocation": "Ch.6 - Zoste or Callianeria Port",
+    "sells": [
+      "flyssa"
+    ],
+    "source": "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-ledas-path-walkthrough"
+  },
+  {
+    "id": "ch-6-raivo-port-leda",
+    "route": "leda",
+    "chapterOrLocation": "Ch.6 - Raivo Port",
+    "sells": [
+      "halberd"
+    ],
+    "source": "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-ledas-path-walkthrough"
+  },
+  {
+    "id": "ch-6-grand-aragon-thalia-leda",
+    "route": "leda",
+    "chapterOrLocation": "Ch.6 - Grand Aragon (Thalia)",
+    "sells": [
+      "hammer"
+    ],
+    "source": "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-ledas-path-walkthrough"
+  },
+  {
+    "id": "ch-5-shop-leda",
+    "route": "leda",
+    "chapterOrLocation": "Ch.5 shop",
+    "sells": [
+      "javelin",
+      "hand-axe"
+    ],
+    "source": "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-ledas-path-walkthrough"
+  },
+  {
+    "id": "ch-9-shops-leda",
+    "route": "leda",
+    "chapterOrLocation": "Ch.9 shops",
+    "sells": [
+      "da-mina-sword",
+      "da-mina-spear",
+      "da-mina-axe",
+      "da-mina-bow",
+      "da-mina-gauntlets",
+      "short-spear",
+      "short-axe"
+    ],
+    "notes": "Walkthrough says \"Da Mina weapons\"; exact types assumed",
+    "source": "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-ledas-path-walkthrough"
+  },
+  {
+    "id": "ch-5-shop-theodora",
+    "route": "theodora",
+    "chapterOrLocation": "Ch.5 shop",
+    "sells": [
+      "bronze-sword"
+    ],
+    "source": "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+  },
+  {
+    "id": "ch-8-shop-theodora",
+    "route": "theodora",
+    "chapterOrLocation": "Ch.8 shop",
+    "sells": [
+      "javelin",
+      "hand-axe"
+    ],
+    "source": "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+  }
+]

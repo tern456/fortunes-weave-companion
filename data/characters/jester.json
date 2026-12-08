@@ -1,0 +1,167 @@
+{
+  "id": "jester",
+  "name": "Jester",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Jester",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/jester/",
+    "https://fortunesweave.co.uk/characters/jester",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": "turam.dev lists Shido as his starting class; FE Wiki says Commoner.",
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Fiery Mane",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 3,
+      "renown": 10,
+      "note": "Complete 3 quests"
+    },
+    "dietrich": {
+      "supportLevel": 3,
+      "renown": 6,
+      "note": "Complete 3 quests"
+    },
+    "theodora": {
+      "supportLevel": 3,
+      "renown": 9,
+      "note": "Complete 3 quests"
+    },
+    "leda": {
+      "supportLevel": 3,
+      "renown": 10,
+      "note": "Complete 3 quests"
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "commoner",
+  "startingClassName": "Commoner",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 40,
+    "str": 35,
+    "mag": 15,
+    "spd": 60,
+    "dex": 45,
+    "def": 35,
+    "res": 25,
+    "lck": 40,
+    "cha": 40
+  },
+  "skills": {
+    "strengths": [
+      "bows",
+      "infantry",
+      "swords"
+    ],
+    "weaknesses": [
+      "axes"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Blink of an Eye",
+    "effect": "After using Swap, grants Def+3 until unit's next phase"
+  },
+  "likes": [
+    "terrifying audiences",
+    "seeing fear in opponents' faces; being entertained by Bertrand"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/9/99/FEFW_Nintendo_Today_Jester_profile.webp",
+    "file": "FEFW_Nintendo_Today_Jester_profile.webp",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "wind",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "spell": "blizzard",
+        "status": "unverified"
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "laia",
+        "status": "unverified"
+      },
+      {
+        "rank": "C",
+        "spell": "restore",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Flickering Edge",
+      "level": 20,
+      "effect": "When unit avoids an attack, grants Atk+3 during combat."
+    },
+    {
+      "name": "Flickering Edge+",
+      "level": 35,
+      "effect": "When unit avoids an attack, grants Atk+5 during combat."
+    }
+  ],
+  "birthday": "9/18",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "gladiator"
+      ],
+      "specialty": [
+        "brigand"
+      ],
+      "advanced": [
+        "ranger"
+      ],
+      "master": [
+        "shadow-seeker"
+      ],
+      "divine": [
+        "the-apsara"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: Sources differ (union used): turam strengths ['bows', 'infantry', 'swords'] weaknesses []; fortunesweave.co.uk strengths ['bows', 'infantry', 'swords'] weaknesses ['axes'].",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "dodge",
+    "evasion",
+    "positioning",
+    "dodge-plus"
+  ]
+}

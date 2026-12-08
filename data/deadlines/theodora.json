@@ -1,0 +1,170 @@
+[
+  {
+    "id": "theodora-ch1",
+    "name": "Theodora chapter 1",
+    "sources": [
+      "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "No free time listed (story battle); Battle: Battle at Mahadu's Shrine.",
+    "route": "theodora",
+    "chapter": 1,
+    "freeFrom": null,
+    "date": null
+  },
+  {
+    "id": "theodora-ch2",
+    "name": "Theodora chapter 2",
+    "sources": [
+      "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "No free time listed (story battle); Battle: Scramble for the Throne.",
+    "route": "theodora",
+    "chapter": 2,
+    "freeFrom": null,
+    "date": null
+  },
+  {
+    "id": "theodora-ch3",
+    "name": "Theodora chapter 3",
+    "sources": [
+      "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "No free time listed (story battle); Battle: Battle vs. Bandits.",
+    "route": "theodora",
+    "chapter": 3,
+    "freeFrom": null,
+    "date": null
+  },
+  {
+    "id": "theodora-ch4",
+    "name": "Theodora chapter 4",
+    "sources": [
+      "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Free time 3/1-3/7; main battle follows end of free time; Battle: Qualifier: Gaia Brigade.",
+    "route": "theodora",
+    "chapter": 4,
+    "freeFrom": "3/1",
+    "date": "3/7"
+  },
+  {
+    "id": "theodora-ch5",
+    "name": "Theodora chapter 5",
+    "sources": [
+      "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Free time 3/8-3/21; main battle follows end of free time; Battle: Qualifier: Forgotten Alcor.",
+    "route": "theodora",
+    "chapter": 5,
+    "freeFrom": "3/8",
+    "date": "3/21"
+  },
+  {
+    "id": "theodora-ch6",
+    "name": "Theodora chapter 6",
+    "sources": [
+      "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Free time 3/22-4/20; main battle follows end of free time; Battle: Bahr Vahn Showdown; Battle on 4/21.",
+    "route": "theodora",
+    "chapter": 6,
+    "freeFrom": "3/22",
+    "date": "4/20"
+  },
+  {
+    "id": "theodora-ch7",
+    "name": "Theodora chapter 7",
+    "sources": [
+      "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Free time 4/21-5/28; main battle follows end of free time; Battle: Qualifier: Silver Knights of Tellus.",
+    "route": "theodora",
+    "chapter": 7,
+    "freeFrom": "4/21",
+    "date": "5/28"
+  },
+  {
+    "id": "theodora-ch8",
+    "name": "Theodora chapter 8",
+    "sources": [
+      "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Free time 6/1-6/30; main battle follows end of free time; Battle: Battle vs. the Har Hali.",
+    "route": "theodora",
+    "chapter": 8,
+    "freeFrom": "6/1",
+    "date": "6/30"
+  },
+  {
+    "id": "theodora-ch9",
+    "name": "Theodora chapter 9",
+    "sources": [
+      "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Free time 7/1-7/31; main battle follows end of free time; Battle: Battle vs. the Digammas.",
+    "route": "theodora",
+    "chapter": 9,
+    "freeFrom": "7/1",
+    "date": "7/31"
+  },
+  {
+    "id": "theodora-ch10",
+    "name": "Theodora chapter 10",
+    "sources": [
+      "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Free time 8/25-9/16; main battle follows end of free time; Battle: Main Match: Battle vs. Talimun.",
+    "route": "theodora",
+    "chapter": 10,
+    "freeFrom": "8/25",
+    "date": "9/16"
+  },
+  {
+    "id": "theodora-ch11",
+    "name": "Theodora chapter 11",
+    "sources": [
+      "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Free time 9/17-10/15; main battle follows end of free time; Battle: Semifinal: Battle vs. Cai.",
+    "route": "theodora",
+    "chapter": 11,
+    "freeFrom": "9/17",
+    "date": "10/15"
+  },
+  {
+    "id": "theodora-ch12",
+    "name": "Theodora chapter 12",
+    "sources": [
+      "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "note": "Free time 10/16-10/24; main battle follows end of free time; Battle: The Battle of Fort Zanbar.",
+    "route": "theodora",
+    "chapter": 12,
+    "freeFrom": "10/16",
+    "date": "10/24"
+  }
+]

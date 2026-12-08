@@ -1,0 +1,327 @@
+[
+  {
+    "id": "defense-stance",
+    "name": "Defense Stance",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "support",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": null,
+    "durabilityCost": 0,
+    "effect": "[Infantry] Grants Def+3 at cost of Avo-10 to unit until unit's next phase.",
+    "kind": "supportArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "draw-back",
+    "name": "Draw Back",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells",
+      "https://fireemblemwiki.org/wiki/Category:Combat_arts_of_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "support",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 0,
+    "effect": "Unit and adjacent ally move 1 space back. (Cannot use on large scale allies.)",
+    "kind": "supportArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "lend-defense",
+    "name": "Lend Defense",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "support",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1-2",
+    "durabilityCost": 0,
+    "effect": "Grants Def+2 to an ally until unit's next phase.",
+    "kind": "supportArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "lend-defense-plus",
+    "name": "Lend Defense Plus",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "support",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1-2",
+    "durabilityCost": 0,
+    "effect": "Grants Def+3 to an ally until unit's next phase.",
+    "kind": "supportArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "lend-dexterity",
+    "name": "Lend Dexterity",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "support",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 0,
+    "effect": "Grants Dex+2 to an ally until unit's next phase.",
+    "kind": "supportArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "lend-dexterity-plus",
+    "name": "Lend Dexterity Plus",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "support",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 0,
+    "effect": "Grants Dex+3 to an ally until unit's next phase.",
+    "kind": "supportArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "lend-luck-plus",
+    "name": "Lend Luck Plus",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "support",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 0,
+    "effect": "Grants Lck+3 to an ally until unit's next phase.",
+    "kind": "supportArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "lend-magic",
+    "name": "Lend Magic",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "support",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 0,
+    "effect": "Grants Mag/Res +2 to ally until unit's next phase.",
+    "kind": "supportArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "lend-magic-plus",
+    "name": "Lend Magic Plus",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "support",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1-2",
+    "durabilityCost": 0,
+    "effect": "Grants Mag/Res +3 to ally until unit's next phase.",
+    "kind": "supportArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "lend-speed",
+    "name": "Lend Speed",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "support",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 0,
+    "effect": "Grants Spd+2 to an ally until unit's next phase.",
+    "kind": "supportArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "lend-strength",
+    "name": "Lend Strength",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "support",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1-2",
+    "durabilityCost": 0,
+    "effect": "Grants Str+2 to an ally until unit's next phase.",
+    "kind": "supportArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "lend-strength-plus",
+    "name": "Lend Strength Plus",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "support",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 0,
+    "effect": "Grants Str+3 to an ally until unit's next phase.",
+    "kind": "supportArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "resist-stance",
+    "name": "Resist Stance",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "support",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": null,
+    "durabilityCost": 0,
+    "effect": "[Infantry] Grants Res+3 at the cost of Avo-10 to unit until unit's next phase.",
+    "kind": "supportArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "shove",
+    "name": "Shove",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "support",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 0,
+    "effect": "Adjacent ally moves 1 space forward. (Cannot use on large-scale allies.)",
+    "kind": "supportArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "song-of-courage",
+    "name": "Song of Courage",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "support",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1-2",
+    "durabilityCost": 0,
+    "effect": "Grants Dex/Spd+2 to allies in range until unit's next phase.",
+    "kind": "supportArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "song-of-feeling",
+    "name": "Song of Feeling",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "support",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1-2",
+    "durabilityCost": 0,
+    "effect": "Grants Str+2 to allies in range until unit's next phase.",
+    "kind": "supportArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "swap",
+    "name": "Swap",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells",
+      "https://fireemblemwiki.org/wiki/Category:Combat_arts_of_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "support",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 0,
+    "effect": "[Infantry] Unit and adjacent ally swap spaces. (Cannot use on large-scale allies)",
+    "kind": "supportArt",
+    "sourceStatus": "Documented"
+  }
+]

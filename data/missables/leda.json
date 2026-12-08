@@ -1,0 +1,196 @@
+[
+  {
+    "id": "leda-bertrand-s-paralogue-is-not-available-at-all-on",
+    "name": "Bertrand's paralogue is not available at all on Leda's route (so Peppe and Gaitz cannot be recruited there).",
+    "sources": [
+      "https://www.siliconera.com/when-do-fire-emblem-fortunes-weave-paralogue-quests-appear/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "leda",
+    "part": 1,
+    "chapter": null,
+    "kind": "paralogue",
+    "howToAvoid": "Do Bertrand's paralogue on Cai, Dietrich or Theodora route instead.",
+    "consequence": "Peppe is N/A on Leda route.",
+    "characters": [
+      "bertrand",
+      "gaitz",
+      "peppe",
+      "leda"
+    ]
+  },
+  {
+    "id": "leda-paralogue-queen-of-the-erased-anatolia-s-w",
+    "name": "Paralogue 'Queen of the Erased' (Anatolia's) - window 10/5-10/14, deadline 10/17. Only on Dietrich and Leda routes.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-leda-s-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "leda",
+    "part": 1,
+    "chapter": 10,
+    "kind": "paralogue",
+    "howToAvoid": "Accept during the window; save all villagers for bonus rewards.",
+    "consequence": "Lose Electron Agitator, 20,000G, 150R (+Spellshard, Dew of Peace if all villagers saved); Anatolia's paralogue is required for Anatolia in Part III and Sha Lan recruitment.",
+    "characters": [
+      "dietrich",
+      "anatolia",
+      "sha-lan",
+      "leda"
+    ]
+  },
+  {
+    "id": "leda-paralogue-great-escape-cai-s-window-10-16",
+    "name": "Paralogue 'Great Escape' (Cai's) - window 10/16-10/22, battle on 10/22. Not on Cai's own route.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-leda-s-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "leda",
+    "part": 1,
+    "chapter": 11,
+    "kind": "paralogue",
+    "howToAvoid": "Talk to Cai in Dagsion during the window.",
+    "consequence": "Lose Gem Box, 20,000G, 150R; Cai's paralogue is required to recruit Tialla on non-Cai routes.",
+    "characters": [
+      "tialla",
+      "cai"
+    ]
+  },
+  {
+    "id": "leda-paralogue-sealed-off-past-dietrich-s-windo",
+    "name": "Paralogue 'Sealed-Off Past' (Dietrich's) - window 10/16-11/1 per turam (rpgsite walkthrough says 10/16-10/29; paralogue guide 10/16-10/22), deadline 11/1. UNCERTAIN window.",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/category/paralogue/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "leda",
+    "part": 1,
+    "chapter": 11,
+    "kind": "paralogue",
+    "howToAvoid": "Do it early in Ch11 (by 10/22 to be safe).",
+    "consequence": "Required for Fabio recruitment on Leda's route.",
+    "characters": [
+      "dietrich",
+      "fabio",
+      "leda"
+    ]
+  },
+  {
+    "id": "leda-paralogue-orchel-s-regret-orchel-s-window",
+    "name": "Paralogue 'Orchel's Regret' (Orchel's) - window 10/18-10/27 (rpgsite walkthrough: 10/18-10/25), deadline 10/27. Cai's window is extremely short.",
+    "sources": [
+      "https://fire-emblem-fortunes-weave.turam.dev/en/category/paralogue/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "leda",
+    "part": 1,
+    "chapter": 11,
+    "kind": "paralogue",
+    "howToAvoid": "Be in Dagsion on 10/18 and accept immediately.",
+    "consequence": "Lose Healing Staff, 20,000G, 150R; Orchel's paralogue is required for Orchel to join in Part III and for Diego's recruitment.",
+    "characters": [
+      "orchel",
+      "diego",
+      "cai"
+    ]
+  },
+  {
+    "id": "leda-fabio-on-leda-route-needs-3s-9r-dietrich-s-pa",
+    "name": "Fabio on Leda route: needs 3S, 9R, Dietrich's paralogue, 'They Have Lost' (~Ch12) and a suitable item.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21391-fire-emblem-fortunes-weave-recruitment-guide-all-characters-in-game-how-to-recruit-them"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "leda",
+    "part": 1,
+    "chapter": null,
+    "kind": "recruit",
+    "howToAvoid": "Clear 'Sealed-Off Past' in Ch11.",
+    "consequence": "Fabio missed.",
+    "characters": [
+      "dietrich",
+      "fabio",
+      "leda"
+    ]
+  },
+  {
+    "id": "leda-unique-subquest-great-dancer-s-successor-leda",
+    "name": "Unique subquest 'Great Dancer's Successor' (Leda only), ends 10/15.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21392-fire-emblem-fortunes-weave-part-1-subquest-guide-how-subquests-work-where-to-find"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "leda",
+    "part": 1,
+    "chapter": 9,
+    "kind": "quest",
+    "howToAvoid": "Complete during Ch9-10.",
+    "consequence": "Lose Dancer's Necklace.",
+    "characters": [
+      "leda"
+    ]
+  },
+  {
+    "id": "leda-unique-subquest-learning-more-about-mehdel-si",
+    "name": "Unique subquest 'Learning More about Mehdel' (Sirocco in Temple Row; Leda only), ends 6/28.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21392-fire-emblem-fortunes-weave-part-1-subquest-guide-how-subquests-work-where-to-find"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "leda",
+    "part": 1,
+    "chapter": 7,
+    "kind": "quest",
+    "howToAvoid": "Complete in Ch7.",
+    "consequence": "Lose 30R.",
+    "characters": [
+      "sirocco",
+      "leda"
+    ]
+  },
+  {
+    "id": "leda-subquest-monster-in-the-night-leda-only-end",
+    "name": "Subquest 'Monster in the Night' (Leda only), ends 5/7.",
+    "sources": [
+      "https://www.rpgsite.net/guide/21392-fire-emblem-fortunes-weave-part-1-subquest-guide-how-subquests-work-where-to-find"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "leda",
+    "part": 1,
+    "chapter": 5,
+    "kind": "quest",
+    "howToAvoid": "Complete before 5/7.",
+    "consequence": "Lose 1500G, 100R.",
+    "characters": [
+      "leda"
+    ]
+  },
+  {
+    "id": "leda-perform-quests-leda-only-introduced-ch4-ele",
+    "name": "Perform Quests (Leda only; introduced Ch4). 'Elegant Drink Recipes' unlocks Ranger and Troubadour.",
+    "sources": [
+      "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-quests-list-and-rewards/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "route": "leda",
+    "part": 1,
+    "chapter": 4,
+    "kind": "quest",
+    "howToAvoid": "Complete before end of Part I.",
+    "consequence": "Lose class unlocks.",
+    "characters": [
+      "leda"
+    ]
+  }
+]

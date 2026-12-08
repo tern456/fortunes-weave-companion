@@ -1,0 +1,98 @@
+{
+  "id": "dancer",
+  "name": "Dancer",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-dancer/",
+    "https://fortunesweave.co.uk/classes/dancer"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "note": null,
+  "tier": "advanced",
+  "group": "red",
+  "unitTypes": [
+    "infantry"
+  ],
+  "weaponSkills": {
+    "swords": 3,
+    "bows": 2
+  },
+  "otherSkills": {
+    "infantry": 4
+  },
+  "abilities": [
+    {
+      "name": "Dance",
+      "effect": "Allows use of the Dance combat art."
+    },
+    {
+      "name": "Combat Arts +2",
+      "effect": "Unit can equip +2 combat arts."
+    }
+  ],
+  "mastery": {
+    "name": "Special Dance",
+    "effect": "When using Dance, grants Dex/Spd+3 to target ally for the current phase.",
+    "requires": null,
+    "note": null
+  },
+  "growthModifiers": {
+    "hp": 15,
+    "str": 5,
+    "mag": 0,
+    "spd": 25,
+    "dex": 10,
+    "def": 0,
+    "res": 5,
+    "lck": 10,
+    "cha": 20
+  },
+  "statModifiers": {
+    "hp": 4,
+    "str": 0,
+    "mag": 0,
+    "spd": 9,
+    "dex": 5,
+    "def": 0,
+    "res": 0,
+    "lck": 0,
+    "cha": 5
+  },
+  "movementModifier": 1,
+  "exam": {
+    "license": "advanced",
+    "renown": 8,
+    "recommendedLevel": 35,
+    "skillReqs": {
+      "allOf": {},
+      "anyOf": {
+        "swords": "B",
+        "bows": "B"
+      }
+    },
+    "note": "Conflict: turam.dev says Bow or Sword B (choose one); All Things How and fortunesweave.co.uk say Bow B and Sword B. License conflict: All Things How says the quest grants 'Dancer's Necklace'; fortunesweave.co.uk says Advanced License."
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": true,
+    "note": "Only one unit may hold it at a time; Return Classification (return the item/certification to the Exam Proctor) frees it for another unit."
+  },
+  "unlock": {
+    "routes": [
+      "leda"
+    ],
+    "quests": [
+      "great-dancers-successor"
+    ],
+    "note": "Quest offered by Leda in Chapter 9; grants Dancer's Necklace. Leda route only."
+  },
+  "canMount": false,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": null
+}

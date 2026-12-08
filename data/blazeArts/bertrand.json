@@ -1,0 +1,62 @@
+[
+  {
+    "id": "rulers-awakening",
+    "name": "Ruler's Awakening",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "bertrand",
+    "blazeCost": 1,
+    "requiredGauge": null,
+    "range": "Self",
+    "effect": "Grants Hit+50 until unit's next phase. After use, unit can attack.",
+    "unlock": "Default"
+  },
+  {
+    "id": "flash-awakening",
+    "name": "Flash Awakening",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "bertrand",
+    "blazeCost": 1,
+    "requiredGauge": null,
+    "range": "Self",
+    "effect": "Grants Prt+10 until unit's next phase. After use, unit can attack.",
+    "unlock": "Default"
+  },
+  {
+    "id": "reason-awakening",
+    "name": "Reason Awakening",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "bertrand",
+    "blazeCost": 1,
+    "requiredGauge": null,
+    "range": "Self",
+    "effect": "Grants Rsl+10 until unit's next phase. After use, unit can attack.",
+    "unlock": "Default"
+  },
+  {
+    "id": "storm-awakening",
+    "name": "Storm Awakening",
+    "sources": [
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620483"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "character": "bertrand",
+    "blazeCost": 1,
+    "requiredGauge": null,
+    "range": "Self",
+    "effect": "Grants Avo+30 until unit's next phase. After use, unit can attack.",
+    "unlock": "Default"
+  }
+]

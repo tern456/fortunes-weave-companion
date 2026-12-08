@@ -1,0 +1,230 @@
+{
+  "id": "ursula",
+  "name": "Ursula",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Ursula_(Fortune%27s_Weave)",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/ursula/",
+    "https://fortunesweave.co.uk/characters/ursula",
+    "https://nightlygamingbinge.com/fire-emblem-fortunes-weave-ursula-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "female",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Tale of the Moon",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 3,
+      "renown": 10,
+      "note": "Clear Talimun's Paralogue, Answer Yes three times"
+    },
+    "dietrich": {
+      "supportLevel": 3,
+      "renown": 7,
+      "note": "Clear Talimun's Paralogue, Answer Yes three times"
+    },
+    "theodora": {
+      "supportLevel": 3,
+      "renown": 9,
+      "note": "Clear Talimun's Paralogue, Answer Yes three times"
+    },
+    "leda": null
+  },
+  "laterRecruitment": null,
+  "startingClass": "commoner",
+  "startingClassName": "Commoner",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 40,
+    "str": 35,
+    "mag": 35,
+    "spd": 50,
+    "dex": 50,
+    "def": 35,
+    "res": 30,
+    "lck": 40,
+    "cha": 45
+  },
+  "skills": {
+    "strengths": [
+      "bows",
+      "gauntlets",
+      "swords"
+    ],
+    "weaknesses": [],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Management Skills",
+    "effect": "Allows storage access to unit and allies within 2 spaces"
+  },
+  "likes": [
+    "her favorite poetry collection",
+    "flowers blossoming in the shade",
+    "counting money"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/c/c6/FEFW_Ursula_portrait.png",
+    "file": "FEFW_Ursula_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "wind",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "cutting-gale",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "blizzard",
+        "status": "unverified",
+        "note": "A community spell tier list (r/FE_Fortunes_Weave, 2026-10) gives C rank."
+      },
+      {
+        "rank": "A",
+        "spell": "ice-blade",
+        "status": "unverified"
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "restore",
+        "status": "unverified"
+      },
+      {
+        "rank": "B",
+        "spell": "ward",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "fortify",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "swords": [
+      {
+        "rank": "A",
+        "art": "twin-strike",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "sunder",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "shadow-gambit",
+        "status": "unverified"
+      }
+    ],
+    "bows": [
+      {
+        "rank": null,
+        "art": "breakaway-shot",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "spiral-shot",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Seize the Chance",
+      "level": 20,
+      "effect": "Multiplies damage by 1.3 when attacking. Trigger % = Lck ÷ 2."
+    },
+    {
+      "name": "Seize the Chance+",
+      "level": 35,
+      "effect": "Multiplies damage by 1.5 when attacking. Trigger % = Lck ÷ 2."
+    }
+  ],
+  "birthday": "4/5",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "hunter"
+      ],
+      "specialty": [
+        "archer"
+      ],
+      "advanced": [
+        "sniper"
+      ],
+      "master": [
+        "shadow-seeker"
+      ],
+      "divine": [
+        "the-apsara"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: fortunesweave.co.uk preferred: Bow, Brawling, Sword; turam.dev preferred: Bow, Sword (no Brawling). Used co.uk (superset). startingClass from a single source (nightlygamingbinge.com); turam.dev/co.uk/FE Wiki give none.",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "dodge",
+    "distraction",
+    "dodge-plus",
+    "pass"
+  ],
+  "bloodmarks": [
+    {
+      "name": "Diadem of Fetters",
+      "crest": "The Beast",
+      "effect": "Multiplies damage by 1.2 when attacking. Trigger % = 5."
+    }
+  ]
+}

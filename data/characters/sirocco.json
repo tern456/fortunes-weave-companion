@@ -1,0 +1,252 @@
+{
+  "id": "sirocco",
+  "name": "Sirocco",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Sirocco",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/sirocco/",
+    "https://fortunesweave.co.uk/characters/sirocco",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Rose Tempest",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 3,
+      "renown": 9,
+      "note": "Complete recruitment quest"
+    },
+    "dietrich": {
+      "supportLevel": 3,
+      "renown": 9,
+      "note": "Complete recruitment quest"
+    },
+    "theodora": {
+      "supportLevel": 1,
+      "renown": 5,
+      "note": "Complete recruitment quest"
+    },
+    "leda": {
+      "auto": true
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "commoner",
+  "startingClassName": "Commoner",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 40,
+    "str": 40,
+    "mag": 40,
+    "spd": 45,
+    "dex": 50,
+    "def": 35,
+    "res": 35,
+    "lck": 50,
+    "cha": 45
+  },
+  "skills": {
+    "strengths": [
+      "authority",
+      "whiteMagic",
+      "blackMagic",
+      "swords"
+    ],
+    "weaknesses": [
+      "heavyArmor"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Goddess's Favor",
+    "effect": "After combat, restores 5 HP to unit"
+  },
+  "likes": [
+    "the goddess Kalla",
+    "all women",
+    "composing poetry"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/a/a2/FEFW_Sirocco_portrait.png",
+    "file": "FEFW_Sirocco_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "wind",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "thunder",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "cutting-gale",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "thoron",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "S",
+        "spell": "excalibur",
+        "status": "unverified"
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "restore",
+        "status": "unverified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ],
+        "note": "Game8 lists rank B."
+      },
+      {
+        "rank": "C",
+        "spell": "recover",
+        "status": "unverified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "recover",
+        "status": "unverified",
+        "confirmedBy": [
+          "GameFAQs thread"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "restore",
+        "status": "unverified",
+        "confirmedBy": [
+          "GameFAQs thread"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "fortify",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread",
+          "game8"
+        ]
+      },
+      {
+        "rank": "S",
+        "spell": "warp",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Wind's Caprice",
+      "level": 20,
+      "effect": "Grants one of Avo+1, Avo+5, or Avo+20 during combat."
+    },
+    {
+      "name": "Wind's Caprice+",
+      "level": 35,
+      "effect": "Grants one of Avo+1, Avo+5, Avo+20, or Avo+30 during combat."
+    }
+  ],
+  "birthday": "10/18",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "diviner"
+      ],
+      "specialty": [
+        "shaman"
+      ],
+      "advanced": [
+        "troubadour"
+      ],
+      "master": [
+        "high-savant"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: Authority also preferred (omitted, not an app skill).",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "white-magic-lv-1",
+    "dodge",
+    "knightly-senses",
+    "swords-lv-1",
+    "distraction",
+    "sniper-evasion",
+    "black-magic-lv-2",
+    "distraction-plus",
+    "dodge-plus",
+    "white-magic-mastery"
+  ]
+}

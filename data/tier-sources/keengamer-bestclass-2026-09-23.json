@@ -1,0 +1,494 @@
+{
+  "id": "keengamer-bestclass-2026-09-23",
+  "site": "KeenGamer",
+  "url": "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-best-class-for-every-character/",
+  "date": "2026-09-23",
+  "kind": "class",
+  "focus": "overall",
+  "weight": 1,
+  "enabled": true,
+  "difficulty": null,
+  "phase": null,
+  "gameVersion": "1.0.1",
+  "notes": "Author Ali Amir. Re-checked 2026-11-02 (page modified 2026-10-20, table unchanged); 'Battle Master' picks now mapped to the battlemaster class id (were dropped before). 63-character table of best class + alt, read via WebFetch summarizer (table reproduced by the fetch model; spellings as returned, e.g. 'Zarcone', 'Halvin'). Mostly Master-class targets (Part III). Article says Master classes unlock in Part III; Divine pairings named: The Blade (Dietrich), The Apsara (Leda), plus The Godhand, The Avatar, The Cavalier, The Calamity, The Eternal, The Trident (owners not given in fetch). Part III arrivals Aswan/Tahonia/Klapka: keep native class unless already qualified for Master/Divine.",
+  "entries": [],
+  "bestClassVotes": [
+    {
+      "character": "eshmel",
+      "classes": [
+        "sentinel",
+        "orichalda"
+      ],
+      "text": "Sentinel / Orichaldia"
+    },
+    {
+      "character": "cai",
+      "classes": [
+        "orichalda",
+        "celestial-trooper"
+      ],
+      "text": "Orichaldia / Celestial Trooper"
+    },
+    {
+      "character": "tialla",
+      "classes": [
+        "wiseman",
+        "valkyrium"
+      ],
+      "text": "Wiseman / Valkyrium"
+    },
+    {
+      "character": "peter",
+      "classes": [
+        "bow-adept",
+        "bow-knight"
+      ],
+      "text": "Bow Adept / Bow Knight"
+    },
+    {
+      "character": "ultand",
+      "classes": [
+        "sentinel",
+        "wiseman"
+      ],
+      "text": "Sentinel / Wiseman"
+    },
+    {
+      "character": "gaitz",
+      "classes": [
+        "swordmaster",
+        "shadow-seeker"
+      ],
+      "text": "Swordmaster / Shadow Seeker"
+    },
+    {
+      "character": "jester",
+      "classes": [
+        "swordmaster",
+        "dancer"
+      ],
+      "text": "Swordmaster / Dancer"
+    },
+    {
+      "character": "goliath",
+      "classes": [
+        "castle-knight",
+        "great-knight"
+      ],
+      "text": "Castle Knight / Great Knight"
+    },
+    {
+      "character": "dante",
+      "classes": [
+        "druid",
+        "high-savant"
+      ],
+      "text": "Druid / High Savant"
+    },
+    {
+      "character": "dietrich",
+      "classes": [
+        "the-blade"
+      ],
+      "text": "The Blade / Shadow Seeker/Swordmaster"
+    },
+    {
+      "character": "fabio",
+      "classes": [
+        "druid",
+        "high-savant"
+      ],
+      "text": "Druid / High Savant"
+    },
+    {
+      "character": "esmeralda",
+      "classes": [
+        "castle-knight",
+        "great-knight"
+      ],
+      "text": "Castle Knight / Great Knight"
+    },
+    {
+      "character": "mikaela",
+      "classes": [
+        "battlemaster",
+        "great-knight"
+      ],
+      "text": "Battle Master / Great Knight"
+    },
+    {
+      "character": "orchel",
+      "classes": [
+        "battlemaster",
+        "war-monk"
+      ],
+      "text": "Battle Master / War Monk"
+    },
+    {
+      "character": "diego",
+      "classes": [
+        "shadow-seeker",
+        "bow-adept"
+      ],
+      "text": "Shadow Seeker / Bow Adept"
+    },
+    {
+      "character": "loretta",
+      "classes": [
+        "swordmaster",
+        "shadow-seeker"
+      ],
+      "text": "Swordmaster / Shadow Seeker"
+    },
+    {
+      "character": "seteth",
+      "classes": [
+        "bau-lord",
+        "celestial-trooper"
+      ],
+      "text": "Bau Lord / Celestial Trooper"
+    },
+    {
+      "character": "ninae",
+      "classes": [
+        "wiseman",
+        "sentinel"
+      ],
+      "text": "Wiseman / Sentinel"
+    },
+    {
+      "character": "theodora",
+      "classes": [
+        "sentinel",
+        "great-knight"
+      ],
+      "text": "Sentinel / Great Knight"
+    },
+    {
+      "character": "bonaventure",
+      "classes": [
+        "high-savant",
+        "druid"
+      ],
+      "text": "High Savant / Druid"
+    },
+    {
+      "character": "tobias",
+      "classes": [
+        "battlemaster",
+        "castle-knight"
+      ],
+      "text": "Battle Master / Castle Knight"
+    },
+    {
+      "character": "lilian",
+      "classes": [
+        "bow-adept",
+        "bow-knight"
+      ],
+      "text": "Bow Adept / Bow Knight"
+    },
+    {
+      "character": "lysander",
+      "classes": [
+        "orichalda",
+        "great-knight"
+      ],
+      "text": "Orichaldia / Great Knight"
+    },
+    {
+      "character": "talimun",
+      "classes": [
+        "swordmaster",
+        "shadow-seeker"
+      ],
+      "text": "Swordmaster / Shadow Seeker"
+    },
+    {
+      "character": "ursula",
+      "classes": [
+        "bow-adept",
+        "shadow-seeker"
+      ],
+      "text": "Bow Adept / Shadow Seeker"
+    },
+    {
+      "character": "ludia",
+      "classes": [
+        "swordmaster",
+        "shadow-seeker"
+      ],
+      "text": "Swordmaster / Shadow Seeker"
+    },
+    {
+      "character": "simon",
+      "classes": [
+        "battlemaster",
+        "castle-knight"
+      ],
+      "text": "Battle Master / Castle Knight"
+    },
+    {
+      "character": "fianna",
+      "classes": [
+        "wiseman",
+        "valkyrium"
+      ],
+      "text": "Wiseman / Valkyrium"
+    },
+    {
+      "character": "leda",
+      "classes": [
+        "the-apsara"
+      ],
+      "text": "The Apsara / Dancer / Shadow Seeker"
+    },
+    {
+      "character": "buccar",
+      "classes": [
+        "castle-knight",
+        "great-knight"
+      ],
+      "text": "Castle Knight / Great Knight"
+    },
+    {
+      "character": "sirocco",
+      "classes": [
+        "high-savant",
+        "druid"
+      ],
+      "text": "High Savant / Druid"
+    },
+    {
+      "character": "olympia",
+      "classes": [
+        "wiseman",
+        "valkyrium"
+      ],
+      "text": "Wiseman / Valkyrium"
+    },
+    {
+      "character": "mu",
+      "classes": [
+        "battlemaster",
+        "war-monk"
+      ],
+      "text": "Battle Master / War Monk"
+    },
+    {
+      "character": "anatolia",
+      "classes": [
+        "war-monk",
+        "battlemaster"
+      ],
+      "text": "War Monk / Battle Master"
+    },
+    {
+      "character": "nezha",
+      "classes": [
+        "swordmaster"
+      ],
+      "text": "Swordmaster / Dancer/Shadow Seeker"
+    },
+    {
+      "character": "sha-lan",
+      "classes": [
+        "wiseman",
+        "valkyrium"
+      ],
+      "text": "Wiseman / Valkyrium"
+    },
+    {
+      "character": "dadao",
+      "classes": [
+        "battlemaster",
+        "castle-knight"
+      ],
+      "text": "Battle Master / Castle Knight"
+    },
+    {
+      "character": "halvin",
+      "classes": [
+        "bow-adept",
+        "bow-knight"
+      ],
+      "text": "Bow Adept / Bow Knight"
+    },
+    {
+      "character": "guzran",
+      "classes": [
+        "shadow-seeker",
+        "swordmaster"
+      ],
+      "text": "Shadow Seeker / Swordmaster"
+    },
+    {
+      "character": "yang-jie",
+      "classes": [
+        "war-monk",
+        "battlemaster"
+      ],
+      "text": "War Monk / Battle Master"
+    },
+    {
+      "character": "io",
+      "classes": [
+        "great-knight",
+        "orichalda"
+      ],
+      "text": "Great Knight / Orichaldia"
+    },
+    {
+      "character": "peppe",
+      "classes": [
+        "bow-knight",
+        "bow-adept"
+      ],
+      "text": "Bow Knight / Bow Adept"
+    },
+    {
+      "character": "noctula",
+      "classes": [
+        "battlemaster",
+        "war-monk"
+      ],
+      "text": "Battle Master / War Monk"
+    },
+    {
+      "character": "sofia",
+      "classes": [
+        "wiseman",
+        "valkyrium"
+      ],
+      "text": "Wiseman / Valkyrium"
+    },
+    {
+      "character": "catania",
+      "classes": [
+        "swordmaster",
+        "shadow-seeker"
+      ],
+      "text": "Swordmaster / Shadow Seeker"
+    },
+    {
+      "character": "nydine",
+      "classes": [
+        "celestial-trooper",
+        "bau-lord"
+      ],
+      "text": "Celestial Trooper / Bau Lord"
+    },
+    {
+      "character": "zarcone",
+      "classes": [
+        "battlemaster",
+        "castle-knight"
+      ],
+      "text": "Battle Master / Castle Knight"
+    },
+    {
+      "character": "majide",
+      "classes": [
+        "battlemaster",
+        "great-knight"
+      ],
+      "text": "Battle Master / Great Knight"
+    },
+    {
+      "character": "benditz",
+      "classes": [
+        "bow-knight",
+        "bow-adept"
+      ],
+      "text": "Bow Knight / Bow Adept"
+    },
+    {
+      "character": "inyoni",
+      "classes": [
+        "bow-adept",
+        "bow-knight"
+      ],
+      "text": "Bow Adept / Bow Knight"
+    },
+    {
+      "character": "jasmine",
+      "classes": [
+        "castle-knight",
+        "great-knight"
+      ],
+      "text": "Castle Knight / Great Knight"
+    },
+    {
+      "character": "alexandra",
+      "classes": [
+        "celestial-trooper",
+        "bau-lord"
+      ],
+      "text": "Celestial Trooper / Bau Lord"
+    },
+    {
+      "character": "nuzzuo",
+      "classes": [
+        "shadow-seeker",
+        "swordmaster"
+      ],
+      "text": "Shadow Seeker / Swordmaster"
+    },
+    {
+      "character": "kiroc",
+      "classes": [
+        "shadow-seeker",
+        "bow-adept"
+      ],
+      "text": "Shadow Seeker / Bow Adept"
+    },
+    {
+      "character": "bertrand",
+      "classes": [
+        "battlemaster",
+        "castle-knight"
+      ],
+      "text": "Battle Master / Castle Knight"
+    },
+    {
+      "character": "creek",
+      "classes": [
+        "great-knight",
+        "castle-knight"
+      ],
+      "text": "Great Knight / Castle Knight"
+    },
+    {
+      "character": "nathan",
+      "classes": [
+        "great-knight",
+        "battlemaster"
+      ],
+      "text": "Great Knight / Battle Master"
+    },
+    {
+      "character": "centurio",
+      "classes": [
+        "castle-knight",
+        "great-knight"
+      ],
+      "text": "Castle Knight / Great Knight"
+    },
+    {
+      "character": "hong-hua",
+      "classes": [
+        "druid",
+        "high-savant"
+      ],
+      "text": "Druid / High Savant"
+    },
+    {
+      "character": "troy",
+      "classes": [
+        "war-monk",
+        "battlemaster"
+      ],
+      "text": "War Monk / Battle Master"
+    }
+  ]
+}

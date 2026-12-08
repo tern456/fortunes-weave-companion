@@ -1,0 +1,107 @@
+{
+  "id": "the-cavalier",
+  "name": "The Cavalier",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-the-cavalier/",
+    "https://fortunesweave.co.uk/classes/the-cavalier",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624172"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "spoiler": {
+    "part": 3
+  },
+  "note": null,
+  "tier": "divine",
+  "group": "green",
+  "unitTypes": [
+    "cavalry"
+  ],
+  "weaponSkills": {
+    "swords": 3,
+    "spears": 3,
+    "axes": 3
+  },
+  "otherSkills": {
+    "riding": 5
+  },
+  "abilities": [
+    {
+      "name": "Mount/Dismount",
+      "effect": "Allows use of Mount and Dismount commands."
+    },
+    {
+      "name": "Combat Arts +3",
+      "effect": "Unit can equip +3 combat arts."
+    },
+    {
+      "name": "Golden Ride",
+      "effect": "Neutralizes effective vs. cavalry."
+    }
+  ],
+  "mastery": {
+    "name": "Divine Dexterity",
+    "effect": "Grants Dex +10.",
+    "requires": null,
+    "note": null
+  },
+  "growthModifiers": {
+    "hp": 20,
+    "str": 15,
+    "mag": 5,
+    "spd": 10,
+    "dex": 10,
+    "def": 15,
+    "res": 10,
+    "lck": 5,
+    "cha": 15
+  },
+  "statModifiers": {
+    "hp": 11,
+    "str": 3,
+    "mag": 0,
+    "spd": 4,
+    "dex": 5,
+    "def": 5,
+    "res": 1,
+    "lck": 0,
+    "cha": 2
+  },
+  "movementModifier": 4,
+  "exam": {
+    "license": null,
+    "renown": null,
+    "recommendedLevel": null,
+    "skillReqs": {
+      "allOf": {
+        "riding": "A"
+      },
+      "anyOf": {
+        "axes": "S",
+        "spears": "S",
+        "swords": "S"
+      }
+    },
+    "note": "co.uk lists Riding A, Axe S, Spear S, Sword S. Requires unique item 'Divinium Saddle' from the Temple of the Diadem (Chamber of Sirius), Part III Section 4, opened with a Key of the Diadem. Exam success 100% when requirements are met."
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": true,
+    "note": "Only one unit may hold it at a time; Return Classification (return the item/certification to the Exam Proctor) frees it for another unit. Goliath cannot take this class: his personal ability 'Heavyweight Class' says 'Unit cannot change to cavalry or flying.'"
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": "Needs the Divinium Saddle, found in The Chamber of Sirius, Temple of the Diadem (opens Part III Section 4). One holder at a time; Return Certification frees it."
+  },
+  "canMount": true,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": null,
+  "unlockItem": "Divinium Saddle"
+}

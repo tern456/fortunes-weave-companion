@@ -1,0 +1,595 @@
+[
+  {
+    "id": "armored-blow",
+    "name": "Armored Blow",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells",
+      "https://fireemblemwiki.org/wiki/Category:Combat_arts_of_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 3,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 4,
+    "effect": "After defeating a foe, grants Prt+3 until unit's next phase. Cannot make a follow-up.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "blinding-starlight",
+    "name": "Blinding Starlight",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 10,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1-2",
+    "durabilityCost": 10,
+    "effect": "Effective vs. undead. Treated as a magical attack. Cannot make a follow-up.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "brilliant-spear",
+    "name": "Brilliant Spear",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": null,
+    "hit": null,
+    "avoid": null,
+    "crit": null,
+    "range": null,
+    "durabilityCost": null,
+    "effect": null,
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "brilliant-strike",
+    "name": "Brilliant Strike",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 5,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 5,
+    "effect": "After defeating a foe, grants Rsl+7 until unit's next phase.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "brute-throw",
+    "name": "Brute Throw",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 10,
+    "hit": 10,
+    "avoid": null,
+    "crit": 0,
+    "range": "2",
+    "durabilityCost": 7,
+    "effect": "High Mt/Hit. (Only usable by spears with Rng = 1 - 2)",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "cavalry-ruin",
+    "name": "Cavalry Ruin",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 1,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 5,
+    "effect": "If foe is cavalry, grants Atk+15.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "deadly-spear",
+    "name": "Deadly Spear",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 15,
+    "range": "1",
+    "durabilityCost": 2,
+    "effect": "High Crit.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "defending-spear",
+    "name": "Defending Spear",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 3,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 4,
+    "effect": "Grants Shld +3 during combat.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "double-throw",
+    "name": "Double Throw",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 0,
+    "hit": -30,
+    "avoid": null,
+    "crit": 0,
+    "range": "2",
+    "durabilityCost": 5,
+    "effect": "Strikes 2 times (Only usable by spears with rng = 1-2.)",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "fierce-spear",
+    "name": "Fierce Spear",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 10,
+    "effect": "Unit cannot suffer a follow-up during combat.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "flowing-spear",
+    "name": "Flowing Spear",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells",
+      "https://fireemblemwiki.org/wiki/Category:Combat_arts_of_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 3,
+    "hit": 0,
+    "avoid": 10,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 2,
+    "effect": "Grants +10 avoid until the end of combat.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "flying-spear",
+    "name": "Flying Spear",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 7,
+    "effect": "Unit's follow-up occurs before foe's counter.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "focused-throw",
+    "name": "Focused Throw",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 3,
+    "hit": 20,
+    "avoid": null,
+    "crit": 0,
+    "range": "2",
+    "durabilityCost": 3,
+    "effect": "High Hit. (Only usable by spears with Rng = 1 - 2)",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "frozen-spear",
+    "name": "Frozen Spear",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 7,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 5,
+    "effect": "Treated as a magical attack.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "full-moon",
+    "name": "Full Moon",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": null,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 3,
+    "effect": "Restores a moderate amount of HP to unit after combat.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "gale-spear",
+    "name": "Gale Spear",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 4,
+    "hit": 0,
+    "avoid": null,
+    "crit": 5,
+    "range": "1",
+    "durabilityCost": 2,
+    "effect": "High Crit.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "graceful-blow",
+    "name": "Graceful Blow",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 7,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 5,
+    "effect": "Reduces weapon durability cost to 0 for the attack. Trigger % = Dex ÷ 2",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "hidden-windpierce",
+    "name": "Hidden Windpierce",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 7,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "2",
+    "durabilityCost": 5,
+    "effect": "If foe's AS ≥ unit's AS +4, grants Hit +20 to unit. (Only usable by spears with Rng= 1-2.)",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "holy-spear",
+    "name": "Holy Spear",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 8,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 5,
+    "effect": "After combat, restores a bit of HP to unit.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "jab",
+    "name": "Jab",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 3,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 1,
+    "effect": "Moderately high Mt.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "khamsin",
+    "name": "Khamsin",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 7,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 5,
+    "effect": "If foe's Hit ≤ 20, reduces foe's Hit to 0 during combat.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "leave-no-dust",
+    "name": "Leave No Dust",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 10,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 5,
+    "effect": "Effective vs. beasts and dragons.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "protective-spear",
+    "name": "Protective Spear",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 5,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 4,
+    "effect": "Grants Ddg+20 during combat.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "protective-storm",
+    "name": "Protective Storm",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 5,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 6,
+    "effect": "Grants Prt+7 during combat.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "quick-thrust",
+    "name": "Quick Thrust",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 2,
+    "effect": "Grants AS+3 during combat.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "raging-tempest",
+    "name": "Raging Tempest",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells",
+      "https://fireemblemwiki.org/wiki/Category:Combat_arts_of_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 12,
+    "hit": 20,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 8,
+    "effect": "High Mt/Hit.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "sacred-strike",
+    "name": "Sacred Strike",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 1,
+    "effect": "After defeating a foe, restores a moderate amount of HP to unit.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "tempest-lance",
+    "name": "Tempest Lance",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells",
+      "https://fireemblemwiki.org/wiki/Category:Combat_arts_of_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 4,
+    "hit": 10,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 2,
+    "effect": "High Hit.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "tempest-spear",
+    "name": "Tempest Spear",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 4,
+    "hit": 10,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 2,
+    "effect": "High Hit.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "vanguard-spear",
+    "name": "Vanguard Spear",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 7,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 5,
+    "effect": "Grants Atk+5 for the attack. Trigger % = Str ÷ 2.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "windweave",
+    "name": "Windweave",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "spears",
+    "might": 2,
+    "hit": 10,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 1,
+    "effect": "If unit's attack hits, cannot be countered. Trigger % = 10.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  }
+]

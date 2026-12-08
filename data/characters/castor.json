@@ -1,0 +1,88 @@
+{
+  "id": "castor",
+  "name": "Castor",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Castor_(Fortune%27s_Weave)",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": "Cai's father. Guest in Part I: Cai's Path Chapter 2 ('Defending the Carriage'); FE Wiki list also mentions Chapter 11 availability.",
+  "gender": "male",
+  "size": null,
+  "isGuest": true,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Guest Only",
+  "routes": [],
+  "recruitment": null,
+  "laterRecruitment": null,
+  "startingClass": "guardian",
+  "startingClassName": "Guardian",
+  "startingLevel": 1,
+  "baseStats": {
+    "hp": 45,
+    "str": 25,
+    "mag": 11,
+    "spd": 21,
+    "dex": 24,
+    "def": 27,
+    "res": 16,
+    "lck": 15,
+    "cha": 21,
+    "bld": 5
+  },
+  "growths": {
+    "hp": 55,
+    "str": 50,
+    "mag": 30,
+    "spd": 45,
+    "dex": 55,
+    "def": 45,
+    "res": 30,
+    "lck": 35,
+    "cha": 50
+  },
+  "skills": {
+    "strengths": [
+      "riding",
+      "spears"
+    ],
+    "weaknesses": null,
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Windstorm",
+    "effect": "If unit attacks first, grants Hit/Avo+15 during combat"
+  },
+  "likes": [
+    "Aurora (the goddess)"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/5/58/FE18_Castor.png",
+    "file": "FE18_Castor.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Guest combatant",
+  "conflicts": null,
+  "learnset": {
+    "spears": [
+      {
+        "rank": null,
+        "art": "tempest-spear",
+        "status": "unverified"
+      }
+    ]
+  },
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "baseStatsAt": {
+    "level": 1,
+    "class": "Guardian"
+  }
+}

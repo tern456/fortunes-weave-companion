@@ -1,0 +1,225 @@
+{
+  "id": "fabio",
+  "name": "Fabio",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Fabio",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fireemblemwiki.org/w/index.php?title=Fabio/Stats&action=raw",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/fabio/",
+    "https://fortunesweave.co.uk/characters/fabio",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": "Leda route: also requires Clear Dietrich's Paralogue, They Have Lost, give a suitable item.",
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "House Lamine",
+  "routes": [
+    "dietrich",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": null,
+    "dietrich": {
+      "auto": true
+    },
+    "theodora": null,
+    "leda": {
+      "supportLevel": 3,
+      "renown": 9,
+      "note": "Clear Dietrich's Paralogue, Complete They Have Lost, Give a suitable item"
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "commoner",
+  "startingClassName": "Commoner",
+  "startingLevel": 1,
+  "baseStats": {
+    "hp": 25,
+    "str": 6,
+    "mag": 10,
+    "spd": 7,
+    "dex": 6,
+    "def": 4,
+    "res": 8,
+    "lck": 6,
+    "cha": 5,
+    "bld": 1
+  },
+  "growths": {
+    "hp": 40,
+    "str": 25,
+    "mag": 50,
+    "spd": 35,
+    "dex": 40,
+    "def": 30,
+    "res": 45,
+    "lck": 35,
+    "cha": 30
+  },
+  "skills": {
+    "strengths": [
+      "authority",
+      "blackMagic"
+    ],
+    "weaknesses": [
+      "bows"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Dark Calling",
+    "effect": "Inflicts Ddg-5 on adjacent foes"
+  },
+  "likes": [
+    "suffering and conversing with thoughtful people; studying",
+    "sketching",
+    "documenting Dagda's plantlife"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/1/1c/FEFW_Fabio_portrait.png",
+    "file": "FEFW_Fabio_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "miasma",
+        "status": "verified",
+        "confirmedBy": [
+          "GameFAQs thread (starting spell)",
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "mire",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "death",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "luna",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "S",
+        "spell": "dark-spikes",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "nosferatu",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "recover",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "ward",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Dark Secrets",
+      "level": 20,
+      "effect": "Extends range of Dark Calling"
+    },
+    {
+      "name": "Dark Secrets+",
+      "level": 35,
+      "effect": "Extends range of Dark Calling to 3 spaces."
+    }
+  ],
+  "birthday": "7/30",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "diviner"
+      ],
+      "specialty": [
+        "shaman"
+      ],
+      "advanced": [
+        "ovate"
+      ],
+      "master": [
+        "druid"
+      ],
+      "divine": [
+        "the-avatar"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: Also has Authority as a strength (not in app skill set; omitted).",
+  "baseStatBonuses": null,
+  "skillRanksObserved": "Black Magic D, White Magic D, Infantry D (gold icons)",
+  "passives": [
+    "knightly-senses",
+    "swords-lv-1",
+    "fists-lv-1",
+    "black-magic-lv-3",
+    "steady-shot",
+    "sniper-evasion",
+    "white-magic-lv-2",
+    "steady-shot-plus",
+    "counter-mages"
+  ]
+}

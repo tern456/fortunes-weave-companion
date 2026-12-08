@@ -1,0 +1,75 @@
+[
+  {
+    "id": "pure-water",
+    "name": "Pure Water",
+    "sources": [
+      "https://fortunesweave.co.uk/items/consumables",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://fireemblemwiki.org/wiki/List_of_items_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "tonic",
+    "effect": "Res+10 (decreases by 2 each turn)",
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Cave Behind the Falls; Nowah's Cave (Part I)"
+      }
+    ],
+    "price": 500,
+    "uses": 1
+  },
+  {
+    "id": "dew-of-peace",
+    "name": "Dew of Peace",
+    "sources": [
+      "https://fortunesweave.co.uk/items/consumables",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://www.rpgsite.net/guide/21433-fire-emblem-fortunes-weave-part-iii-salvation-walkthrough",
+      "https://fireemblemwiki.org/wiki/List_of_items_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "tonic",
+    "effect": "Unit cannot suffer a critical attack until its next phase",
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Northern Passage; Fort Hayn (Part I); Temple of Balor (Part III)"
+      }
+    ],
+    "price": 2000,
+    "uses": 1
+  },
+  {
+    "id": "dew-of-protection",
+    "name": "Dew of Protection",
+    "sources": [
+      "https://fortunesweave.co.uk/items/consumables",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://www.rpgsite.net/guide/21433-fire-emblem-fortunes-weave-part-iii-salvation-walkthrough",
+      "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/",
+      "https://fireemblemwiki.org/wiki/List_of_items_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "kind": "tonic",
+    "effect": "Unit takes half damage until its next phase",
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Heretics' Cave (Part I); Temple of Balor (Part III)"
+      },
+      {
+        "type": "other",
+        "where": "Vandhal Trading Co. Valley of Black Wings (Linaria x10)"
+      }
+    ],
+    "price": 2000,
+    "uses": 1
+  }
+]

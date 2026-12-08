@@ -1,0 +1,856 @@
+[
+  {
+    "id": "wooden-spear",
+    "name": "Wooden Spear",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://nightlygamingbinge.com/fire-emblem-fortunes-weave-shop-items-guide/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "spears",
+    "rank": "E",
+    "might": 3,
+    "hit": 90,
+    "crit": 0,
+    "weight": 5,
+    "range": "1",
+    "uses": 10,
+    "price": 300,
+    "curse": null,
+    "effects": [
+      "Effective vs cavalry"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Aguino (Melias) Armory x3"
+      }
+    ]
+  },
+  {
+    "id": "bronze-spear",
+    "name": "Bronze Spear",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://nightlygamingbinge.com/fire-emblem-fortunes-weave-shop-items-guide/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620255"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Game8 lists Mt 9, Wt 5. FE Wiki matches the values shown.",
+    "type": "spears",
+    "rank": "E",
+    "might": 5,
+    "hit": 90,
+    "crit": 0,
+    "weight": 7,
+    "range": "1",
+    "uses": 15,
+    "price": 500,
+    "curse": null,
+    "effects": [
+      "Effective vs cavalry"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Port of Pandora (Castalia) Armory x5"
+      },
+      {
+        "type": "shop",
+        "where": "Aguino (Melias) Armory x2"
+      },
+      {
+        "type": "shop",
+        "where": "Alecto (Saveilon) Armory x3"
+      },
+      {
+        "type": "shop",
+        "where": "Megaira (Saveilon) Armory x3"
+      }
+    ]
+  },
+  {
+    "id": "iron-spear",
+    "name": "Iron Spear",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://nightlygamingbinge.com/fire-emblem-fortunes-weave-shop-items-guide/",
+      "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "spears",
+    "rank": "D",
+    "might": 10,
+    "hit": 100,
+    "crit": 0,
+    "weight": 7,
+    "range": "1",
+    "uses": 20,
+    "price": 1500,
+    "curse": null,
+    "effects": [
+      "Effective vs cavalry"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Port of Pandora (Castalia) Armory x2"
+      },
+      {
+        "type": "shop",
+        "where": "Breston (Pasithea) Armory"
+      },
+      {
+        "type": "shop",
+        "where": "Megaira (Saveilon) Armory x2"
+      },
+      {
+        "type": "shop",
+        "where": "Shama Port (Solomon) Armory x3"
+      },
+      {
+        "type": "exchange",
+        "where": "Dagsion Vandhal Trading Co.: Ginji x6"
+      }
+    ]
+  },
+  {
+    "id": "da-mina-spear",
+    "name": "Da Mina Spear",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-ledas-path-walkthrough",
+      "https://raiderking.com/fe-fortunes-weave-vandhal-trading-co-all-trader-locations-items-exchange-and-resources/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "spears",
+    "rank": "C",
+    "might": 13,
+    "hit": 80,
+    "crit": 0,
+    "weight": 7,
+    "range": "1",
+    "uses": 25,
+    "price": 4000,
+    "curse": null,
+    "effects": [
+      "Effective vs cavalry"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Shops from Ch.9 (Leda's Path)"
+      },
+      {
+        "type": "other",
+        "where": "Vandhal Trading Co. Fina Reef (Pyrethrum x1, Bakul x10)"
+      }
+    ]
+  },
+  {
+    "id": "silver-spear",
+    "name": "Silver Spear",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "spears",
+    "rank": "B",
+    "might": 20,
+    "hit": 85,
+    "crit": 0,
+    "weight": 6,
+    "range": "1",
+    "uses": 20,
+    "price": 10000,
+    "curse": null,
+    "effects": [
+      "Effective vs cavalry"
+    ],
+    "prf": null,
+    "obtain": []
+  },
+  {
+    "id": "javelin",
+    "name": "Javelin",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-ledas-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "spears",
+    "rank": "D",
+    "might": 3,
+    "hit": 80,
+    "crit": 0,
+    "weight": 8,
+    "range": "1-2",
+    "uses": 20,
+    "price": 1500,
+    "curse": null,
+    "effects": [
+      "Effective vs cavalry"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Shop from Ch.5 (Leda) / Ch.8 (Theodora)"
+      }
+    ]
+  },
+  {
+    "id": "short-spear",
+    "name": "Short Spear",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-ledas-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "spears",
+    "rank": "C",
+    "might": 5,
+    "hit": 75,
+    "crit": 0,
+    "weight": 10,
+    "range": "1-2",
+    "uses": 20,
+    "price": 3000,
+    "curse": null,
+    "effects": [
+      "Effective vs cavalry"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Shop from Ch.9 (Leda's Path)"
+      }
+    ]
+  },
+  {
+    "id": "pilum",
+    "name": "Pilum",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://fortunesweave.co.uk/missables",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "spears",
+    "rank": "B",
+    "might": 11,
+    "hit": 80,
+    "crit": 0,
+    "weight": 12,
+    "range": "1-2",
+    "uses": 25,
+    "price": 12000,
+    "curse": null,
+    "effects": [
+      "Effective vs cavalry"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "quest",
+        "where": "Theodora's Paralogue 'Missing Brave-Warrior Statue' (Dietrich Ch.9)"
+      },
+      {
+        "type": "chest",
+        "where": "Shadowy Cave (Part III)"
+      }
+    ]
+  },
+  {
+    "id": "halberd",
+    "name": "Halberd",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21210-fire-emblem-fortunes-weave-part-i-ledas-path-walkthrough",
+      "https://serenesforest.net/fortunes-weave/weapons-items/spears/",
+      "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "spears",
+    "rank": "D",
+    "might": 12,
+    "hit": 70,
+    "crit": 0,
+    "weight": 12,
+    "range": "1",
+    "uses": 25,
+    "price": 3000,
+    "curse": null,
+    "effects": [
+      "Effective vs cavalry",
+      "Effective vs armored"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Leda Ch.6: available at Raivo Port"
+      },
+      {
+        "type": "quest",
+        "where": "Part I Cai's Path: Bertrand mentorship 'Know Your Enemy' (Renown 5)"
+      },
+      {
+        "type": "shop",
+        "where": "Raivo Port (Melias) Armory"
+      }
+    ],
+    "secondaryRank": "Axe D"
+  },
+  {
+    "id": "ji",
+    "name": "Ji",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem",
+      "https://serenesforest.net/fortunes-weave/weapons-items/spears/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "spears",
+    "rank": "B",
+    "might": 11,
+    "hit": 80,
+    "crit": 0,
+    "weight": 7,
+    "range": "1",
+    "uses": 25,
+    "price": 3000,
+    "curse": null,
+    "effects": [
+      "Effective vs cavalry",
+      "Effective vs armored"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Nemea Cavern (Part III, +3)"
+      },
+      {
+        "type": "chest",
+        "where": "Part III Nemea Cavern dungeon: Ji +3"
+      }
+    ],
+    "secondaryRank": "Axe D"
+  },
+  {
+    "id": "glaive",
+    "name": "Glaive",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://fortunesweave.co.uk/missables",
+      "https://serenesforest.net/fortunes-weave/weapons-items/spears/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "spears",
+    "rank": "D",
+    "might": 6,
+    "hit": 90,
+    "crit": 5,
+    "weight": 6,
+    "range": "1",
+    "uses": 20,
+    "price": 4000,
+    "curse": null,
+    "effects": [
+      "Effective vs cavalry"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "drop",
+        "where": "Part II Ch.5 (Dietrich), Golem (+1)"
+      }
+    ],
+    "secondaryRank": "Sword D"
+  },
+  {
+    "id": "guandao",
+    "name": "Guandao",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://nightlygamingbinge.com/fire-emblem-fortunes-weave-shop-items-guide/",
+      "https://serenesforest.net/fortunes-weave/weapons-items/spears/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "spears",
+    "rank": "B",
+    "might": 11,
+    "hit": 90,
+    "crit": 0,
+    "weight": 9,
+    "range": "1",
+    "uses": 20,
+    "price": 4000,
+    "curse": null,
+    "effects": [
+      "Effective vs cavalry",
+      "Avo+10"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "shop",
+        "where": "Shama Port (Solomon) Armory"
+      }
+    ],
+    "secondaryRank": "Sword D"
+  },
+  {
+    "id": "ridersbane",
+    "name": "Ridersbane",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "spears",
+    "rank": "C",
+    "might": 12,
+    "hit": 70,
+    "crit": 0,
+    "weight": 10,
+    "range": "1",
+    "uses": 20,
+    "price": 3000,
+    "curse": null,
+    "effects": [
+      "Effective+ vs cavalry"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Valhalla Mine (Part III, +3)"
+      }
+    ]
+  },
+  {
+    "id": "star-spear",
+    "name": "Star Spear",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21213-fire-emblem-fortunes-weave-part-i-cais-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "spears",
+    "rank": "C",
+    "might": 16,
+    "hit": 85,
+    "crit": 0,
+    "weight": 8,
+    "range": "1",
+    "uses": 25,
+    "price": null,
+    "curse": null,
+    "effects": [
+      "Grants Blinding Starlight combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "quest",
+        "where": "Part I Cai's Path Ch.9: obtained during Zenzele's Paradise exploration (before chapter battle)"
+      }
+    ]
+  },
+  {
+    "id": "the-nameless",
+    "name": "The Nameless",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://fireemblemwiki.org/wiki/The_Nameless",
+      "https://fireemblemwiki.org/wiki/Eshmel"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "FE Wiki: 'Eshmel only'. Part III: Credna's Request upgrades the Nameless spear into Shining Spear (RPG Site).",
+    "type": "spears",
+    "rank": "E",
+    "might": 13,
+    "hit": 90,
+    "crit": 0,
+    "weight": 7,
+    "range": "1",
+    "uses": 20,
+    "price": null,
+    "curse": null,
+    "effects": [
+      "Effective vs cavalry"
+    ],
+    "prf": "eshmel",
+    "obtain": [
+      {
+        "type": "other",
+        "where": "Eshmel's starting inventory (joins Prologue: Descent Ch.1); Eshmel only"
+      }
+    ]
+  },
+  {
+    "id": "sinzas-trident",
+    "name": "Sinza's Trident",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/esmeralda"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "spears",
+    "rank": "E",
+    "might": 10,
+    "hit": 65,
+    "crit": 0,
+    "weight": 16,
+    "range": "1-2",
+    "uses": 30,
+    "price": 2500,
+    "curse": null,
+    "effects": [
+      "Effective vs cavalry",
+      "Grants Brute Throw combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "other",
+        "where": "Esmeralda's personal weapon ('Esmeralda fights with Sinza's Trident, the lance her father left her'); presumably in her inventory on joining, not explicitly confirmed"
+      }
+    ]
+  },
+  {
+    "id": "mahadus-spear",
+    "name": "Mahadu's Spear",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://fireemblemwiki.org/wiki/Mahadu's_Spear",
+      "https://www.rpgsite.net/guide/21211-fire-emblem-fortunes-weave-part-i-theodoras-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Wielded by Theodora per FE Wiki; personal lock not confirmed.",
+    "type": "spears",
+    "rank": "E",
+    "might": 10,
+    "hit": 85,
+    "crit": 0,
+    "weight": 8,
+    "range": "1",
+    "uses": 20,
+    "price": null,
+    "curse": null,
+    "effects": [
+      "Effective vs cavalry",
+      "Grants Full Moon combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "drop",
+        "where": "Theodora's Path Part I Ch.1 boss drop"
+      }
+    ]
+  },
+  {
+    "id": "muen",
+    "name": "Muen",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "spears",
+    "rank": "A",
+    "might": 22,
+    "hit": 45,
+    "crit": 0,
+    "weight": 20,
+    "range": "1",
+    "uses": 30,
+    "price": null,
+    "curse": 2,
+    "effects": [
+      "Effective vs cavalry",
+      "Grants Black Roar combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Cougar Woodlands (Part I)"
+      }
+    ]
+  },
+  {
+    "id": "onoa",
+    "name": "Onoa",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "spears",
+    "rank": "A",
+    "might": 12,
+    "hit": 80,
+    "crit": 0,
+    "weight": 7,
+    "range": "1",
+    "uses": 20,
+    "price": null,
+    "curse": 1,
+    "effects": [
+      "Effective vs cavalry",
+      "Grants Cavalry Ruin combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "chest",
+        "where": "Giant's-Print Fort (Part I)"
+      }
+    ]
+  },
+  {
+    "id": "grasitha",
+    "name": "Grasitha",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/guide/21212-fire-emblem-fortunes-weave-part-i-dietrichs-path-walkthrough"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "spears",
+    "rank": "B",
+    "might": 14,
+    "hit": 75,
+    "crit": 0,
+    "weight": 14,
+    "range": "1-2",
+    "uses": 30,
+    "price": null,
+    "curse": null,
+    "effects": [],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "quest",
+        "where": "Dietrich's Path Ch.8 battle reward vs. Cetus"
+      }
+    ]
+  },
+  {
+    "id": "spear-of-assal",
+    "name": "Spear of Assal",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://fireemblemwiki.org/wiki/Spear_of_Assal"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Full name Spear of Assal; wielded by Seteth.",
+    "type": "spears",
+    "rank": "D",
+    "might": 7,
+    "hit": 85,
+    "crit": 0,
+    "weight": 8,
+    "range": "1",
+    "uses": 20,
+    "price": null,
+    "curse": null,
+    "effects": [
+      "Grants Sacred Strike combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "other",
+        "where": "Seteth's starting inventory"
+      }
+    ]
+  },
+  {
+    "id": "vendetta",
+    "name": "Vendetta",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune%27s_Weave",
+      "https://serenesforest.net/fortunes-weave/weapons-items/spears/",
+      "https://fire-emblem-fortunes-weave.turam.dev/en/entry/vendetta/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": null,
+    "type": "spears",
+    "rank": "A",
+    "might": 27,
+    "hit": 60,
+    "crit": 0,
+    "weight": 20,
+    "range": "1-2",
+    "uses": 20,
+    "price": 50,
+    "curse": 2,
+    "effects": [
+      "Effective vs cavalry",
+      "Grants Supreme Serpent combat art"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "quest",
+        "where": "Part II (War arc) clear reward; route not specified by source"
+      }
+    ]
+  },
+  {
+    "id": "chosen-lance",
+    "name": "Chosen Lance",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://www.rpgsite.net/news/21404-fire-emblem-fortunes-weave-day-one-patch-notes-version-1-0-1-download-size",
+      "https://www.gamesradar.com/games/rpg/fire-emblem-fortunes-weave-is-getting-an-infamous-gacha-gun-from-one-of-the-series-mobile-games-and-i-have-questions/",
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune%27s_Weave",
+      "https://serenesforest.net/fortunes-weave/weapons-items/spears/",
+      "https://nintendoeverything.com/fire-emblem-fortunes-weave-1-0-1-update-out-now-patch-notes/",
+      "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620255"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Game8 lists 20 uses. FE Wiki matches the values shown.",
+    "type": "spears",
+    "rank": "E",
+    "might": 7,
+    "hit": 85,
+    "crit": 0,
+    "weight": 7,
+    "range": "1",
+    "uses": 30,
+    "price": null,
+    "curse": null,
+    "effects": [
+      "Effective vs cavalry"
+    ],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "patch",
+        "where": "Ver 1.0.1 (day-one) - received as story progresses, e.g. at Dagsion (imperial capital)"
+      },
+      {
+        "type": "crossGame",
+        "where": "Fire Emblem Heroes collaboration weapon (Alfonse / Fjorm / the Summoner)"
+      },
+      {
+        "type": "patch",
+        "where": "Ver. 1.0.1 day-one update bonus: received as the story progresses, in locations such as Dagsion"
+      }
+    ]
+  },
+  {
+    "id": "mahadus-darkspear",
+    "name": "Mahadu's Darkspear",
+    "sources": [
+      "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Fortune's_Weave",
+      "https://serenesforest.net/fortunes-weave/weapons-items/spears/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Likely enemy-only 'dark' variant (inferred from name/curse; not confirmed).",
+    "note": "Serenes Forest: '(Curse: 1, enemy only?)' - tentative; Mt/Hit/Wt blank there too",
+    "type": "spears",
+    "rank": "E",
+    "might": 12,
+    "hit": null,
+    "crit": 0,
+    "weight": null,
+    "range": "1",
+    "uses": 20,
+    "price": null,
+    "curse": 1,
+    "effects": [
+      "Effective vs cavalry",
+      "Grants Full Moon combat art"
+    ],
+    "prf": null,
+    "obtain": [],
+    "enemyOnly": true
+  },
+  {
+    "id": "shining-spear",
+    "name": "Shining Spear",
+    "sources": [
+      "https://www.rpgsite.net/guide/21433-fire-emblem-fortunes-weave-part-iii-salvation-walkthrough",
+      "https://serenesforest.net/fortunes-weave/weapons-items/spears/"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "notes": "Not in FE Wiki weapon list; stats unknown.",
+    "note": "Serenes Forest marks it '(NPC only?)'",
+    "type": "spears",
+    "rank": "A",
+    "might": 18,
+    "hit": 90,
+    "crit": null,
+    "weight": 7,
+    "range": null,
+    "uses": 20,
+    "price": null,
+    "curse": null,
+    "effects": [],
+    "prf": null,
+    "obtain": [
+      {
+        "type": "quest",
+        "where": "Part III: Credna's Request (upgrade from the Nameless spear)"
+      },
+      {
+        "type": "quest",
+        "where": "Part III: The Nameless spear upgrades to Shining Spear after completing Credna's request"
+      }
+    ]
+  }
+]

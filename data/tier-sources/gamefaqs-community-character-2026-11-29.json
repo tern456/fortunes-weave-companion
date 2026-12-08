@@ -1,0 +1,73 @@
+{
+  "id": "gamefaqs-community-character-2026-11-29",
+  "site": "GameFAQs (Let's make a Tier List!)",
+  "url": "https://gamefaqs.gamespot.com/boards/559193-fire-emblem-fortunes-weave/81218699",
+  "date": "2026-11-29",
+  "kind": "character",
+  "focus": "overall",
+  "weight": 0.5,
+  "enabled": false,
+  "difficulty": null,
+  "phase": null,
+  "gameVersion": "1.0.1",
+  "notes": "New source (supersedes nothing). GameFAQs community vote series 'Let's make a Tier List!' by Pewpewblaster97 (Round 0 rules 2026-11-20; Round 5 topic posted 2026-11-29), read via the built-in browser. IN PROGRESS: only 8 units graded so far, 2-3 per round by majority vote; expect this list to grow weekly. Assumptions: units judged on their best-availability route, deployed all game, all four routes played, all classes unlocked, no Boons of Salvation, no merging/heal grinding/Retreat Clash abuse/overleveling, dungeons once per part. Scale S+, S, A, B, C, D (no unit at S+ yet). Taken from the Round 5 OP's 'List thus Far' (S Esmeralda; A Tobias; B Peter, Tialla, Fabio; C Bonaventure) plus its 'Last Round's Results' (Buccar A: 7 A/6 B; Olympia A: 4 S/5 A/3 B/1 C), which the OP's running list had not yet added. Round 5 (Goliath, Jester, Dante) still voting. No difficulty stated; no class picks. Weighted 0.5 as a community list.",
+  "entries": [
+    {
+      "name": "Esmeralda",
+      "ids": [
+        "esmeralda"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Tobias",
+      "ids": [
+        "tobias"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Buccar",
+      "ids": [
+        "buccar"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Olympia",
+      "ids": [
+        "olympia"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Peter",
+      "ids": [
+        "peter"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Tialla",
+      "ids": [
+        "tialla"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Fabio",
+      "ids": [
+        "fabio"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Bonaventure",
+      "ids": [
+        "bonaventure"
+      ],
+      "letter": "C"
+    }
+  ],
+  "bestClassVotes": []
+}

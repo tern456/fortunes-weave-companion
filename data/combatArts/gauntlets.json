@@ -1,0 +1,346 @@
+[
+  {
+    "id": "assassins-fist",
+    "name": "Assassin's Fist",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "gauntlets",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 6,
+    "effect": "Deals at least 20 damage.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "battle-blow",
+    "name": "Battle Blow",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "gauntlets",
+    "might": 4,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 4,
+    "effect": "If unit's HP = 100%, grants Atk+3.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "battle-rush",
+    "name": "Battle Rush",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "gauntlets",
+    "might": -2,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 7,
+    "effect": "Unit's follow-up occurs before foe's counter.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "beatdown",
+    "name": "Beatdown",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "gauntlets",
+    "might": 3,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 3,
+    "effect": "After combat, grants Spd +1 until the end of the map. (Max+10)",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "cautious-blow",
+    "name": "Cautious Blow",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "gauntlets",
+    "might": 3,
+    "hit": 0,
+    "avoid": 10,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 2,
+    "effect": "Grants Avo+10 during combat.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "compressed-laser",
+    "name": "Compressed Laser",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells",
+      "https://fireemblemwiki.org/wiki/Category:Combat_arts_of_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "gauntlets",
+    "might": 10,
+    "hit": 20,
+    "avoid": null,
+    "crit": 0,
+    "range": "1-2",
+    "durabilityCost": 2,
+    "effect": "Treated as a magical attack.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "crush-armor",
+    "name": "Crush Armor",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "gauntlets",
+    "might": 5,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 4,
+    "effect": "Effective vs. armored.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "curtail-magic",
+    "name": "Curtail Magic",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "gauntlets",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 3,
+    "effect": "Grants Rsl+5 during combat.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "deal-death",
+    "name": "Deal Death",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "gauntlets",
+    "might": 4,
+    "hit": 0,
+    "avoid": null,
+    "crit": 5,
+    "range": "1",
+    "durabilityCost": 2,
+    "effect": "High Crit.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "fading-blow",
+    "name": "Fading Blow",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "gauntlets",
+    "might": -5,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 10,
+    "effect": "After combat, unit can move up to 1 space.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "feint",
+    "name": "Feint",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "gauntlets",
+    "might": 0,
+    "hit": -50,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 2,
+    "effect": "After combat, inflicts Avo-20 on foe through their next combat.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "flame-wheel",
+    "name": "Flame Wheel",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "gauntlets",
+    "might": 5,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1-2",
+    "durabilityCost": 5,
+    "effect": "Unit's follow-up occurs before foe's counter. Treated as a magical attack.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "hidden-evilbreak",
+    "name": "Hidden Evilbreak",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "gauntlets",
+    "might": 1,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 5,
+    "effect": "If unit's attack hits, neutralizes Underworld Boon on foe through their next combat.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "jack-hit",
+    "name": "Jack Hit",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "gauntlets",
+    "might": 1,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 1,
+    "effect": "Grants Atk+10 for the attack. Trigger % = 5.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "light-of-bonds",
+    "name": "Light of Bonds",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "gauntlets",
+    "might": 2,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1-2",
+    "durabilityCost": 5,
+    "effect": "Treated as a magical attack. Grants Atk+2 for each adjacent ally for the attack.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "mighty-fist",
+    "name": "Mighty Fist",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells",
+      "https://fireemblemwiki.org/wiki/Category:Combat_arts_of_Fire_Emblem:_Fortune's_Weave"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "gauntlets",
+    "might": 4,
+    "hit": 10,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 2,
+    "effect": "High Hit.",
+    "kind": "combatArt",
+    "sourceStatus": "Documented"
+  },
+  {
+    "id": "minds-eye-blow",
+    "name": "Mind's-Eye Blow",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "gauntlets",
+    "might": 7,
+    "hit": 30,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 5,
+    "effect": "Very high Hit.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  },
+  {
+    "id": "strike-and-heal",
+    "name": "Strike and Heal",
+    "sources": [
+      "https://fortunesweave.co.uk/wiki/spells"
+    ],
+    "verified": false,
+    "since": "1.0.0",
+    "skill": "gauntlets",
+    "might": 0,
+    "hit": 0,
+    "avoid": null,
+    "crit": 0,
+    "range": "1",
+    "durabilityCost": 0,
+    "effect": "After combat, unit can use assist magic.",
+    "kind": "combatArt",
+    "sourceStatus": "Unverified"
+  }
+]

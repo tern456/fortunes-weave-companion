@@ -1,0 +1,43 @@
+{
+  "id": "skellion",
+  "name": "Skellion",
+  "sources": [
+    "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/classes",
+    "https://fireemblemwiki.org/wiki/Name_chart/Fire_Emblem:_Fortune's_Weave",
+    "https://fireemblemwiki.org/wiki/Skellion",
+    "https://fireemblemwiki.org/wiki/Bonus_damage",
+    "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/skellion"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "note": "Monster class; 'this game's word for the undead' (blend of skeleton + hellion).",
+  "tier": "enemy",
+  "group": null,
+  "unitTypes": [
+    "monster",
+    "undead"
+  ],
+  "weaponSkills": {},
+  "otherSkills": {},
+  "abilities": [],
+  "mastery": null,
+  "growthModifiers": null,
+  "statModifiers": null,
+  "movementModifier": null,
+  "exam": null,
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": null
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": null
+  },
+  "canMount": false,
+  "enemyOnly": true,
+  "keyStats": null,
+  "growthConflicts": null
+}

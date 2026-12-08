@@ -1,0 +1,203 @@
+{
+  "id": "talimun",
+  "name": "Talimun",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Talimun",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/talimun/",
+    "https://fortunesweave.co.uk/characters/talimun",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "spoiler": {
+    "part": 3
+  },
+  "notes": null,
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Tale of the Moon",
+  "routes": [],
+  "recruitment": null,
+  "laterRecruitment": {
+    "part": 3,
+    "text": "Part III: Salvation, First Section - joins automatically. Complete Talimun's Paralogue in Part I to be safe."
+  },
+  "startingClass": "diviner",
+  "startingClassName": "Diviner",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 45,
+    "str": 40,
+    "mag": 45,
+    "spd": 40,
+    "dex": 45,
+    "def": 35,
+    "res": 40,
+    "lck": 60,
+    "cha": 50
+  },
+  "skills": {
+    "strengths": [
+      "authority",
+      "blackMagic",
+      "swords"
+    ],
+    "weaknesses": [
+      "heavyArmor"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Swashbuckler's Luck",
+    "effect": "Grants Lck+3"
+  },
+  "likes": [
+    "money",
+    "adventure",
+    "cinnamon"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/4/46/FEFW_Talimun_portrait.png",
+    "file": "FEFW_Talimun_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Joins outside the Part I recruitment table",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "fire",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "D",
+        "spell": "thunder",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ],
+        "note": "Game8 lists rank C."
+      },
+      {
+        "rank": "B",
+        "spell": "bolganone",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "thoron",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "S",
+        "spell": "excalibur",
+        "status": "unverified"
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "seraphim",
+        "status": "unverified"
+      },
+      {
+        "rank": "A",
+        "spell": "physic",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "support": [
+      {
+        "rank": null,
+        "art": "lend-luck-plus",
+        "status": "unverified"
+      }
+    ],
+    "swords": [
+      {
+        "rank": null,
+        "art": "deadly-blade",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "siphon-luck",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Cannoning Flair",
+      "level": null,
+      "effect": "When using artillery, grants Hit+30 during combat."
+    },
+    {
+      "name": "Winds of Victory",
+      "level": null,
+      "effect": "Grants Hit+15 when attacking. Grants Avo+15 when attacked. Trigger% = Lck."
+    }
+  ],
+  "birthday": "3/3",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "advanced": [
+        "ovate"
+      ],
+      "master": [
+        "druid"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: Authority also preferred (omitted, not an app skill).",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "attack-formation"
+  ],
+  "bloodmarks": [
+    {
+      "name": "Diadem of Duality",
+      "crest": "Gautier",
+      "effect": "Grants Atk+3 when attacking. Trigger % = 25."
+    }
+  ]
+}

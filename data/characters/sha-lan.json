@@ -1,0 +1,246 @@
+{
+  "id": "sha-lan",
+  "name": "Sha Lan",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Sha_Lan",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/sha-lan/",
+    "https://fortunesweave.co.uk/characters/sha-lan",
+    "https://fireemblemwiki.org/wiki/Sha_Lan/Stats",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "female",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Bridal Party of the Pale Raven",
+  "routes": [
+    "dietrich",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": null,
+    "dietrich": {
+      "supportLevel": 3,
+      "renown": 10,
+      "note": "Clear Anatolia's Paralogue, Answer Saramis, Da Mina, Grounded Ship"
+    },
+    "theodora": null,
+    "leda": {
+      "supportLevel": 3,
+      "renown": 8,
+      "note": "Clear Anatolia's Paralogue, Answer Saramis, Da Mina, Grounded Ship"
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": null,
+  "startingClassName": null,
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 35,
+    "str": 30,
+    "mag": 45,
+    "spd": 35,
+    "dex": 50,
+    "def": 30,
+    "res": 45,
+    "lck": 35,
+    "cha": 40
+  },
+  "skills": {
+    "strengths": [
+      "authority",
+      "whiteMagic",
+      "spears"
+    ],
+    "weaknesses": [
+      "swords"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Cooler Heads",
+    "effect": "After using Draw Back, unit can use assist magic"
+  },
+  "likes": [
+    "delicious food",
+    "drinking alcohol",
+    "taking care of Anatolia",
+    "studying"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/8/85/FEFW_Sha_Lan_portrait.png",
+    "file": "FEFW_Sha_Lan_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": null,
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "wind",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "D",
+        "spell": "wandering-wall",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "blizzard",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "cutting-gale",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      },
+      {
+        "rank": "A",
+        "spell": "ice-blade",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "nosferatu",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "recover",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "rescue",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "S",
+        "spell": "fortify",
+        "status": "unverified"
+      }
+    ],
+    "support": [
+      {
+        "rank": null,
+        "art": "draw-back",
+        "status": "verified"
+      },
+      {
+        "rank": null,
+        "art": "lend-defense",
+        "status": "verified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Watchfulness",
+      "level": 20,
+      "effect": "Grants Spd+2 to adjacent allies."
+    },
+    {
+      "name": "Watchfulness+",
+      "level": 35,
+      "effect": "Grants Spd+4 to adjacent allies."
+    }
+  ],
+  "birthday": "1/20",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "diviner"
+      ],
+      "specialty": [
+        "priest"
+      ],
+      "advanced": [
+        "bishop"
+      ],
+      "divine": [
+        "the-godhand"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: Authority also preferred (omitted, not an app skill). startingClass unresolved: nightlygamingbinge.com gives 'Commoner/Diviner/Priest' (ambiguous), not filled.",
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "guestStats": {
+    "stats": {
+      "hp": 26,
+      "str": 8,
+      "mag": 15,
+      "spd": 8,
+      "dex": 11,
+      "def": 8,
+      "res": 14,
+      "lck": 11,
+      "cha": 11,
+      "bld": 1
+    },
+    "note": "As a guest on Cai's Path ch. 5 (Lv11 Diviner); stats when she joins aren't published.",
+    "level": 11,
+    "at": {
+      "level": 11,
+      "class": "Diviner"
+    }
+  },
+  "passives": [
+    "defense-formation"
+  ]
+}

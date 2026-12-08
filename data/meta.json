@@ -1,0 +1,334 @@
+{
+  "stats": [
+    {
+      "id": "hp",
+      "name": "HP",
+      "growth": true
+    },
+    {
+      "id": "str",
+      "name": "Strength",
+      "short": "Str",
+      "growth": true
+    },
+    {
+      "id": "mag",
+      "name": "Magic",
+      "short": "Mag",
+      "growth": true
+    },
+    {
+      "id": "spd",
+      "name": "Speed",
+      "short": "Spd",
+      "growth": true
+    },
+    {
+      "id": "dex",
+      "name": "Dexterity",
+      "short": "Dex",
+      "growth": true
+    },
+    {
+      "id": "def",
+      "name": "Defense",
+      "short": "Def",
+      "growth": true
+    },
+    {
+      "id": "res",
+      "name": "Resistance",
+      "short": "Res",
+      "growth": true
+    },
+    {
+      "id": "lck",
+      "name": "Luck",
+      "short": "Lck",
+      "growth": true
+    },
+    {
+      "id": "cha",
+      "name": "Charm",
+      "short": "Cha",
+      "growth": true
+    },
+    {
+      "id": "bld",
+      "name": "Build",
+      "short": "Bld",
+      "growth": false,
+      "note": "Shown on status screens; no published growth rate"
+    }
+  ],
+  "skills": [
+    {
+      "id": "swords",
+      "name": "Swords",
+      "kind": "weapon",
+      "aliases": [
+        "Sword"
+      ]
+    },
+    {
+      "id": "spears",
+      "name": "Spears",
+      "kind": "weapon",
+      "aliases": [
+        "Lances",
+        "Lance",
+        "Spear"
+      ]
+    },
+    {
+      "id": "axes",
+      "name": "Axes",
+      "kind": "weapon",
+      "aliases": [
+        "Axe"
+      ]
+    },
+    {
+      "id": "bows",
+      "name": "Bows",
+      "kind": "weapon",
+      "aliases": [
+        "Bow"
+      ]
+    },
+    {
+      "id": "gauntlets",
+      "name": "Gauntlets",
+      "kind": "weapon",
+      "aliases": [
+        "Brawling",
+        "Fists",
+        "Gauntlet"
+      ]
+    },
+    {
+      "id": "blackMagic",
+      "name": "Black Magic",
+      "kind": "magic",
+      "aliases": [
+        "Reason",
+        "Dark Magic"
+      ]
+    },
+    {
+      "id": "whiteMagic",
+      "name": "White Magic",
+      "kind": "magic",
+      "aliases": [
+        "Faith"
+      ]
+    },
+    {
+      "id": "infantry",
+      "name": "Infantry",
+      "kind": "movement",
+      "aliases": []
+    },
+    {
+      "id": "riding",
+      "name": "Riding",
+      "kind": "movement",
+      "aliases": [
+        "Cavalry"
+      ]
+    },
+    {
+      "id": "flying",
+      "name": "Flying",
+      "kind": "movement",
+      "aliases": [
+        "Flier"
+      ]
+    },
+    {
+      "id": "heavyArmor",
+      "name": "Heavy Armor",
+      "kind": "movement",
+      "aliases": [
+        "Armor",
+        "Armored"
+      ]
+    },
+    {
+      "id": "authority",
+      "name": "Authority",
+      "kind": "other",
+      "aliases": [
+        "Leadership"
+      ]
+    },
+    {
+      "id": "support",
+      "name": "Support arts",
+      "kind": "other",
+      "aliases": [],
+      "ranked": false
+    }
+  ],
+  "ranks": [
+    "E",
+    "E+",
+    "D",
+    "D+",
+    "C",
+    "C+",
+    "B",
+    "B+",
+    "A",
+    "A+",
+    "S",
+    "S+"
+  ],
+  "weaponTypes": [
+    {
+      "id": "swords",
+      "name": "Sword",
+      "skill": "swords"
+    },
+    {
+      "id": "spears",
+      "name": "Spear",
+      "skill": "spears"
+    },
+    {
+      "id": "axes",
+      "name": "Axe",
+      "skill": "axes"
+    },
+    {
+      "id": "bows",
+      "name": "Bow",
+      "skill": "bows"
+    },
+    {
+      "id": "gauntlets",
+      "name": "Gauntlet",
+      "skill": "gauntlets"
+    }
+  ],
+  "unitTypes": [
+    {
+      "id": "infantry",
+      "name": "Infantry"
+    },
+    {
+      "id": "cavalry",
+      "name": "Cavalry",
+      "mounted": true
+    },
+    {
+      "id": "flying",
+      "name": "Flying",
+      "mounted": true
+    },
+    {
+      "id": "armored",
+      "name": "Armored"
+    },
+    {
+      "id": "beast",
+      "name": "Beast",
+      "enemyOnly": true
+    },
+    {
+      "id": "monster",
+      "name": "Monster",
+      "enemyOnly": true
+    },
+    {
+      "id": "undead",
+      "name": "Undead",
+      "enemyOnly": true
+    }
+  ],
+  "difficulties": [
+    {
+      "id": "normal",
+      "name": "Normal",
+      "available": true
+    },
+    {
+      "id": "hard",
+      "name": "Hard",
+      "available": true,
+      "default": true
+    },
+    {
+      "id": "maddening",
+      "name": "Maddening",
+      "available": false,
+      "note": "Not released yet"
+    }
+  ],
+  "classTiers": [
+    {
+      "id": "base",
+      "name": "Base",
+      "renown": null
+    },
+    {
+      "id": "beginner",
+      "name": "Beginner",
+      "renown": 1,
+      "license": "beginner"
+    },
+    {
+      "id": "specialty",
+      "name": "Specialty",
+      "renown": 4,
+      "license": "specialty"
+    },
+    {
+      "id": "advanced",
+      "name": "Advanced",
+      "renown": 8,
+      "license": "advanced"
+    },
+    {
+      "id": "master",
+      "name": "Master",
+      "renown": null,
+      "license": "master",
+      "part": 3
+    },
+    {
+      "id": "divine",
+      "name": "Divine",
+      "renown": null,
+      "part": 3,
+      "note": "Needs a unique item from the Temple of the Diadem; one holder at a time"
+    },
+    {
+      "id": "enemy",
+      "name": "Enemy-only",
+      "renown": null
+    }
+  ],
+  "classGroups": [
+    {
+      "id": "red",
+      "name": "Red"
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow"
+    },
+    {
+      "id": "green",
+      "name": "Green"
+    },
+    {
+      "id": "blue",
+      "name": "Blue"
+    },
+    {
+      "id": "purple",
+      "name": "Purple"
+    }
+  ]
+}

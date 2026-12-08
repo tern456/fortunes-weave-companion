@@ -1,0 +1,111 @@
+{
+  "id": "castle-knight",
+  "name": "Castle Knight",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-castle-knight/",
+    "https://fortunesweave.co.uk/classes/castle-knight",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624171"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "spoiler": {
+    "part": 3
+  },
+  "note": null,
+  "tier": "master",
+  "group": "green",
+  "unitTypes": [
+    "armored",
+    "infantry"
+  ],
+  "weaponSkills": {
+    "spears": 2,
+    "axes": 2
+  },
+  "otherSkills": {
+    "infantry": 1,
+    "heavyArmor": 4
+  },
+  "abilities": [
+    {
+      "name": "Combat Arts +3",
+      "effect": "Unit can equip +3 combat arts."
+    },
+    {
+      "name": "Strike-Last Def +7",
+      "effect": "If foe attacks first, grants Prt+7 to unit during combat."
+    }
+  ],
+  "mastery": {
+    "name": "Intercept",
+    "effect": "Reduces damage taken by 5 when attacked.",
+    "requires": null,
+    "note": null
+  },
+  "growthModifiers": {
+    "hp": 25,
+    "str": 20,
+    "mag": -5,
+    "spd": -15,
+    "dex": 5,
+    "def": 30,
+    "res": -10,
+    "lck": 0,
+    "cha": 5
+  },
+  "statModifiers": {
+    "hp": 9,
+    "str": 6,
+    "mag": 0,
+    "spd": -6,
+    "dex": 4,
+    "def": 13,
+    "res": -2,
+    "lck": 0,
+    "cha": 0
+  },
+  "movementModifier": 0,
+  "exam": {
+    "license": "master",
+    "renown": null,
+    "recommendedLevel": 45,
+    "skillReqs": {
+      "allOf": {
+        "heavyArmor": "C"
+      },
+      "anyOf": {
+        "axes": "A",
+        "spears": "A"
+      }
+    },
+    "note": "Master tier available in Part III; no Renown level documented."
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": null
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": "Part III; 'additional quest requirements' (temple restorations) per fortunesweave.co.uk, specifics undocumented. Pocket Tactics: restoring Smyrnos' Temple requires completing Jurah's Temple first."
+  },
+  "canMount": false,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": {
+    "spd": {
+      "app": -15,
+      "turam.dev": 5
+    },
+    "dex": {
+      "app": 5,
+      "turam.dev": -15
+    }
+  }
+}

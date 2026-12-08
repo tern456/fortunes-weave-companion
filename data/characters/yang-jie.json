@@ -1,0 +1,242 @@
+{
+  "id": "yang-jie",
+  "name": "Yang Jie",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Yang_Jie",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/yang-jie/",
+    "https://fortunesweave.co.uk/characters/yang-jie",
+    "https://fireemblemwiki.org/wiki/Yang_Jie/Stats",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/category/growth/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": null,
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Mercenaries/Unaffiliated",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 2,
+      "renown": 3,
+      "note": "Answer Cheese, Moon, Potatoes"
+    },
+    "dietrich": {
+      "auto": true,
+      "note": "Automatic through Recruitment Tutorial"
+    },
+    "theodora": {
+      "supportLevel": 3,
+      "renown": 9,
+      "note": "Answer Cheese, Moon, Potatoes"
+    },
+    "leda": {
+      "supportLevel": 3,
+      "renown": 8,
+      "note": "Answer Cheese, Moon, Potatoes"
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "diviner",
+  "startingClassName": "Diviner",
+  "startingLevel": 8,
+  "baseStats": {
+    "hp": 27,
+    "str": 7,
+    "mag": 14,
+    "spd": 6,
+    "dex": 8,
+    "def": 6,
+    "res": 10,
+    "lck": 8,
+    "cha": 6,
+    "bld": 1
+  },
+  "growths": {
+    "hp": 50,
+    "str": 35,
+    "mag": 40,
+    "spd": 35,
+    "dex": 35,
+    "def": 30,
+    "res": 40,
+    "lck": 40,
+    "cha": 25
+  },
+  "skills": {
+    "strengths": [
+      "axes",
+      "whiteMagic"
+    ],
+    "weaknesses": [
+      "riding",
+      "swords"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Monkly Havoc",
+    "effect": "After defeating a foe, recovers HP equal to max HP. Trigger % = Lck ÷ 2"
+  },
+  "likes": [
+    "alcohol",
+    "tales of old",
+    "distant journeys",
+    "saving the weak"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/a/a6/FEFW_Yang_Jie_portrait.png",
+    "file": "FEFW_Yang_Jie_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": "Growth Str: Serenes Forest 30, KeenGamer 35. FE Wiki page says not recruitable on Dietrich path, but FE Wiki list says joins Dietrich's Path Ch4 and KeenGamer says automatic via Recruitment Tutorial on Dietrich.",
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "wind",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "thunder",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "cutting-gale",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "thoron",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "C",
+        "spell": "nosferatu",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "physic",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "A",
+        "spell": "recover",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "S",
+        "spell": "aura",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      }
+    ],
+    "axes": [
+      {
+        "rank": "B",
+        "art": "lightning-axe",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Robust Health",
+      "level": 20,
+      "effect": "Grants Shld+3 when attacked. Trigger % = unit's remaining HP."
+    },
+    {
+      "name": "Robust Health+",
+      "level": 35,
+      "effect": "Grants Shld+5 when attacked. Trigger % = unit's remaining HP."
+    }
+  ],
+  "birthday": "11/26",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "diviner"
+      ],
+      "specialty": [
+        "priest"
+      ],
+      "advanced": [
+        "bishop"
+      ],
+      "master": [
+        "wiseman"
+      ]
+    }
+  },
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "baseStatsAt": {
+    "level": 8,
+    "class": "Diviner"
+  },
+  "passives": [
+    "axes-lv-1",
+    "swords-lv-1",
+    "fists-lv-1",
+    "close-quarters",
+    "black-magic-lv-2",
+    "white-magic-lv-2"
+  ]
+}

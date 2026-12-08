@@ -1,0 +1,115 @@
+{
+  "id": "mobalytics-character-2026-10-05",
+  "site": "Mobalytics",
+  "url": "https://mobalytics.gg/gamebase/guides/fire-emblem-fortunes-weave-character-tier-list",
+  "date": "2026-10-05",
+  "kind": "character",
+  "focus": "overall",
+  "weight": 1,
+  "enabled": false,
+  "difficulty": null,
+  "phase": "part1-2",
+  "gameVersion": "1.0.1",
+  "notes": "Mobalytics (expert contributor Mattjestic). Overall list; reasoning given for A/B units (none for S). Also a separate 'Healers' group (unlettered): Fianna, Tialla, Sofia. No tiers below B; no Eshmel/Flame Lord-only or Part III units. Phase inferred (no Part III units), not stated.",
+  "entries": [
+    {
+      "name": "Cai",
+      "ids": [
+        "cai"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Leda",
+      "ids": [
+        "leda"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Dietrich",
+      "ids": [
+        "dietrich"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Theodora",
+      "ids": [
+        "theodora"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Sirocco",
+      "ids": [
+        "sirocco"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Esmeralda",
+      "ids": [
+        "esmeralda"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Peter",
+      "ids": [
+        "peter"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Nuzzuo",
+      "ids": [
+        "nuzzuo"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Buccar",
+      "ids": [
+        "buccar"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Olympia",
+      "ids": [
+        "olympia"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Ludia",
+      "ids": [
+        "ludia"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Mu",
+      "ids": [
+        "mu"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Guzran",
+      "ids": [
+        "guzran"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Catania",
+      "ids": [
+        "catania"
+      ],
+      "letter": "B"
+    }
+  ],
+  "bestClassVotes": []
+}

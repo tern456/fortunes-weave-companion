@@ -1,0 +1,92 @@
+{
+  "id": "armored-ornius-rider",
+  "name": "Armored Ornius Rider",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/List_of_classes_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune's_Weave",
+    "https://serenesforest.net/fortunes-weave/classes/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/class-armored-ornius-rider/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "note": null,
+  "tier": "specialty",
+  "group": "blue",
+  "unitTypes": [
+    "cavalry"
+  ],
+  "weaponSkills": {
+    "spears": 1,
+    "axes": 1
+  },
+  "otherSkills": {
+    "riding": 1,
+    "flying": 1
+  },
+  "abilities": [
+    {
+      "name": "Mount/Dismount",
+      "effect": "Allows use of Mount and Dismount commands."
+    }
+  ],
+  "mastery": {
+    "name": "Sense Threat",
+    "effect": "Grants +20 avoidance if the foe is effective against the unit.",
+    "requires": null,
+    "note": "Name conflict: class list/turam say 'Sense Threat', FEWiki ability list says 'Sense Danger'."
+  },
+  "growthModifiers": {
+    "hp": 10,
+    "str": 0,
+    "mag": -5,
+    "spd": 10,
+    "dex": 5,
+    "def": 10,
+    "res": 0,
+    "lck": 5,
+    "cha": 5
+  },
+  "statModifiers": {
+    "hp": 1,
+    "str": 0,
+    "mag": 0,
+    "spd": 2,
+    "dex": 0,
+    "def": 2,
+    "res": 0,
+    "lck": 0,
+    "cha": 0
+  },
+  "movementModifier": 2,
+  "exam": {
+    "license": "specialty",
+    "renown": 4,
+    "recommendedLevel": 20,
+    "skillReqs": {
+      "allOf": {
+        "riding": "D"
+      },
+      "anyOf": {
+        "spears": "C",
+        "axes": "C"
+      }
+    },
+    "note": null
+  },
+  "restrictions": {
+    "gender": null,
+    "size": null,
+    "singleHolder": false,
+    "note": "Goliath cannot take this class: his personal ability 'Heavyweight Class' says 'Unit cannot change to cavalry or flying.'"
+  },
+  "unlock": {
+    "routes": [],
+    "quests": [],
+    "note": "Available to all once Renown/License requirements met."
+  },
+  "canMount": true,
+  "enemyOnly": false,
+  "keyStats": null,
+  "growthConflicts": null
+}

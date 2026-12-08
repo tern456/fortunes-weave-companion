@@ -1,0 +1,127 @@
+{
+  "id": "creek",
+  "name": "Creek",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Creek",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/creek/",
+    "https://fortunesweave.co.uk/characters/creek",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623691"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "spoiler": {
+    "part": 2
+  },
+  "notes": null,
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Post Heroic Games Recruits",
+  "routes": [],
+  "recruitment": null,
+  "laterRecruitment": {
+    "part": 2,
+    "text": "Part II: War, Chapter 2 - Complete 'My Late Sister's Accessory' in Part I, then defeat Creek in Chapter 2."
+  },
+  "startingClass": "bardinger",
+  "startingClassName": "Bardinger",
+  "startingLevel": null,
+  "baseStats": null,
+  "growths": {
+    "hp": 45,
+    "str": 50,
+    "mag": 15,
+    "spd": 60,
+    "dex": 50,
+    "def": 35,
+    "res": 20,
+    "lck": 30,
+    "cha": 35
+  },
+  "skills": {
+    "strengths": [
+      "riding",
+      "swords"
+    ],
+    "weaknesses": [],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Steady Hands",
+    "effect": "If foe attacks first, grants AS+3, Avo+10 to unit during combat"
+  },
+  "likes": [
+    "Beautiful women",
+    "researching military tactics"
+  ],
+  "canRide": null,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/9/90/FEFW_Creek_portrait.png",
+    "file": "FEFW_Creek_portrait.png",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Joins outside the Part I recruitment table",
+  "conflicts": null,
+  "learnset": {
+    "axes": [
+      {
+        "rank": null,
+        "art": "half-spike",
+        "status": "unverified"
+      }
+    ],
+    "swords": [
+      {
+        "rank": null,
+        "art": "crosswise-cut",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "skysplit",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "haze-slice",
+        "status": "unverified"
+      }
+    ]
+  },
+  "birthday": "6/3",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "advanced": [
+        "bardinger"
+      ],
+      "master": [
+        "orichalda"
+      ],
+      "divine": [
+        "the-cavalier"
+      ]
+    }
+  },
+  "baseStatBonuses": null,
+  "skillRanksObserved": null,
+  "passives": [
+    "vanguard",
+    "rein",
+    "spears-lv-1",
+    "swords-lv-2",
+    "vanguard-plus",
+    "rein-plus"
+  ]
+}

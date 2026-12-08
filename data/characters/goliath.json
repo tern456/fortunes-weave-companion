@@ -1,0 +1,255 @@
+{
+  "id": "goliath",
+  "name": "Goliath",
+  "sources": [
+    "https://fireemblemwiki.org/wiki/Goliath",
+    "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://fireemblemwiki.org/wiki/List_of_abilities_in_Fire_Emblem:_Fortune%27s_Weave",
+    "https://serenesforest.net/fortunes-weave/characters/growth-rates/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-growth-rates-for-all-characters-and-classes/",
+    "https://www.keengamer.com/articles/guides/fire-emblem-fortunes-weave-all-characters-recruitment-guide/",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619779",
+    "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "https://fireemblemwiki.org/w/index.php?title=Goliath/Stats&action=raw",
+    "https://fire-emblem-fortunes-weave.turam.dev/en/entry/goliath/",
+    "https://fortunesweave.co.uk/characters/goliath",
+    "https://www.reddit.com/r/FE_Fortunes_Weave/comments/1xfizdh/unit_learned_spells_tier_list/"
+  ],
+  "verified": false,
+  "since": "1.0.0",
+  "notes": "Personal ability Heavyweight Class: cannot change to cavalry or flying (Bld+5). Height 250 cm. turam.dev lists Armored Knight as his starting class; FE Wiki says Commoner.",
+  "gender": "male",
+  "size": null,
+  "isGuest": false,
+  "isFlameLord": false,
+  "isProtagonist": false,
+  "faction": "Fiery Mane",
+  "routes": [
+    "cai",
+    "dietrich",
+    "theodora",
+    "leda"
+  ],
+  "recruitment": {
+    "cai": {
+      "supportLevel": 3,
+      "renown": 7,
+      "note": "Give 3 Giant's Meat"
+    },
+    "dietrich": {
+      "supportLevel": 3,
+      "renown": 6,
+      "note": "Give 3 Giant's Meat"
+    },
+    "theodora": {
+      "supportLevel": 3,
+      "renown": 9,
+      "note": "Give 3 Giant's Meat"
+    },
+    "leda": {
+      "supportLevel": 3,
+      "renown": 10,
+      "note": "Give 3 Giant's Meat"
+    }
+  },
+  "laterRecruitment": null,
+  "startingClass": "commoner",
+  "startingClassName": "Commoner",
+  "startingLevel": null,
+  "baseStats": {
+    "hp": 33,
+    "str": 15,
+    "mag": 2,
+    "spd": 5,
+    "dex": 4,
+    "def": 9,
+    "res": 2,
+    "lck": 6,
+    "cha": 4,
+    "bld": 3
+  },
+  "growths": {
+    "hp": 55,
+    "str": 60,
+    "mag": 5,
+    "spd": 15,
+    "dex": 30,
+    "def": 50,
+    "res": 20,
+    "lck": 35,
+    "cha": 20
+  },
+  "skills": {
+    "strengths": [
+      "axes",
+      "heavyArmor"
+    ],
+    "weaknesses": [
+      "whiteMagic",
+      "flying",
+      "blackMagic"
+    ],
+    "budding": null
+  },
+  "personalAbility": {
+    "name": "Heavyweight Class",
+    "effect": "Cannot change to cavalry or flying. Grants Bld+5"
+  },
+  "likes": [
+    "rampaging",
+    "training",
+    "and competing as a gladiator; food",
+    "animals",
+    "and smoking meat"
+  ],
+  "canRide": false,
+  "portrait": {
+    "url": "https://cdn.fireemblemwiki.org/6/6f/FEFW_Nintendo_Today_Goliath_profile.webp",
+    "file": "FEFW_Nintendo_Today_Goliath_profile.webp",
+    "credit": "Fire Emblem Wiki",
+    "confirmed": false
+  },
+  "role": "Part I recruitable unit",
+  "conflicts": "FE Wiki page notes Cai route 'Hard negotiation'; KeenGamer says Give 3 Giant's Meat.",
+  "learnset": {
+    "blackMagic": [
+      {
+        "rank": "D",
+        "spell": "blizzard",
+        "status": "verified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "B",
+        "spell": "thoron",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      },
+      {
+        "rank": "A",
+        "spell": "ice-blade",
+        "status": "unverified",
+        "confirmedBy": [
+          "reddit-spells-tierlist"
+        ],
+        "note": "From a community spell tier list on r/FE_Fortunes_Weave (2026-10); not yet confirmed elsewhere."
+      }
+    ],
+    "whiteMagic": [
+      {
+        "rank": "D",
+        "spell": "laia",
+        "status": "unverified",
+        "confirmedBy": [
+          "game8"
+        ]
+      },
+      {
+        "rank": "D",
+        "spell": "heal",
+        "status": "unverified"
+      }
+    ],
+    "axes": [
+      {
+        "rank": "B",
+        "art": "guard-spike",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "spike",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "wild-abandon",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "power-spike",
+        "status": "unverified"
+      }
+    ],
+    "swords": [
+      {
+        "rank": "D",
+        "art": "wrath-strike",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "chop",
+        "status": "unverified"
+      }
+    ],
+    "gauntlets": [
+      {
+        "rank": null,
+        "art": "mighty-fist",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "battle-blow",
+        "status": "unverified"
+      }
+    ],
+    "spears": [
+      {
+        "rank": null,
+        "art": "tempest-spear",
+        "status": "unverified"
+      },
+      {
+        "rank": null,
+        "art": "defending-spear",
+        "status": "unverified"
+      }
+    ]
+  },
+  "levelAbilities": [
+    {
+      "name": "Pin Down",
+      "level": 20,
+      "effect": "Inflicts Mov-3 on adjacent foes."
+    },
+    {
+      "name": "Pin Down+",
+      "level": 35,
+      "effect": "Inflicts Mov-5 on adjacent foes."
+    }
+  ],
+  "birthday": "6/21",
+  "recommendedPath": {
+    "source": "Game8",
+    "url": "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624119",
+    "byTier": {
+      "beginner": [
+        "gladiator"
+      ],
+      "specialty": [
+        "armored-knight"
+      ],
+      "advanced": [
+        "dreadnought"
+      ],
+      "master": [
+        "battlemaster"
+      ]
+    }
+  },
+  "skillConflicts": "Skill sources: Wiki values used (strengths ['axes', 'heavyArmor'], weaknesses ['blackMagic', 'whiteMagic']); turam: ['axes', 'heavyArmor'] / []; fortunesweave.co.uk: ['axes', 'heavyArmor'] / ['whiteMagic', 'flying', 'blackMagic']. Fire Emblem Wiki: Chapter 3 recruit, Commoner Lv3, Bld 3 (+5 from Heavyweight Class); riding/flying shown as unavailable rather than a weakness (co.uk lists Flier non-ideal). turam.dev lists initial class \"Armored Knight\" (conflict; wiki and roster say Commoner).",
+  "baseStatBonuses": null,
+  "skillRanksObserved": "Swords E, Spears D, Axes D (gold), Authority E, Infantry E, Heavy Armor E+ (gold) - enemy version",
+  "baseStatsAt": {
+    "level": 3,
+    "class": "Commoner"
+  }
+}
