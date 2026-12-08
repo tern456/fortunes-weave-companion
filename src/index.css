@@ -1,11 +1,11 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
 @theme {
-  --font-sans: "Alegreya Sans", "Gill Sans", "Segoe UI", system-ui, sans-serif;
+  --font-sans: 'Alegreya Sans', 'Gill Sans', 'Segoe UI', system-ui, sans-serif;
 }
 
 @theme inline {
-  --font-display: "Alegreya SC", "Iowan Old Style", Georgia, serif;
+  --font-display: 'Alegreya SC', 'Iowan Old Style', Georgia, serif;
   --color-bg: var(--bg);
   --color-cloth: var(--cloth);
   --color-cloth-2: var(--cloth-2);
@@ -45,7 +45,7 @@
   --slate-soft: #e4e4ea;
   --focus: #34478a;
 }
-:root[data-theme="dark"] {
+:root[data-theme='dark'] {
   --bg: #13152a;
   --cloth: #1c1f38;
   --cloth-2: #24284a;
@@ -65,10 +65,13 @@
   --slate-soft: #2b2e48;
   --focus: #93a6ec;
 }
-html, body, #root {
+html,
+body,
+#root {
   height: 100%;
 }
-html, body {
+html,
+body {
   background: var(--bg);
   color: var(--ink);
   margin: 0;
@@ -82,7 +85,7 @@ body {
 :root {
   color-scheme: light;
 }
-:root[data-theme="dark"] {
+:root[data-theme='dark'] {
   color-scheme: dark;
 }
 @layer base {
@@ -100,16 +103,19 @@ body {
 }
 .weave {
   background-color: var(--ink);
-  background-image: repeating-linear-gradient(90deg, transparent 0 6px, rgb(255 255 255 / 0.06) 6px 7px), repeating-linear-gradient(0deg, transparent 0 6px, rgb(0 0 0 / 0.18) 6px 7px), linear-gradient(90deg, transparent 0 calc(100% - 5px), var(--madder) calc(100% - 5px));
+  background-image:
+    repeating-linear-gradient(90deg, transparent 0 6px, rgb(255 255 255 / 0.06) 6px 7px),
+    repeating-linear-gradient(0deg, transparent 0 6px, rgb(0 0 0 / 0.18) 6px 7px),
+    linear-gradient(90deg, transparent 0 calc(100% - 5px), var(--madder) calc(100% - 5px));
 }
-:root[data-theme="dark"] .weave {
+:root[data-theme='dark'] .weave {
   background-color: #0c0e1e;
 }
 .warp {
   position: relative;
 }
 .warp::before {
-  content: "";
+  content: '';
   position: absolute;
   left: 0;
   right: 0;

@@ -110,6 +110,8 @@ function fixture(): DataFiles {
   };
 }
 
+// Fixtures are mutated freely to break them on purpose.
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
 type Mutable = Record<string, any>;
 const errorsOf = (files: DataFiles) => issuesOfLevel(validateDataFiles(files), 'error');
 
