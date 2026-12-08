@@ -6,7 +6,7 @@
   "kind": "character",
   "focus": "overall",
   "weight": 0.5,
-  "enabled": true,
+  "enabled": false,
   "difficulty": "hard",
   "phase": "part3",
   "gameVersion": "1.0.1",

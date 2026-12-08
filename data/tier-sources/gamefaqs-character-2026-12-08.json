@@ -1,0 +1,953 @@
+{
+  "id": "gamefaqs-character-2026-12-08",
+  "site": "GameFAQs (katieelizabeth)",
+  "url": "https://gamefaqs.gamespot.com/boards/559193-fire-emblem-fortunes-weave/81209063",
+  "date": "2026-12-08",
+  "kind": "character",
+  "focus": "overall",
+  "weight": 0.5,
+  "enabled": true,
+  "difficulty": "hard",
+  "phase": "part3",
+  "gameVersion": "1.0.1",
+  "notes": "Supersedes gamefaqs-character-2026-11-02 (now disabled). Same GameFAQs author (katieelizabeth, topic 'Hard/Classic Tier List Version 2', now archived); the list itself is the linked Google Sheet (docs.google.com/spreadsheets/d/1g6DmIpK-tlVHBDoKeEHGx5Q9NVqVJMLUjdjyHZgy9zA), which was edited after 2026-11-02 and shows no edit date, so this snapshot is dated by the day it was read (2026-12-08, through the built-in browser). Sheet title 'Part 3 Hard/Classic Tier List (Work In Progress)'. 16 units moved since the previous snapshot: Dadao B+->A, Troy B+->A, Guzran B->B+, Kiroc C+->B+, Alexandra B->B+, Ninae B+->B, Inyoni C+->B, Bonaventure C->C+, Dante C->C+, Nydine B->C+, Yang Jie C->C+, Io C->C+, Hong Hua C->C+, Majide D->C, Jasmine D->C, Nuzzuo C+->C. Criteria as before: Hard/Classic, heavy weight on Part III, no Pantheon Blessings, no grinding; units marked light purple (DLC lord party members) are rated on calculated DLC Wave 3 stats. Tiers as written: S, A+, A, B+, B, C+, C, D. Class column recorded as best-class votes ('Orichaldia'->orichalda, 'The Aspara'->the-apsara, 'Wisman'->wiseman). Weighted 0.5 as a single-player community list.",
+  "entries": [
+    {
+      "name": "Eshmel",
+      "ids": [
+        "eshmel"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Dietrich",
+      "ids": [
+        "dietrich"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Leda",
+      "ids": [
+        "leda"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Talimun",
+      "ids": [
+        "talimun"
+      ],
+      "letter": "S"
+    },
+    {
+      "name": "Cai",
+      "ids": [
+        "cai"
+      ],
+      "letter": "A+"
+    },
+    {
+      "name": "Bertrand",
+      "ids": [
+        "bertrand"
+      ],
+      "letter": "A+"
+    },
+    {
+      "name": "Peter",
+      "ids": [
+        "peter"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Esmeralda",
+      "ids": [
+        "esmeralda"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Theodora",
+      "ids": [
+        "theodora"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Tobias",
+      "ids": [
+        "tobias"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Sirocco",
+      "ids": [
+        "sirocco"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Orchel",
+      "ids": [
+        "orchel"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Anatolia",
+      "ids": [
+        "anatolia"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Dadao",
+      "ids": [
+        "dadao"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Catania",
+      "ids": [
+        "catania"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Troy",
+      "ids": [
+        "troy"
+      ],
+      "letter": "A"
+    },
+    {
+      "name": "Tialla",
+      "ids": [
+        "tialla"
+      ],
+      "letter": "B+"
+    },
+    {
+      "name": "Ultand",
+      "ids": [
+        "ultand"
+      ],
+      "letter": "B+"
+    },
+    {
+      "name": "Lysander",
+      "ids": [
+        "lysander"
+      ],
+      "letter": "B+"
+    },
+    {
+      "name": "Mu",
+      "ids": [
+        "mu"
+      ],
+      "letter": "B+"
+    },
+    {
+      "name": "Jester",
+      "ids": [
+        "jester"
+      ],
+      "letter": "B+"
+    },
+    {
+      "name": "Ursula",
+      "ids": [
+        "ursula"
+      ],
+      "letter": "B+"
+    },
+    {
+      "name": "Diego",
+      "ids": [
+        "diego"
+      ],
+      "letter": "B+"
+    },
+    {
+      "name": "Sha Lan",
+      "ids": [
+        "sha-lan"
+      ],
+      "letter": "B+"
+    },
+    {
+      "name": "Nezha",
+      "ids": [
+        "nezha"
+      ],
+      "letter": "B+"
+    },
+    {
+      "name": "Guzran",
+      "ids": [
+        "guzran"
+      ],
+      "letter": "B+"
+    },
+    {
+      "name": "Kiroc",
+      "ids": [
+        "kiroc"
+      ],
+      "letter": "B+"
+    },
+    {
+      "name": "Alexandra",
+      "ids": [
+        "alexandra"
+      ],
+      "letter": "B+"
+    },
+    {
+      "name": "Lilian",
+      "ids": [
+        "lilian"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Buccar",
+      "ids": [
+        "buccar"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Gaitz",
+      "ids": [
+        "gaitz"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Simon",
+      "ids": [
+        "simon"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Seteth",
+      "ids": [
+        "seteth"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Ninae",
+      "ids": [
+        "ninae"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Halvin",
+      "ids": [
+        "halvin"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Inyoni",
+      "ids": [
+        "inyoni"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Creek",
+      "ids": [
+        "creek"
+      ],
+      "letter": "B"
+    },
+    {
+      "name": "Fabio",
+      "ids": [
+        "fabio"
+      ],
+      "letter": "C+"
+    },
+    {
+      "name": "Mikaela",
+      "ids": [
+        "mikaela"
+      ],
+      "letter": "C+"
+    },
+    {
+      "name": "Bonaventure",
+      "ids": [
+        "bonaventure"
+      ],
+      "letter": "C+"
+    },
+    {
+      "name": "Olympia",
+      "ids": [
+        "olympia"
+      ],
+      "letter": "C+"
+    },
+    {
+      "name": "Goliath",
+      "ids": [
+        "goliath"
+      ],
+      "letter": "C+"
+    },
+    {
+      "name": "Dante",
+      "ids": [
+        "dante"
+      ],
+      "letter": "C+"
+    },
+    {
+      "name": "Ludia",
+      "ids": [
+        "ludia"
+      ],
+      "letter": "C+"
+    },
+    {
+      "name": "Fianna",
+      "ids": [
+        "fianna"
+      ],
+      "letter": "C+"
+    },
+    {
+      "name": "Loretta",
+      "ids": [
+        "loretta"
+      ],
+      "letter": "C+"
+    },
+    {
+      "name": "Sofia",
+      "ids": [
+        "sofia"
+      ],
+      "letter": "C+"
+    },
+    {
+      "name": "Noctula",
+      "ids": [
+        "noctula"
+      ],
+      "letter": "C+"
+    },
+    {
+      "name": "Nydine",
+      "ids": [
+        "nydine"
+      ],
+      "letter": "C+"
+    },
+    {
+      "name": "Yang Jie",
+      "ids": [
+        "yang-jie"
+      ],
+      "letter": "C+"
+    },
+    {
+      "name": "Io",
+      "ids": [
+        "io"
+      ],
+      "letter": "C+"
+    },
+    {
+      "name": "Nathan",
+      "ids": [
+        "nathan"
+      ],
+      "letter": "C+"
+    },
+    {
+      "name": "Hong Hua",
+      "ids": [
+        "hong-hua"
+      ],
+      "letter": "C+"
+    },
+    {
+      "name": "Majide",
+      "ids": [
+        "majide"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Benditz",
+      "ids": [
+        "benditz"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Jasmine",
+      "ids": [
+        "jasmine"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Nuzzuo",
+      "ids": [
+        "nuzzuo"
+      ],
+      "letter": "C"
+    },
+    {
+      "name": "Zarcone",
+      "ids": [
+        "zarcone"
+      ],
+      "letter": "D"
+    },
+    {
+      "name": "Peppe",
+      "ids": [
+        "peppe"
+      ],
+      "letter": "D"
+    },
+    {
+      "name": "Centurio",
+      "ids": [
+        "centurio"
+      ],
+      "letter": "D"
+    },
+    {
+      "name": "Aswan",
+      "ids": [
+        "aswan"
+      ],
+      "letter": "D"
+    },
+    {
+      "name": "Tahonia",
+      "ids": [
+        "tahonia"
+      ],
+      "letter": "D"
+    },
+    {
+      "name": "Klapka",
+      "ids": [
+        "klapka"
+      ],
+      "letter": "D"
+    }
+  ],
+  "bestClassVotes": [
+    {
+      "character": "eshmel",
+      "classes": [
+        "sentinel",
+        "great-knight",
+        "the-trident"
+      ],
+      "text": "Sentinel, Great Knight, or The Trident"
+    },
+    {
+      "character": "dietrich",
+      "classes": [
+        "swordmaster",
+        "the-blade"
+      ],
+      "text": "Swordmaster or The Blade"
+    },
+    {
+      "character": "leda",
+      "classes": [
+        "shadow-seeker",
+        "the-apsara"
+      ],
+      "text": "Shadow Seeker or The Aspara"
+    },
+    {
+      "character": "talimun",
+      "classes": [
+        "shadow-seeker",
+        "the-calamity"
+      ],
+      "text": "Shadow Seeker or The Calamity"
+    },
+    {
+      "character": "cai",
+      "classes": [
+        "orichalda",
+        "great-knight",
+        "the-cavalier"
+      ],
+      "text": "Orichaldia, Great Knight, The Cavalier"
+    },
+    {
+      "character": "bertrand",
+      "classes": [
+        "battlemaster",
+        "the-eternal"
+      ],
+      "text": "Battlemaster or The Eternal"
+    },
+    {
+      "character": "peter",
+      "classes": [
+        "bow-knight"
+      ],
+      "text": "Bow Knight"
+    },
+    {
+      "character": "esmeralda",
+      "classes": [
+        "bau-lord",
+        "celestial-trooper"
+      ],
+      "text": "Bau Lord or Celestial Trooper"
+    },
+    {
+      "character": "theodora",
+      "classes": [
+        "sentinel",
+        "the-trident"
+      ],
+      "text": "Sentinel or The Trident"
+    },
+    {
+      "character": "tobias",
+      "classes": [
+        "battlemaster",
+        "great-knight",
+        "bau-lord",
+        "the-eternal"
+      ],
+      "text": "Battlemaster, Great Knight, Bau Lord or The Eternal"
+    },
+    {
+      "character": "sirocco",
+      "classes": [
+        "war-monk",
+        "the-godhand",
+        "shadow-seeker",
+        "the-calamity"
+      ],
+      "text": "War Monk, The Godhand, Shadow Seeker, The Calamity"
+    },
+    {
+      "character": "orchel",
+      "classes": [
+        "wiseman",
+        "the-avatar"
+      ],
+      "text": "Wiseman or The Avatar"
+    },
+    {
+      "character": "anatolia",
+      "classes": [
+        "druid",
+        "the-avatar"
+      ],
+      "text": "Druid or The Avatar"
+    },
+    {
+      "character": "dadao",
+      "classes": [
+        "battlemaster",
+        "bow-adept"
+      ],
+      "text": "Battlemaster or Bow Adept"
+    },
+    {
+      "character": "catania",
+      "classes": [
+        "celestial-trooper"
+      ],
+      "text": "Celestial Trooper"
+    },
+    {
+      "character": "troy",
+      "classes": [
+        "war-monk",
+        "the-godhand"
+      ],
+      "text": "War Monk or The Godhand"
+    },
+    {
+      "character": "tialla",
+      "classes": [
+        "valkyrium",
+        "dancer"
+      ],
+      "text": "Valkyrium or Dancer"
+    },
+    {
+      "character": "ultand",
+      "classes": [
+        "sentinel"
+      ],
+      "text": "Sentinel"
+    },
+    {
+      "character": "lysander",
+      "classes": [
+        "bau-lord"
+      ],
+      "text": "Bau Lord"
+    },
+    {
+      "character": "mu",
+      "classes": [
+        "battlemaster",
+        "swordmaster",
+        "bau-lord",
+        "celestial-trooper"
+      ],
+      "text": "Battlemaster, Swordmaster, Bau Lord, Celestial Trooper"
+    },
+    {
+      "character": "jester",
+      "classes": [
+        "shadow-seeker",
+        "swordmaster"
+      ],
+      "text": "Shadow Seeker or Swordmaster"
+    },
+    {
+      "character": "ursula",
+      "classes": [
+        "shadow-seeker"
+      ],
+      "text": "Shadow Seeker"
+    },
+    {
+      "character": "diego",
+      "classes": [
+        "shadow-seeker",
+        "swordmaster"
+      ],
+      "text": "Shadow Seeker or Swordmaster"
+    },
+    {
+      "character": "sha-lan",
+      "classes": [
+        "wiseman"
+      ],
+      "text": "Wiseman"
+    },
+    {
+      "character": "nezha",
+      "classes": [
+        "swordmaster",
+        "battlemaster"
+      ],
+      "text": "Swordmaster or Battlemaster"
+    },
+    {
+      "character": "guzran",
+      "classes": [
+        "swordmaster",
+        "battlemaster",
+        "bau-lord"
+      ],
+      "text": "Swordmaster, Battlemaster, Bau Lord"
+    },
+    {
+      "character": "kiroc",
+      "classes": [
+        "bow-adept",
+        "bow-knight"
+      ],
+      "text": "Bow Adept or Bow Knight"
+    },
+    {
+      "character": "alexandra",
+      "classes": [
+        "celestial-trooper"
+      ],
+      "text": "Celestial Trooper"
+    },
+    {
+      "character": "lilian",
+      "classes": [
+        "bow-adept",
+        "shadow-seeker",
+        "dancer"
+      ],
+      "text": "Bow Adept, Shadow Seeker or Dancer"
+    },
+    {
+      "character": "buccar",
+      "classes": [
+        "great-knight",
+        "the-cavalier"
+      ],
+      "text": "Great Knight or The Cavalier"
+    },
+    {
+      "character": "gaitz",
+      "classes": [
+        "orichalda",
+        "bau-lord"
+      ],
+      "text": "Orichaldia or Bau Lord"
+    },
+    {
+      "character": "simon",
+      "classes": [
+        "battlemaster"
+      ],
+      "text": "Battlemaster"
+    },
+    {
+      "character": "seteth",
+      "classes": [
+        "bau-lord"
+      ],
+      "text": "Bau Lord"
+    },
+    {
+      "character": "ninae",
+      "classes": [
+        "celestial-trooper",
+        "orichalda",
+        "bau-lord"
+      ],
+      "text": "Celestial Trooper, Orichaldia, Bau Lord"
+    },
+    {
+      "character": "halvin",
+      "classes": [
+        "bow-knight"
+      ],
+      "text": "Bow Knight"
+    },
+    {
+      "character": "inyoni",
+      "classes": [
+        "bow-adept",
+        "shadow-seeker",
+        "bow-knight"
+      ],
+      "text": "Bow Adept, Shadow Seeker or Bow Knight"
+    },
+    {
+      "character": "creek",
+      "classes": [
+        "orichalda",
+        "swordmaster",
+        "shadow-seeker"
+      ],
+      "text": "Orichaldia, Swordmaster, Shadow Seeker"
+    },
+    {
+      "character": "fabio",
+      "classes": [
+        "druid"
+      ],
+      "text": "Druid"
+    },
+    {
+      "character": "mikaela",
+      "classes": [
+        "battlemaster"
+      ],
+      "text": "Battlemaster"
+    },
+    {
+      "character": "bonaventure",
+      "classes": [
+        "druid"
+      ],
+      "text": "Druid"
+    },
+    {
+      "character": "olympia",
+      "classes": [
+        "wiseman",
+        "valkyrium",
+        "the-avatar"
+      ],
+      "text": "Wiseman, Valkyrium, or The Avatar"
+    },
+    {
+      "character": "goliath",
+      "classes": [
+        "battlemaster"
+      ],
+      "text": "Battlemaster"
+    },
+    {
+      "character": "dante",
+      "classes": [
+        "druid"
+      ],
+      "text": "Druid"
+    },
+    {
+      "character": "ludia",
+      "classes": [
+        "swordmaster"
+      ],
+      "text": "Swordmaster"
+    },
+    {
+      "character": "fianna",
+      "classes": [
+        "wiseman",
+        "valkyrium"
+      ],
+      "text": "Wisman or Valkyrium"
+    },
+    {
+      "character": "loretta",
+      "classes": [
+        "celestial-trooper",
+        "swordmaster"
+      ],
+      "text": "Celestial Trooper or Swordmaster"
+    },
+    {
+      "character": "sofia",
+      "classes": [
+        "wiseman"
+      ],
+      "text": "Wiseman"
+    },
+    {
+      "character": "noctula",
+      "classes": [
+        "battlemaster"
+      ],
+      "text": "Battlemaster"
+    },
+    {
+      "character": "nydine",
+      "classes": [
+        "orichalda",
+        "high-savant",
+        "charioteer"
+      ],
+      "text": "Orichaldia, High Savant or Charioteer"
+    },
+    {
+      "character": "yang-jie",
+      "classes": [
+        "wiseman",
+        "valkyrium"
+      ],
+      "text": "Wiseman or Valkyrium"
+    },
+    {
+      "character": "io",
+      "classes": [
+        "great-knight"
+      ],
+      "text": "Great Knight"
+    },
+    {
+      "character": "nathan",
+      "classes": [
+        "orichalda",
+        "bau-lord",
+        "battlemaster",
+        "great-knight"
+      ],
+      "text": "Orichaldia, Bau Lord, Battlemaster, Great Knight"
+    },
+    {
+      "character": "hong-hua",
+      "classes": [
+        "druid",
+        "valkyrium"
+      ],
+      "text": "Druid or Valkyrium"
+    },
+    {
+      "character": "majide",
+      "classes": [
+        "battlemaster"
+      ],
+      "text": "Battlemaster"
+    },
+    {
+      "character": "benditz",
+      "classes": [
+        "charioteer"
+      ],
+      "text": "Charioteer"
+    },
+    {
+      "character": "jasmine",
+      "classes": [
+        "castle-knight"
+      ],
+      "text": "Castle Knight"
+    },
+    {
+      "character": "nuzzuo",
+      "classes": [
+        "bow-knight"
+      ],
+      "text": "Bow Knight"
+    },
+    {
+      "character": "zarcone",
+      "classes": [
+        "orichalda",
+        "bau-lord"
+      ],
+      "text": "Orichaldia or Bau Lord"
+    },
+    {
+      "character": "peppe",
+      "classes": [
+        "shadow-seeker"
+      ],
+      "text": "Shadow Seeker"
+    },
+    {
+      "character": "centurio",
+      "classes": [
+        "castle-knight"
+      ],
+      "text": "Castle Knight"
+    },
+    {
+      "character": "aswan",
+      "classes": [
+        "bow-adept",
+        "shadow-seeker"
+      ],
+      "text": "Bow Adept or Shadow Seeker"
+    },
+    {
+      "character": "tahonia",
+      "classes": [
+        "battlemaster"
+      ],
+      "text": "Battlemaster"
+    },
+    {
+      "character": "klapka",
+      "classes": [
+        "sentinel"
+      ],
+      "text": "Sentinel"
+    }
+  ]
+}
