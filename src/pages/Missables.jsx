@@ -1,24 +1,24 @@
 import { useMemo, useState } from 'react';
 
-import { De, P, ve as Comp_ve } from '../components/ui';
-import { Tt } from '../hooks/useRouteState';
-import { Na } from '../hooks/useViewRoute';
-import { Dc, Rw, Wc } from '../lib/calendar';
-import { H } from '../lib/format';
-import { Mf, Z } from '../lib/labels';
-import { Ft } from '../lib/routeState';
-import { le as Comp_le } from '../lib/router';
+import { SegmentedControl, Section, PageHeader as Comp_ve } from '../components/ui';
+import { useRouteState } from '../hooks/useRouteState';
+import { useViewRoute } from '../hooks/useViewRoute';
+import { getPreDeadlineChecklist, getRouteMissables, isNearEndOfPartOne } from '../lib/calendar';
+import { classNames } from '../lib/format';
+import { MISSABLE_KIND_LABELS, ROUTE_NAMES } from '../lib/labels';
+import { toggleInList } from '../lib/routeState';
+import { Link as Comp_le } from '../lib/router';
 import { Lf } from './Calendar';
 import { Pa } from './Roster';
-import { I } from '../state/AppProvider';
+import { useApp } from '../state/AppProvider';
 export function Xk() {
-  let { data: e, profile: t } = I(),
-    a = Na(),
-    { state: s, update: i } = Tt(a),
+  let { data: e, profile: t } = useApp(),
+    a = useViewRoute(),
+    { state: s, update: i } = useRouteState(a),
     [r, n] = (0, useState)('all'),
     [l, c] = (0, useState)(false),
     u = new Set(s.missablesDone),
-    d = (0, useMemo)(() => Rw(e, a), [e, a]),
+    d = (0, useMemo)(() => getRouteMissables(e, a), [e, a]),
     o = d.filter((p) => (r === 'all' || p.kind === r) && !(l && u.has(p.id))),
     m = new Map();
   for (let p of o) {
@@ -31,23 +31,23 @@ export function Xk() {
     m.set(v, [...(m.get(v) ?? []), p]);
   }
   let f = [...new Set(d.map((p) => p.kind))],
-    g = Dc(e, a),
+    g = getPreDeadlineChecklist(e, a),
     y = new Set(s.checklistDone),
-    b = Wc(t.progress[a]),
+    b = isNearEndOfPartOne(t.progress[a]),
     h = (p, v) =>
       i((w) => ({
         ...w,
-        missablesDone: Ft(w.missablesDone, p, v),
+        missablesDone: toggleInList(w.missablesDone, p, v),
       }));
   return (
     <>
       <Comp_ve
         title="Missables and checklist"
-        sub={`What you can lose on ${Z[a]}'s Path if a date passes or a choice goes the other way. ${d.filter((p) => u.has(p.id)).length} of ${d.length} handled.`}
+        sub={`What you can lose on ${ROUTE_NAMES[a]}'s Path if a date passes or a choice goes the other way. ${d.filter((p) => u.has(p.id)).length} of ${d.length} handled.`}
       >
         <Pa route={a} />
       </Comp_ve>
-      <P
+      <Section
         title="Before you leave Part I"
         aside={
           b
@@ -56,7 +56,7 @@ export function Xk() {
         }
       >
         <ul
-          className={H(
+          className={classNames(
             'space-y-2 rounded-lg border p-3',
             b ? 'border-madder bg-madder-soft/30' : 'border-thread bg-cloth',
           )}
@@ -70,12 +70,12 @@ export function Xk() {
                 onChange={(v) =>
                   i((w) => ({
                     ...w,
-                    checklistDone: Ft(w.checklistDone, p.id, v.target.checked),
+                    checklistDone: toggleInList(w.checklistDone, p.id, v.target.checked),
                   }))
                 }
                 className="mt-1 accent-madder"
               />
-              <span className={H('min-w-0', y.has(p.id) && 'text-ink-faint line-through')}>
+              <span className={classNames('min-w-0', y.has(p.id) && 'text-ink-faint line-through')}>
                 <span className="text-ink">{p.text}</span>
                 <span className="block text-ink-soft">
                   {p.why}{' '}
@@ -89,9 +89,9 @@ export function Xk() {
             </li>
           ))}
         </ul>
-      </P>
+      </Section>
       <div className="mt-8 mb-4 flex flex-wrap items-center gap-4 text-sm">
-        <De
+        <SegmentedControl
           label="Kind"
           value={r}
           onChange={n}
@@ -102,7 +102,7 @@ export function Xk() {
             },
             ...f.map((p) => ({
               value: p,
-              label: Mf[p],
+              label: MISSABLE_KIND_LABELS[p],
             })),
           ]}
         />
@@ -120,9 +120,9 @@ export function Xk() {
         </Comp_le>
       </div>
       {[...m.entries()].map(([p, v]) => (
-        <P title={p} key={p}>
+        <Section title={p} key={p}>
           <Lf items={v} done={u} onToggle={h} />
-        </P>
+        </Section>
       ))}
       {o.length === 0 && <p className="text-ink-soft">Nothing to show with these filters.</p>}
     </>

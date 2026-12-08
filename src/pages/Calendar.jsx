@@ -1,32 +1,35 @@
 import { useMemo } from 'react';
 
-import { Ae, Ce, K, P, ve as Comp_ve } from '../components/ui';
-import { Tt } from '../hooks/useRouteState';
-import { Na } from '../hooks/useViewRoute';
-import { Oa, Rc } from '../lib/calendar';
-import { H } from '../lib/format';
-import { Mf, Z } from '../lib/labels';
-import { Ft } from '../lib/routeState';
+import { RecordLink, TextInput, Badge, Section, PageHeader as Comp_ve } from '../components/ui';
+import { useRouteState } from '../hooks/useRouteState';
+import { useViewRoute } from '../hooks/useViewRoute';
+import { parseGameDate, getChapterDeadlines } from '../lib/calendar';
+import { classNames } from '../lib/format';
+import { MISSABLE_KIND_LABELS, ROUTE_NAMES } from '../lib/labels';
+import { toggleInList } from '../lib/routeState';
 import { Pa } from './Roster';
-import { I } from '../state/AppProvider';
+import { useApp } from '../state/AppProvider';
 export function Pk() {
-  let { data: e, profile: t } = I(),
-    a = Na(),
-    { state: s, update: i } = Tt(a),
+  let { data: e, profile: t } = useApp(),
+    a = useViewRoute(),
+    { state: s, update: i } = useRouteState(a),
     r = t.progress[a],
-    n = s.date && Oa(s.date) != null ? s.date : null,
-    l = (0, useMemo)(() => Rc(e, a, n, n ? null : r?.part === 1 ? r.chapter : null), [e, a, n, r]),
+    n = s.date && parseGameDate(s.date) != null ? s.date : null,
+    l = (0, useMemo)(
+      () => getChapterDeadlines(e, a, n, n ? null : r?.part === 1 ? r.chapter : null),
+      [e, a, n, r],
+    ),
     c = e.routes.find((m) => m.id === a)?.chapters ?? [],
     u = new Set(s.missablesDone),
-    d = Oa(n),
+    d = parseGameDate(n),
     o = e.characters.filter(
-      (m) => m.birthday && Oa(m.birthday) != null && (m.recruitment?.[a] || m.id === a),
+      (m) => m.birthday && parseGameDate(m.birthday) != null && (m.recruitment?.[a] || m.id === a),
     );
   return (
     <>
       <Comp_ve
         title="Calendar"
-        sub={`Free time and battle dates on ${Z[a]}'s Path. Each day has four six-hour turns spent on travel and rest; gifts, meals, training and temple visits are once a week and reset on Sunday.`}
+        sub={`Free time and battle dates on ${ROUTE_NAMES[a]}'s Path. Each day has four six-hour turns spent on travel and rest; gifts, meals, training and temple visits are once a week and reset on Sunday.`}
       >
         <Pa route={a} />
       </Comp_ve>
@@ -34,7 +37,7 @@ export function Pk() {
         <label htmlFor="today" className="text-ink-soft">
           Today in game (M/D)
         </label>
-        <Ce
+        <TextInput
           id="today"
           placeholder="3/14"
           value={s.date ?? ''}
@@ -58,18 +61,18 @@ export function Pk() {
         {l.map((m) => {
           let f = m.deadline,
             g = c.find((p) => p.part === 1 && p.n === f.chapter)?.name,
-            y = Oa(f.freeFrom),
-            b = Oa(f.date),
+            y = parseGameDate(f.freeFrom),
+            b = parseGameDate(f.date),
             h =
               y != null && b != null
                 ? o.filter((p) => {
-                    let v = Oa(p.birthday);
+                    let v = parseGameDate(p.birthday);
                     return v >= y && v <= b;
                   })
                 : [];
           return (
             <li
-              className={H(
+              className={classNames(
                 'rounded-lg border px-4 py-3',
                 m.status === 'current'
                   ? 'border-madder bg-madder-soft/40'
@@ -95,11 +98,13 @@ export function Pk() {
                     <span className="text-ink-faint">No free time</span>
                   )}
                   {m.status === 'current' && m.daysLeft != null && (
-                    <K tone={m.daysLeft <= 3 ? 'madder' : 'weld'}>
+                    <Badge tone={m.daysLeft <= 3 ? 'madder' : 'weld'}>
                       {m.daysLeft === 0 ? 'Battle day' : `${m.daysLeft} days left`}
-                    </K>
+                    </Badge>
                   )}
-                  {m.status === 'current' && m.daysLeft == null && <K tone="weld">You're here</K>}
+                  {m.status === 'current' && m.daysLeft == null && (
+                    <Badge tone="weld">You're here</Badge>
+                  )}
                   {d != null && y != null && d < y && m.status === 'upcoming' && (
                     <span className="text-ink-faint">
                       {'in '}
@@ -116,9 +121,9 @@ export function Pk() {
                   {h.map((p, v) => (
                     <span key={p.id}>
                       {v > 0 && ', '}
-                      <Ae type="character" id={p.id}>
+                      <RecordLink type="character" id={p.id}>
                         {p.name}
-                      </Ae>{' '}
+                      </RecordLink>{' '}
                       <span className="text-ink-faint">{p.birthday}</span>
                     </span>
                   ))}
@@ -131,7 +136,7 @@ export function Pk() {
                   onToggle={(p, v) =>
                     i((w) => ({
                       ...w,
-                      missablesDone: Ft(w.missablesDone, p, v),
+                      missablesDone: toggleInList(w.missablesDone, p, v),
                     }))
                   }
                 />
@@ -140,7 +145,7 @@ export function Pk() {
           );
         })}
       </ol>
-      <P title="Weekly activities">
+      <Section title="Weekly activities">
         <ul className="grid grid-cols-1 gap-2 text-sm md:grid-cols-2">
           {e.rules.calendar.activities.map((m) => (
             <li className="rounded-md border border-thread bg-cloth px-3 py-2" key={m.name}>
@@ -149,7 +154,7 @@ export function Pk() {
             </li>
           ))}
         </ul>
-      </P>
+      </Section>
     </>
   );
 }
@@ -165,10 +170,10 @@ export function Lf({ items: e, done: t, onToggle: a }) {
             onChange={(i) => a(s.id, i.target.checked)}
             className="mt-1 accent-madder"
           />
-          <span className={H('min-w-0', t.has(s.id) && 'text-ink-faint line-through')}>
-            <K tone={s.kind === 'recruit' ? 'madder' : s.kind === 'choice' ? 'woad' : 'weld'}>
-              {Mf[s.kind]}
-            </K>{' '}
+          <span className={classNames('min-w-0', t.has(s.id) && 'text-ink-faint line-through')}>
+            <Badge tone={s.kind === 'recruit' ? 'madder' : s.kind === 'choice' ? 'woad' : 'weld'}>
+              {MISSABLE_KIND_LABELS[s.kind]}
+            </Badge>{' '}
             <span className="text-ink">{s.name}</span>
             <span className="block text-ink-soft">{s.howToAvoid}</span>
             {s.consequence && (

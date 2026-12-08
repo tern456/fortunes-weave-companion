@@ -1,17 +1,22 @@
 import { useMemo } from 'react';
 
-import { Ae, Gt, P, ze as Comp_ze } from '../components/ui';
-import { Dc, Oa, Rc, Wc } from '../lib/calendar';
-import { Cs, Ga } from '../lib/classFit';
-import { Yc } from '../lib/coverage';
-import { $e, H } from '../lib/format';
-import { Z } from '../lib/labels';
-import { Jc, pn } from '../lib/recruitment';
-import { $c, As } from '../lib/routeState';
-import { le as Comp_le } from '../lib/router';
-import { _l } from '../lib/tiers';
-import { Ea } from '../lib/userState';
-import { I } from '../state/AppProvider';
+import { RecordLink, TierBadge, Section, Portrait as Comp_ze } from '../components/ui';
+import {
+  getPreDeadlineChecklist,
+  parseGameDate,
+  getChapterDeadlines,
+  isNearEndOfPartOne,
+} from '../lib/calendar';
+import { isCharacterOnRoute, isClassAvailableOnRoute } from '../lib/classFit';
+import { computeCoverage } from '../lib/coverage';
+import { capitalize, classNames } from '../lib/format';
+import { ROUTE_NAMES } from '../lib/labels';
+import { getRenownMilestones, getRouteRecruits } from '../lib/recruitment';
+import { switchRoute, getRouteState } from '../lib/routeState';
+import { Link as Comp_le } from '../lib/router';
+import { TIER_LETTERS } from '../lib/tiers';
+import { ROUTE_IDS } from '../lib/userState';
+import { useApp } from '../state/AppProvider';
 function Comp_dk() {
   let {
       data: e,
@@ -21,7 +26,7 @@ function Comp_dk() {
       classConsensus: i,
       characterConsensus: r,
       hidden: n,
-    } = I(),
+    } = useApp(),
     l = a.route,
     c = a.progress[l],
     u = t.routes.find((_) => _.id === l),
@@ -34,7 +39,7 @@ function Comp_dk() {
     o = (0, useMemo)(
       () =>
         e.characters
-          .filter((_) => !_.isGuest && Cs(_, l) && r.get(_.id)?.final != null)
+          .filter((_) => !_.isGuest && isCharacterOnRoute(_, l) && r.get(_.id)?.final != null)
           .sort((_, E) => r.get(E.id).final - r.get(_.id).final)
           .slice(0, 8),
       [e.characters, l, r],
@@ -42,7 +47,9 @@ function Comp_dk() {
     m = (0, useMemo)(
       () =>
         e.classes
-          .filter((_) => !_.enemyOnly && Ga(_, l) && i.get(_.id)?.final != null)
+          .filter(
+            (_) => !_.enemyOnly && isClassAvailableOnRoute(_, l) && i.get(_.id)?.final != null,
+          )
           .sort((_, E) => i.get(E.id).final - i.get(_.id).final)
           .slice(0, 8),
       [e.classes, l, i],
@@ -63,33 +70,35 @@ function Comp_dk() {
           : null;
       })
       .filter((_) => !!_),
-    g = As(a, l),
+    g = getRouteState(a, l),
     y = (0, useMemo)(
       () =>
         g.renown == null
           ? null
-          : (Jc(e, l, g.renown, 12).find(
+          : (getRenownMilestones(e, l, g.renown, 12).find(
               (_) => _.exams.length || _.recruits.length || _.classes.length,
             ) ?? null),
       [e, l, g.renown],
     ),
     b = (0, useMemo)(
       () =>
-        pn(e, l, g.renown, g.recruited).filter((_) => !_.recruited && !_.auto && _.renownOk).length,
+        getRouteRecruits(e, l, g.renown, g.recruited).filter(
+          (_) => !_.recruited && !_.auto && _.renownOk,
+        ).length,
       [e, l, g.renown, g.recruited],
     ),
-    h = g.date && Oa(g.date) != null ? g.date : null,
+    h = g.date && parseGameDate(g.date) != null ? g.date : null,
     p = (0, useMemo)(
       () =>
-        Rc(e, l, h, h ? null : c?.part === 1 ? c.chapter : null).find(
+        getChapterDeadlines(e, l, h, h ? null : c?.part === 1 ? c.chapter : null).find(
           (_) => _.status !== 'past' && _.deadline.date,
         ) ?? null,
       [e, l, h, c],
     ),
-    v = Wc(c),
-    w = Dc(e, l),
+    v = isNearEndOfPartOne(c),
+    w = getPreDeadlineChecklist(e, l),
     A = w.filter((_) => !g.checklistDone.includes(_.id)).length,
-    C = Yc(t),
+    C = computeCoverage(t),
     B = C.find((_) => _.label === 'Character growth rates'),
     L = C.find((_) => _.label === 'Verified in your game'),
     S =
@@ -99,13 +108,15 @@ function Comp_dk() {
       <T2 />
       <header className="mb-10 border-b border-thread pb-8">
         <p className="text-ink-soft">{a.name}</p>
-        <h1 className="mt-1 font-display text-6xl leading-[0.95] text-ink">{Z[l]}'s Path</h1>
+        <h1 className="mt-1 font-display text-6xl leading-[0.95] text-ink">
+          {ROUTE_NAMES[l]}'s Path
+        </h1>
         <p className="mt-3 text-lg text-ink-soft">
           {c
             ? `${c.part === 1 ? 'Part I' : c.part === 2 ? 'Part II: War' : 'Part III: Salvation'}, chapter ${c.chapter}${d ? `: ${d}` : ''}`
             : 'Not started'}
           {'. '}
-          {$e(a.difficulty)}
+          {capitalize(a.difficulty)}
           {', '}
           {a.mode === 'classic' ? 'Classic' : 'Casual'}.{' '}
           <Comp_le to="/profile" className="text-woad underline">
@@ -133,8 +144,8 @@ function Comp_dk() {
         </Comp_le>
       )}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-10 [&>section]:mt-0">
-        <P
-          title={`Strongest units on ${Z[l]}'s route`}
+        <Section
+          title={`Strongest units on ${ROUTE_NAMES[l]}'s route`}
           aside={
             <Comp_le to={`/tiers/characters?route=${l}`} className="underline">
               Full list
@@ -144,11 +155,11 @@ function Comp_dk() {
           <ol className="space-y-1.5">
             {o.map((_) => (
               <li className="flex items-center gap-3" key={_.id}>
-                <Gt size="sm" tier={r.get(_.id).finalTier} />
+                <TierBadge size="sm" tier={r.get(_.id).finalTier} />
                 <Comp_ze name={_.name} url={_.portrait?.url} size={30} />
-                <Ae type="character" id={_.id}>
+                <RecordLink type="character" id={_.id}>
                   {_.name}
-                </Ae>
+                </RecordLink>
                 <span className="ml-auto text-sm text-ink-faint">
                   {_.recruitment?.[l]?.auto
                     ? 'Joins automatically'
@@ -159,8 +170,8 @@ function Comp_dk() {
               </li>
             ))}
           </ol>
-        </P>
-        <P
+        </Section>
+        <Section
           title="Strongest classes you can reach"
           aside={
             <Comp_le to={`/tiers/classes?route=${l}`} className="underline">
@@ -171,11 +182,11 @@ function Comp_dk() {
           <ol className="space-y-1.5">
             {m.map((_) => (
               <li className="flex items-center gap-3" key={_.id}>
-                <Gt size="sm" tier={i.get(_.id).finalTier} />
-                <Ae type="class" id={_.id}>
+                <TierBadge size="sm" tier={i.get(_.id).finalTier} />
+                <RecordLink type="class" id={_.id}>
                   {_.name}
-                </Ae>
-                <span className="text-sm text-ink-soft">{$e(_.tier)}</span>
+                </RecordLink>
+                <span className="text-sm text-ink-soft">{capitalize(_.tier)}</span>
                 {_.unlock.routes.length > 0 && (
                   <span className="ml-auto text-sm text-madder">Route-locked</span>
                 )}
@@ -188,10 +199,10 @@ function Comp_dk() {
               {S.map((_) => _.name).join(', ')}.
             </p>
           )}
-        </P>
+        </Section>
       </div>
       <div className="mt-10 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-5 gap-10 [&>section]:mt-0">
-        <P
+        <Section
           title="Next deadline"
           aside={
             <Comp_le to={`/calendar?route=${l}`} className="underline">
@@ -216,8 +227,8 @@ function Comp_dk() {
           ) : (
             <p className="text-sm text-ink-soft">No dated free time ahead on this route.</p>
           )}
-        </P>
-        <P
+        </Section>
+        <Section
           title="Renown"
           aside={
             <Comp_le to={`/roster?route=${l}`} className="underline">
@@ -260,23 +271,23 @@ function Comp_dk() {
               </Comp_le>
             )}
           </p>
-        </P>
-        <P title="Favorites">
+        </Section>
+        <Section title="Favorites">
           {f.length ? (
             <ul className="space-y-1">
               {f.map((_) => (
                 <li key={_.type + _.id}>
-                  <Ae type={_.type} id={_.id}>
+                  <RecordLink type={_.type} id={_.id}>
                     {_.name}
-                  </Ae>
+                  </RecordLink>
                 </li>
               ))}
             </ul>
           ) : (
             <p className="text-sm text-ink-soft">Star any character or class to keep it here.</p>
           )}
-        </P>
-        <P title="Data">
+        </Section>
+        <Section title="Data">
           <p className="text-sm text-ink-soft">
             {'Growth rates for '}
             {B.known}
@@ -292,14 +303,14 @@ function Comp_dk() {
               See what's missing
             </Comp_le>
           </p>
-        </P>
-        <P title="Tier list mix">
+        </Section>
+        <Section title="Tier list mix">
           <div className="flex gap-1.5">
-            {_l.map((_) => {
+            {TIER_LETTERS.map((_) => {
               let E = [...i.values()].filter((M) => M.finalTier === _).length;
               return (
                 <span className="flex flex-col items-center gap-1 text-sm text-ink-soft" key={_}>
-                  <Gt tier={_} size="sm" />
+                  <TierBadge tier={_} size="sm" />
                   {E}
                 </span>
               );
@@ -307,22 +318,22 @@ function Comp_dk() {
           </div>
           <p className="mt-2 text-sm text-ink-soft">
             {'Ranked classes, '}
-            {s.settings.tierDifficulty === 'hard' ? 'Hard' : $e(s.settings.tierDifficulty)}
+            {s.settings.tierDifficulty === 'hard' ? 'Hard' : capitalize(s.settings.tierDifficulty)}
             {', '}
             {s.settings.tierPhase === 'part3' ? 'Part III' : 'Parts I\u2013II'}.
           </p>
-        </P>
+        </Section>
       </div>
     </>
   );
 }
 export { Comp_dk as dk };
 function T2() {
-  let { full: e, profile: t, updateProfile: a } = I(),
+  let { full: e, profile: t, updateProfile: a } = useApp(),
     s = !t.routeChosen;
   return (
     <section
-      className={H('mb-8', s && 'rounded-lg border border-madder bg-madder-soft/30 p-4')}
+      className={classNames('mb-8', s && 'rounded-lg border border-madder bg-madder-soft/30 p-4')}
       aria-label="Route you're playing"
     >
       {s && (
@@ -335,7 +346,7 @@ function T2() {
         </p>
       )}
       <div className="grid grid-cols-2 gap-2 lg:grid-cols-4">
-        {Ea.map((i) => {
+        {ROUTE_IDS.map((i) => {
           let r = e.characters.find((u) => u.id === i),
             n = t.progress[i],
             l = t.route === i && !s,
@@ -344,8 +355,8 @@ function T2() {
             <button
               type="button"
               aria-pressed={l}
-              onClick={() => a((u) => $c(u, i))}
-              className={H(
+              onClick={() => a((u) => switchRoute(u, i))}
+              className={classNames(
                 'flex items-center gap-3 rounded-lg border px-3 py-2.5 text-left',
                 l
                   ? 'border-madder bg-cloth shadow-[inset_3px_0_0_var(--madder)]'
@@ -353,15 +364,15 @@ function T2() {
               )}
               key={i}
             >
-              <Comp_ze name={r?.name ?? Z[i]} url={r?.portrait?.url} size={40} />
+              <Comp_ze name={r?.name ?? ROUTE_NAMES[i]} url={r?.portrait?.url} size={40} />
               <span className="min-w-0">
                 <span
-                  className={H(
+                  className={classNames(
                     'block font-display text-lg leading-tight',
                     l ? 'text-ink' : 'text-ink-soft',
                   )}
                 >
-                  {Z[i]}'s Path
+                  {ROUTE_NAMES[i]}'s Path
                 </span>
                 <span className="block text-xs text-ink-faint">
                   {c

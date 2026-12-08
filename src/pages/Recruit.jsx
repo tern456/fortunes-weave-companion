@@ -1,26 +1,35 @@
 import { useMemo } from 'react';
 
-import { Ae, K, P, ve as Comp_ve, ze as Comp_ze } from '../components/ui';
-import { Tt } from '../hooks/useRouteState';
-import { Na } from '../hooks/useViewRoute';
-import { Z } from '../lib/labels';
-import { pn } from '../lib/recruitment';
-import { Ft } from '../lib/routeState';
-import { le as Comp_le } from '../lib/router';
+import {
+  RecordLink,
+  Badge,
+  Section,
+  PageHeader as Comp_ve,
+  Portrait as Comp_ze,
+} from '../components/ui';
+import { useRouteState } from '../hooks/useRouteState';
+import { useViewRoute } from '../hooks/useViewRoute';
+import { ROUTE_NAMES } from '../lib/labels';
+import { getRouteRecruits } from '../lib/recruitment';
+import { toggleInList } from '../lib/routeState';
+import { Link as Comp_le } from '../lib/router';
 import { Pa } from './Roster';
-import { I } from '../state/AppProvider';
+import { useApp } from '../state/AppProvider';
 function Comp_ny() {
-  let { data: e } = I(),
-    t = Na(),
-    { state: a, update: s } = Tt(t),
-    i = (0, useMemo)(() => pn(e, t, a.renown, a.recruited), [e, t, a.renown, a.recruited]),
+  let { data: e } = useApp(),
+    t = useViewRoute(),
+    { state: a, update: s } = useRouteState(t),
+    i = (0, useMemo)(
+      () => getRouteRecruits(e, t, a.renown, a.recruited),
+      [e, t, a.renown, a.recruited],
+    ),
     r = e.characters.filter((u) => !u.isGuest && u.laterRecruitment),
     n = i.filter((u) => u.recruited || u.auto).length,
     l = i.filter((u) => !u.recruited && !u.auto && u.renownOk === true),
     c = (u, d) =>
       s((o) => ({
         ...o,
-        recruited: Ft(o.recruited, u, d),
+        recruited: toggleInList(o.recruited, u, d),
       }));
   return (
     <>
@@ -29,7 +38,7 @@ function Comp_ny() {
         sub={
           <>
             {'Everyone you can recruit on '}
-            {Z[t]}'s Path in Part I. Your Renown is{' '}
+            {ROUTE_NAMES[t]}'s Path in Part I. Your Renown is{' '}
             <Comp_le to={`/roster?route=${t}`} className="text-woad underline">
               {a.renown ?? 'not set'}
             </Comp_le>
@@ -50,7 +59,7 @@ function Comp_ny() {
           {l.map((u) => e.characters.find((d) => d.id === u.characterId)?.name).join(', ')}.
         </p>
       )}
-      <P title="Part I recruits">
+      <Section title="Part I recruits">
         <ul className="divide-y divide-thread rounded-md border border-thread bg-cloth">
           {i.map((u) => {
             let d = e.characters.find((m) => m.id === u.characterId),
@@ -66,9 +75,9 @@ function Comp_ny() {
                   className="h-4 w-4 accent-madder"
                 />
                 <Comp_ze name={d.name} url={d.portrait?.url} size={32} />
-                <Ae type="character" id={d.id} className="min-w-28 font-medium">
+                <RecordLink type="character" id={d.id} className="min-w-28 font-medium">
                   {d.name}
-                </Ae>
+                </RecordLink>
                 <span className="flex-1 text-sm text-ink-soft">
                   {u.auto
                     ? 'Joins automatically'
@@ -80,9 +89,9 @@ function Comp_ny() {
                         .filter(Boolean)
                         .join(', ') || 'Requirements not published'}
                 </span>
-                {u.missable && <K tone="madder">Missable</K>}
-                {!o && u.renownOk === true && <K tone="moss">Ready</K>}
-                {!o && u.renownOk === false && <K>Needs more Renown</K>}
+                {u.missable && <Badge tone="madder">Missable</Badge>}
+                {!o && u.renownOk === true && <Badge tone="moss">Ready</Badge>}
+                {!o && u.renownOk === false && <Badge>Needs more Renown</Badge>}
                 {o && !u.auto && (
                   <Comp_le
                     to={`/roster/${d.id}?route=${t}`}
@@ -95,21 +104,21 @@ function Comp_ny() {
             );
           })}
         </ul>
-      </P>
+      </Section>
       {r.length > 0 && (
-        <P title="Joining in Part II and III" aside="Not tied to a Part I route">
+        <Section title="Joining in Part II and III" aside="Not tied to a Part I route">
           <ul className="space-y-1.5 text-sm">
             {r.map((u) => (
               <li className="flex flex-wrap items-baseline gap-2" key={u.id}>
-                <Ae type="character" id={u.id} className="font-medium">
+                <RecordLink type="character" id={u.id} className="font-medium">
                   {u.name}
-                </Ae>
-                <K>{u.laterRecruitment.part === 2 ? 'Part II' : 'Part III'}</K>
+                </RecordLink>
+                <Badge>{u.laterRecruitment.part === 2 ? 'Part II' : 'Part III'}</Badge>
                 <span className="text-ink-soft">{u.laterRecruitment.text}</span>
               </li>
             ))}
           </ul>
-        </P>
+        </Section>
       )}
     </>
   );

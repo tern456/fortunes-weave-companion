@@ -1,28 +1,42 @@
 import { useMemo, useState } from 'react';
 
-import { Ae, Ce, K, P, ve as Comp_ve, ze as Comp_ze } from '../components/ui';
-import { H } from '../lib/format';
-import { Z } from '../lib/labels';
-import { As } from '../lib/routeState';
-import { Ve, ct } from '../lib/router';
-import { Nw, ar, er, jc, jw, tr } from '../lib/supports';
-import { I } from '../state/AppProvider';
+import {
+  RecordLink,
+  TextInput,
+  Badge,
+  Section,
+  PageHeader as Comp_ve,
+  Portrait as Comp_ze,
+} from '../components/ui';
+import { classNames } from '../lib/format';
+import { ROUTE_NAMES } from '../lib/labels';
+import { getRouteState } from '../lib/routeState';
+import { updateQuery, useRoute } from '../lib/router';
+import {
+  supportProgress,
+  getGiftPreferences,
+  supportLevelIndex,
+  SUPPORT_LEVELS,
+  bestGiftsForGroup,
+  getSupportPartners,
+} from '../lib/supports';
+import { useApp } from '../state/AppProvider';
 function Comp_sy() {
-  let { data: e, profile: t, updateProfile: a } = I(),
-    { query: s } = ct(),
+  let { data: e, profile: t, updateProfile: a } = useApp(),
+    { query: s } = useRoute(),
     i = s.get('c') && e.characters.some((h) => h.id === s.get('c')) ? s.get('c') : t.route,
     r = e.characters.find((h) => h.id === i),
-    n = (0, useMemo)(() => tr(e, i), [e, i]),
+    n = (0, useMemo)(() => getSupportPartners(e, i), [e, i]),
     l = t.supports,
-    c = Nw(
+    c = supportProgress(
       n.map((h) => h.pair),
       l,
     ),
-    u = (0, useMemo)(() => ar(e, i), [e, i]),
+    u = (0, useMemo)(() => getGiftPreferences(e, i), [e, i]),
     d = e.rules.giftPrefs.filter((h) => h.character === i),
-    o = As(t, t.route),
+    o = getRouteState(t, t.route),
     m = [...new Set([t.route, ...o.recruited, ...Object.keys(o.roster)])],
-    f = (0, useMemo)(() => jw(e, m, 8), [e, m.join()]),
+    f = (0, useMemo)(() => bestGiftsForGroup(e, m, 8), [e, m.join()]),
     g = (h) => e.characters.find((p) => p.id === h)?.name ?? h,
     y = (h, p) =>
       a((v) => {
@@ -50,7 +64,7 @@ function Comp_sy() {
           aria-label="Character"
           value={i}
           onChange={(h) =>
-            Ve({
+            updateQuery({
               c: h.target.value,
             })
           }
@@ -67,9 +81,9 @@ function Comp_sy() {
         <div className="mb-6 flex flex-wrap items-center gap-4">
           <Comp_ze name={r.name} url={r.portrait?.url} size={56} />
           <div>
-            <Ae type="character" id={r.id} className="font-display text-3xl">
+            <RecordLink type="character" id={r.id} className="font-display text-3xl">
               {r.name}
-            </Ae>
+            </RecordLink>
             <p className="text-sm text-ink-soft">
               {n.length}
               {' support partners'}
@@ -81,7 +95,7 @@ function Comp_sy() {
         </div>
       )}
       <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_380px]">
-        <P title="Support partners" aside="Highest conversation you've seen">
+        <Section title="Support partners" aside="Highest conversation you've seen">
           {n.length === 0 ? (
             <p className="text-sm text-ink-soft">
               {'No support data for '}
@@ -92,7 +106,7 @@ function Comp_sy() {
             <ul className="divide-y divide-thread rounded-md border border-thread bg-cloth">
               {n.map((h) => {
                 let p = e.characters.find((A) => A.id === h.partner),
-                  v = er(h.max),
+                  v = supportLevelIndex(h.max),
                   w = l[h.pair.id] ?? '';
                 return (
                   <li className="flex flex-wrap items-center gap-3 px-3 py-2" key={h.pair.id}>
@@ -100,7 +114,7 @@ function Comp_sy() {
                     <button
                       type="button"
                       onClick={() =>
-                        Ve({
+                        updateQuery({
                           c: h.partner,
                         })
                       }
@@ -109,11 +123,11 @@ function Comp_sy() {
                       {p?.name ?? h.partner}
                     </button>
                     <span className="flex gap-1" aria-label={`Up to ${h.max ?? 'unknown'}`}>
-                      {jc.slice(0, Math.max(0, v) + 1).map((A, C) => (
+                      {SUPPORT_LEVELS.slice(0, Math.max(0, v) + 1).map((A, C) => (
                         <span
-                          className={H(
+                          className={classNames(
                             'inline-grid h-6 w-6 place-items-center rounded font-display text-sm',
-                            C <= er(w)
+                            C <= supportLevelIndex(w)
                               ? 'bg-madder text-cloth'
                               : 'border border-thread text-ink-faint',
                           )}
@@ -124,12 +138,12 @@ function Comp_sy() {
                       ))}
                     </span>
                     {h.pair.pairedEnding && (
-                      <K
+                      <Badge
                         tone="weld"
                         title="Reach support level 5 with Eshmel and pick them at the end of Part III"
                       >
                         Paired ending
-                      </K>
+                      </Badge>
                     )}
                     <select
                       aria-label={`Seen with ${p?.name}`}
@@ -138,7 +152,7 @@ function Comp_sy() {
                       className="ml-auto rounded-md border border-thread bg-bg px-2 py-0.5 text-sm text-ink"
                     >
                       <option value="">None yet</option>
-                      {jc.slice(0, Math.max(0, v) + 1).map((A) => (
+                      {SUPPORT_LEVELS.slice(0, Math.max(0, v) + 1).map((A) => (
                         <option value={A} key={A}>
                           {A}
                         </option>
@@ -149,23 +163,23 @@ function Comp_sy() {
               })}
             </ul>
           )}
-        </P>
+        </Section>
         <aside className="min-w-0">
-          <P title="Gifts they like">
+          <Section title="Gifts they like">
             {u.liked.length + u.unsure.length === 0 ? (
               <p className="text-sm text-ink-soft">No gift data yet.</p>
             ) : (
               <ul className="flex flex-wrap gap-1.5 text-sm">
                 {u.liked.map((h) => (
                   <li key={h.id}>
-                    <K tone="moss" title={h.obtain ?? undefined}>
+                    <Badge tone="moss" title={h.obtain ?? undefined}>
                       {h.name}
-                    </K>
+                    </Badge>
                   </li>
                 ))}
                 {u.unsure.map((h) => (
                   <li key={h.id}>
-                    <K title="The source marks this one with a question mark">{h.name}?</K>
+                    <Badge title="The source marks this one with a question mark">{h.name}?</Badge>
                   </li>
                 ))}
               </ul>
@@ -197,8 +211,8 @@ function Comp_sy() {
               One gift per character per week in Dagsion. The Shopping Arcade sells pricier gifts;
               the Lowtown tavern sells cheap ones for first gifts.
             </p>
-          </P>
-          <P title="Best gifts for your army" aside={`${Z[t.route]}'s roster`}>
+          </Section>
+          <Section title="Best gifts for your army" aside={`${ROUTE_NAMES[t.route]}'s roster`}>
             {f.length === 0 ? (
               <p className="text-sm text-ink-soft">
                 Add recruits on the Roster to get suggestions.
@@ -222,11 +236,11 @@ function Comp_sy() {
                 ))}
               </ol>
             )}
-          </P>
+          </Section>
         </aside>
       </div>
       <Comp_wS />
-      <P
+      <Section
         title="How supports work"
         aside={e.rules.support.carriesBetweenRoutes ? 'Carries between routes' : undefined}
       >
@@ -239,13 +253,13 @@ function Comp_sy() {
             </li>
           ))}
         </ul>
-      </P>
+      </Section>
     </>
   );
 }
 export { Comp_sy as sy };
 function Comp_wS() {
-  let { data: e } = I(),
+  let { data: e } = useApp(),
     [t, a] = (0, useState)(''),
     s = (r) => e.characters.find((n) => n.id === r)?.name ?? r,
     i = e.gifts.filter(
@@ -256,8 +270,8 @@ function Comp_wS() {
         r.likedBy.some((n) => s(n).toLowerCase().includes(t.trim().toLowerCase())),
     );
   return (
-    <P title="Gift lookup" aside={`${e.gifts.length} gifts`}>
-      <Ce
+    <Section title="Gift lookup" aside={`${e.gifts.length} gifts`}>
+      <TextInput
         placeholder="Search a gift, a kind (Sweets, Books…) or a character"
         value={t}
         onChange={(r) => a(r.target.value)}
@@ -290,6 +304,6 @@ function Comp_wS() {
           {' more; narrow the search.'}
         </p>
       )}
-    </P>
+    </Section>
   );
 }

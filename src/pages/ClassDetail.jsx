@@ -1,26 +1,26 @@
 import { useMemo } from 'react';
 
 import {
-  Ae,
-  Gt,
-  Hc,
-  Ic,
-  K,
-  P,
-  Pe,
-  Uc,
-  mi as Comp_mi,
-  ve as Comp_ve,
-  ze as Comp_ze,
+  RecordLink,
+  TierBadge,
+  NotesField,
+  FavoriteButton,
+  Badge,
+  Section,
+  Value,
+  VerifiedToggle,
+  SourceLinks as Comp_mi,
+  PageHeader as Comp_ve,
+  Portrait as Comp_ze,
 } from '../components/ui';
-import { Cl, cf, ci } from '../lib/classFit';
-import { $e, H } from '../lib/format';
-import { Z, ft, nt } from '../lib/labels';
-import { le as Comp_le } from '../lib/router';
+import { getExamDifficulty, getClassKeyStats, scoreClassFit } from '../lib/classFit';
+import { capitalize, classNames } from '../lib/format';
+import { ROUTE_NAMES, STAT_LABELS, SKILL_LABELS } from '../lib/labels';
+import { Link as Comp_le } from '../lib/router';
 import { Kc, sk } from './classes-shared';
-import { I } from '../state/AppProvider';
+import { useApp } from '../state/AppProvider';
 function Comp_ik({ id: e }) {
-  let { data: t, full: a, classConsensus: s, user: i } = I(),
+  let { data: t, full: a, classConsensus: s, user: i } = useApp(),
     r = t.classes.find((f) => f.id === e),
     n = (0, useMemo)(
       () => a.tierSources.filter((f) => i.sourceToggles[f.id] ?? f.enabled),
@@ -32,7 +32,7 @@ function Comp_ik({ id: e }) {
           ? t.characters
               .filter((f) => !f.isGuest)
               .map((f) =>
-                ci(f, r, {
+                scoreClassFit(f, r, {
                   classConsensus: s,
                   votes: n,
                   overrides: i.overrides.fit,
@@ -59,8 +59,8 @@ function Comp_ik({ id: e }) {
   }
   let c = s.get(r.id),
     u = t.meta.classTiers.find((f) => f.id === r.tier),
-    d = Cl(r, t.meta.ranks),
-    o = Object.entries(cf(r)).sort((f, g) => g[1] - f[1]),
+    d = getExamDifficulty(r, t.meta.ranks),
+    o = Object.entries(getClassKeyStats(r)).sort((f, g) => g[1] - f[1]),
     m = r.unlock.quests.map((f) => t.quests.find((g) => g.id === f)).filter((f) => !!f);
   return (
     <>
@@ -76,22 +76,24 @@ function Comp_ik({ id: e }) {
           </h1>
           <p className="mt-2 flex flex-wrap items-center gap-2 text-ink-soft">
             <span>
-              {$e(r.tier)}
+              {capitalize(r.tier)}
               {' class'}
             </span>
             {r.unitTypes.map((f) => (
-              <K key={f}>{$e(f)}</K>
+              <Badge key={f}>{capitalize(f)}</Badge>
             ))}
             {r.restrictions.gender && (
-              <K tone="weld">{r.restrictions.gender === 'female' ? 'Women only' : 'Men only'}</K>
+              <Badge tone="weld">
+                {r.restrictions.gender === 'female' ? 'Women only' : 'Men only'}
+              </Badge>
             )}
-            {r.restrictions.singleHolder && <K tone="weld">One holder at a time</K>}
+            {r.restrictions.singleHolder && <Badge tone="weld">One holder at a time</Badge>}
             {r.unlock.routes.map((f) => (
-              <K tone="madder" key={f}>
-                {Z[f]}'s route
-              </K>
+              <Badge tone="madder" key={f}>
+                {ROUTE_NAMES[f]}'s route
+              </Badge>
             ))}
-            {r.enemyOnly && <K>Enemy only</K>}
+            {r.enemyOnly && <Badge>Enemy only</Badge>}
           </p>
         </div>
         <div className="flex w-full flex-row flex-wrap items-center gap-3 sm:w-auto sm:flex-col sm:items-end sm:gap-2">
@@ -99,25 +101,25 @@ function Comp_ik({ id: e }) {
             <span className="text-sm text-ink-soft">
               {c?.final != null ? `Consensus ${c.final.toFixed(2)}` : 'Not ranked yet'}
             </span>
-            <Gt tier={c?.finalTier ?? null} size="lg" />
+            <TierBadge tier={c?.finalTier ?? null} size="lg" />
           </div>
-          <Ic k={`classes:${r.id}`} label={r.name} />
-          <Uc type="classes" id={r.id} />
+          <FavoriteButton k={`classes:${r.id}`} label={r.name} />
+          <VerifiedToggle type="classes" id={r.id} />
         </div>
       </div>
       <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_340px] gap-10">
         <div className="min-w-0">
-          <P title="Certification exam">
+          <Section title="Certification exam">
             {r.exam ? (
               <dl className="grid grid-cols-[10rem_1fr] gap-y-1.5 text-[15px]">
                 <dt className="text-ink-soft">License</dt>
                 <dd>
                   {r.exam.license ? (
-                    `${$e(r.exam.license)} License`
+                    `${capitalize(r.exam.license)} License`
                   ) : r.unlockItem ? (
                     r.unlockItem
                   ) : (
-                    <Pe v={null} />
+                    <Value v={null} />
                   )}
                 </dd>
                 <dt className="text-ink-soft">Renown</dt>
@@ -129,7 +131,7 @@ function Comp_ik({ id: e }) {
                   ) : u?.part === 3 ? (
                     'Part III'
                   ) : (
-                    <Pe v={null} />
+                    <Value v={null} />
                   )}
                 </dd>
                 <dt className="text-ink-soft">Skills</dt>
@@ -138,7 +140,7 @@ function Comp_ik({ id: e }) {
                 </dd>
                 <dt className="text-ink-soft">Level</dt>
                 <dd>
-                  {r.exam.level != null ? `${r.exam.level}+ to take the exam` : <Pe v={null} />}
+                  {r.exam.level != null ? `${r.exam.level}+ to take the exam` : <Value v={null} />}
                   {r.exam.recommendedLevel != null && (
                     <span className="text-ink-faint">
                       {', '}
@@ -155,22 +157,22 @@ function Comp_ik({ id: e }) {
             <p className="mt-2 text-sm text-ink-soft">
               A failed exam still uses up the License, so aim for 75% or better.
             </p>
-          </P>
-          <P title="Skill boosts">
+          </Section>
+          <Section title="Skill boosts">
             <ul className="flex flex-wrap gap-2">
               {Object.entries({
                 ...r.weaponSkills,
                 ...r.otherSkills,
               }).map(([f, g]) => (
                 <li key={f}>
-                  <K tone="woad">
-                    {nt[f] ?? f} {g != null ? `+${g}` : '(boost unknown)'}
-                  </K>
+                  <Badge tone="woad">
+                    {SKILL_LABELS[f] ?? f} {g != null ? `+${g}` : '(boost unknown)'}
+                  </Badge>
                 </li>
               ))}
             </ul>
-          </P>
-          <P title="Growth and stat modifiers">
+          </Section>
+          <Section title="Growth and stat modifiers">
             {r.growthModifiers ? (
               <table className="w-full text-center text-sm">
                 <thead>
@@ -178,7 +180,7 @@ function Comp_ik({ id: e }) {
                     <th />
                     {Object.keys(r.growthModifiers).map((f) => (
                       <th className="py-1 font-medium" key={f}>
-                        {ft[f] ?? f}
+                        {STAT_LABELS[f] ?? f}
                       </th>
                     ))}
                   </tr>
@@ -188,14 +190,14 @@ function Comp_ik({ id: e }) {
                     <th className="py-1 text-left font-medium text-ink-soft">Growth</th>
                     {Object.entries(r.growthModifiers).map(([f, g]) => (
                       <td
-                        className={H(
+                        className={classNames(
                           'py-1 tabular',
                           g != null && g > 0 && 'text-moss',
                           g != null && g < 0 && 'text-madder',
                         )}
                         key={f}
                       >
-                        {g == null ? <Pe v={null} /> : `${g > 0 ? '+' : ''}${g}%`}
+                        {g == null ? <Value v={null} /> : `${g > 0 ? '+' : ''}${g}%`}
                       </td>
                     ))}
                   </tr>
@@ -206,7 +208,7 @@ function Comp_ik({ id: e }) {
                         let g = r.statModifiers?.[f];
                         return (
                           <td className="py-1 tabular" key={f}>
-                            {g == null ? <Pe v={null} /> : `${g > 0 ? '+' : ''}${g}`}
+                            {g == null ? <Value v={null} /> : `${g > 0 ? '+' : ''}${g}`}
                           </td>
                         );
                       })}
@@ -223,14 +225,14 @@ function Comp_ik({ id: e }) {
               {' leans on '}
               {o
                 .slice(0, 4)
-                .map(([f, g]) => `${ft[f] ?? f} (${Math.round(g * 100)}%)`)
+                .map(([f, g]) => `${STAT_LABELS[f] ?? f} (${Math.round(g * 100)}%)`)
                 .join(', ')}
               .
               {r.movementModifier != null &&
                 ` Movement ${r.movementModifier > 0 ? '+' : ''}${r.movementModifier}.`}
             </p>
-          </P>
-          <P title="Abilities">
+          </Section>
+          <Section title="Abilities">
             <ul className="space-y-2">
               {r.abilities.map((f) => (
                 <li key={f.name}>
@@ -245,9 +247,9 @@ function Comp_ik({ id: e }) {
                     {r.mastery.name}
                   </span>
                   {r.mastery.requires && (
-                    <K tone="weld">
+                    <Badge tone="weld">
                       {r.mastery.requires === 'mounted' ? 'Mounted only' : 'Infantry only'}
-                    </K>
+                    </Badge>
                   )}
                   <span className="block text-ink-soft">
                     {r.mastery.effect ?? 'Effect not recorded yet.'}
@@ -259,8 +261,8 @@ function Comp_ik({ id: e }) {
                 </li>
               )}
             </ul>
-          </P>
-          <P title="Best units for this class" aside="Top 10 by Fit">
+          </Section>
+          <Section title="Best units for this class" aside="Top 10 by Fit">
             {l.length ? (
               <ol className="grid grid-cols-1 md:grid-cols-2 gap-2">
                 {l.map((f, g) => {
@@ -272,9 +274,9 @@ function Comp_ik({ id: e }) {
                     >
                       <span className="w-5 tabular text-sm text-ink-faint">{g + 1}</span>
                       <Comp_ze name={y.name} url={y.portrait?.url} size={32} />
-                      <Ae type="character" id={y.id} className="flex-1">
+                      <RecordLink type="character" id={y.id} className="flex-1">
                         {y.name}
-                      </Ae>
+                      </RecordLink>
                       <span className="tabular text-sm">{f.score.toFixed(2)}</span>
                     </li>
                   );
@@ -283,13 +285,13 @@ function Comp_ik({ id: e }) {
             ) : (
               <p className="text-ink-soft">Not enough data to rank units for this class.</p>
             )}
-          </P>
+          </Section>
         </div>
         <aside className="min-w-0">
-          <P title="How to unlock">
+          <Section title="How to unlock">
             <p className="text-sm text-ink-soft">
               {r.unlock.routes.length
-                ? `Only on ${r.unlock.routes.map((f) => Z[f] + "'s").join(' or ')} route.`
+                ? `Only on ${r.unlock.routes.map((f) => ROUTE_NAMES[f] + "'s").join(' or ')} route.`
                 : 'Available on every route.'}
             </p>
             {m.map((f) => (
@@ -300,15 +302,17 @@ function Comp_ik({ id: e }) {
                 >
                   {f.name}
                 </Comp_le>{' '}
-                <span className="text-ink-soft">({f.routes.map((g) => Z[g] ?? g).join(', ')})</span>
+                <span className="text-ink-soft">
+                  ({f.routes.map((g) => ROUTE_NAMES[g] ?? g).join(', ')})
+                </span>
               </p>
             ))}
             {r.unlock.note && <p className="mt-2 text-sm text-ink-faint">{r.unlock.note}</p>}
             {r.restrictions.note && (
               <p className="mt-2 text-sm text-ink-faint">{r.restrictions.note}</p>
             )}
-          </P>
-          <P title="Where it ranks">
+          </Section>
+          <Section title="Where it ranks">
             {c?.votes.length ? (
               <ul className="space-y-1 text-sm">
                 {c.votes.map((f) => (
@@ -340,18 +344,18 @@ function Comp_ik({ id: e }) {
                 Open the class tier list
               </Comp_le>
             </p>
-          </P>
-          <P title="Your notes">
-            <Hc k={`classes:${r.id}`} />
-          </P>
-          <P title="Sources">
+          </Section>
+          <Section title="Your notes">
+            <NotesField k={`classes:${r.id}`} />
+          </Section>
+          <Section title="Sources">
             <Comp_mi sources={r.sources} />
             <p className="mt-2 text-sm">
               <Comp_le to={`/data/classes/${r.id}`} className="text-woad underline">
                 Edit this record
               </Comp_le>
             </p>
-          </P>
+          </Section>
         </aside>
       </div>
     </>

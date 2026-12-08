@@ -1,10 +1,19 @@
 import { useMemo, useState } from 'react';
 
-import { Ae, Ce, De, K, P, Pe, Ta, ve as Comp_ve } from '../components/ui';
-import { $e } from '../lib/format';
-import { Z, ft } from '../lib/labels';
-import { Ve, ct } from '../lib/router';
-import { I } from '../state/AppProvider';
+import {
+  RecordLink,
+  TextInput,
+  SegmentedControl,
+  Badge,
+  Section,
+  Value,
+  DataTable,
+  PageHeader as Comp_ve,
+} from '../components/ui';
+import { capitalize } from '../lib/format';
+import { ROUTE_NAMES, STAT_LABELS } from '../lib/labels';
+import { updateQuery, useRoute } from '../lib/router';
+import { useApp } from '../state/AppProvider';
 var mk = {
   heal: 'Healing',
   tonic: 'Tonics',
@@ -14,8 +23,8 @@ var mk = {
   other: 'Other',
 };
 function Comp_pk() {
-  let { data: e } = I(),
-    { query: t } = ct(),
+  let { data: e } = useApp(),
+    { query: t } = useRoute(),
     a = t.get('kind') ?? 'all',
     s = t.get('i'),
     [i, r] = (0, useState)(''),
@@ -40,13 +49,13 @@ function Comp_pk() {
         key: 'kind',
         label: 'Kind',
         value: (o) => o.kind,
-        render: (o) => mk[o.kind] ?? $e(o.kind),
+        render: (o) => mk[o.kind] ?? capitalize(o.kind),
       },
       {
         key: 'effect',
         label: 'Effect',
         value: (o) => o.effect,
-        render: (o) => <span className="text-ink-soft">{o.effect ?? <Pe v={null} />}</span>,
+        render: (o) => <span className="text-ink-soft">{o.effect ?? <Value v={null} />}</span>,
         className: 'max-w-[24rem]',
       },
       {
@@ -76,7 +85,7 @@ function Comp_pk() {
         key: 'family',
         label: 'Kind',
         value: (o) => o.family,
-        render: (o) => $e(o.family ?? ''),
+        render: (o) => capitalize(o.family ?? ''),
       },
       {
         key: 'growth',
@@ -98,12 +107,12 @@ function Comp_pk() {
           o.uniqueOwner ? (
             <span className="text-sm">
               {'Comes with '}
-              <Ae type="character" id={o.uniqueOwner}>
+              <RecordLink type="character" id={o.uniqueOwner}>
                 {e.characters.find((m) => m.id === o.uniqueOwner)?.name ?? o.uniqueOwner}
-              </Ae>
+              </RecordLink>
             </span>
           ) : o.part3Only ? (
-            <K>Part III capture</K>
+            <Badge>Part III capture</Badge>
           ) : null,
       },
       {
@@ -122,18 +131,18 @@ function Comp_pk() {
         sub="Stat boosters, Licenses, tonics and materials, plus every mount and its growth bonuses."
       />
       <div className="mb-4 flex flex-wrap items-center gap-3">
-        <Ce
+        <TextInput
           value={i}
           onChange={(o) => r(o.target.value)}
           placeholder="Filter items"
           aria-label="Filter items"
           className="w-60"
         />
-        <De
+        <SegmentedControl
           label="Kind"
           value={a}
           onChange={(o) =>
-            Ve({
+            updateQuery({
               kind: o === 'all' ? null : o,
             })
           }
@@ -144,7 +153,7 @@ function Comp_pk() {
             },
             ...n.map((o) => ({
               value: o,
-              label: mk[o] ?? $e(o),
+              label: mk[o] ?? capitalize(o),
             })),
           ]}
         />
@@ -156,41 +165,41 @@ function Comp_pk() {
           <ul className="mt-2 space-y-1 text-sm">
             {d.obtain.map((o, m) => (
               <li key={m}>
-                <K>{o.type}</K> {o.where}
+                <Badge>{o.type}</Badge> {o.where}
               </li>
             ))}
           </ul>
         </div>
       )}
-      <Ta
+      <DataTable
         rows={l}
         columns={c}
         rowKey={(o) => o.id}
         onRow={(o) =>
-          Ve({
+          updateQuery({
             i: o.id === s ? null : o.id,
           })
         }
         selected={s}
         initialSort="kind"
       />
-      <P title="Mounts" aside="Bond ranks add +5% growth each; unique mounts reach +30%">
+      <Section title="Mounts" aside="Bond ranks add +5% growth each; unique mounts reach +30%">
         <p className="mb-3 max-w-[75ch] text-sm text-ink-soft">
           {
             'Mounts are separate from riders. Growth bonuses below are at full bond. Capturing animals is a '
           }
-          {Z.cai}-route feature from Part I chapter 5.
+          {ROUTE_NAMES.cai}-route feature from Part I chapter 5.
         </p>
-        <Ta rows={e.mounts} columns={u} rowKey={(o) => o.id} initialSort="family" />
-      </P>
+        <DataTable rows={e.mounts} columns={u} rowKey={(o) => o.id} initialSort="family" />
+      </Section>
       {e.shops.length > 0 && (
-        <P title="Shops and traders" aside="Partial inventories">
+        <Section title="Shops and traders" aside="Partial inventories">
           <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm">
             {e.shops.map((o) => (
               <li className="rounded-md border border-thread bg-cloth px-3 py-2" key={o.id}>
                 <span className="font-medium">{o.chapterOrLocation}</span>{' '}
                 <span className="text-ink-faint">
-                  {o.route === 'all' ? 'all routes' : (Z[o.route] ?? o.route)}
+                  {o.route === 'all' ? 'all routes' : (ROUTE_NAMES[o.route] ?? o.route)}
                 </span>
                 <span className="block text-ink-soft">
                   {o.sells
@@ -205,7 +214,7 @@ function Comp_pk() {
               </li>
             ))}
           </ul>
-        </P>
+        </Section>
       )}
     </>
   );
@@ -215,7 +224,7 @@ function fk(e) {
   return e ? Object.values(e).reduce((t, a) => t + (a ?? 0), 0) : null;
 }
 function hk(e, t) {
-  if (!e) return <Pe v={null} />;
+  if (!e) return <Value v={null} />;
   let a = Object.entries(e).filter(([, s]) => s);
-  return a.length ? a.map(([s, i]) => `${ft[s] ?? s} +${i}${t}`).join(', ') : 'None';
+  return a.length ? a.map(([s, i]) => `${STAT_LABELS[s] ?? s} +${i}${t}`).join(', ') : 'None';
 }

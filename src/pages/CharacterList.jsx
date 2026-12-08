@@ -1,26 +1,26 @@
 import { useMemo, useState } from 'react';
 
 import {
-  Ce,
-  De,
-  Gt,
-  K,
-  Ot,
-  Pe,
-  Ta,
-  ge as Comp_ge,
-  ve as Comp_ve,
-  ze as Comp_ze,
+  TextInput,
+  SegmentedControl,
+  TierBadge,
+  Badge,
+  SelectField,
+  Value,
+  DataTable,
+  Button as Comp_ge,
+  PageHeader as Comp_ve,
+  Portrait as Comp_ze,
 } from '../components/ui';
-import { Cs, Fw, cn } from '../lib/classFit';
-import { H } from '../lib/format';
-import { Z, ft, nt } from '../lib/labels';
-import { St, Ve, ct, le as Comp_le } from '../lib/router';
-import { I } from '../state/AppProvider';
-var l2 = (e) => nt[e] ?? (e === 'authority' ? 'Authority' : e);
+import { isCharacterOnRoute, sumGrowthTotals, getGrowthBreakdown } from '../lib/classFit';
+import { classNames } from '../lib/format';
+import { ROUTE_NAMES, STAT_LABELS, SKILL_LABELS } from '../lib/labels';
+import { navigate, updateQuery, useRoute, Link as Comp_le } from '../lib/router';
+import { useApp } from '../state/AppProvider';
+var l2 = (e) => SKILL_LABELS[e] ?? (e === 'authority' ? 'Authority' : e);
 export function Jw() {
-  let { data: e, characterConsensus: t, hidden: a, user: s } = I(),
-    { query: i } = ct(),
+  let { data: e, characterConsensus: t, hidden: a, user: s } = useApp(),
+    { query: i } = useRoute(),
     [r, n] = (0, useState)(''),
     l = i.get('route') ?? 'all',
     c = i.get('role') ?? 'all',
@@ -36,7 +36,10 @@ export function Jw() {
               !`${h.name} ${h.personalAbility?.name ?? ''} ${h.faction ?? ''}`
                 .toLowerCase()
                 .includes(b)) ||
-            (l !== 'all' && !(h.isFlameLord ? h.id === l || Cs(h, l) : Cs(h, l))) ||
+            (l !== 'all' &&
+              !(h.isFlameLord
+                ? h.id === l || isCharacterOnRoute(h, l)
+                : isCharacterOnRoute(h, l))) ||
             (c === 'lords' && !(h.isFlameLord || h.isProtagonist)) ||
             (c === 'recruits' &&
               (h.isGuest || h.isFlameLord || h.isProtagonist || h.laterRecruitment)) ||
@@ -97,7 +100,7 @@ export function Jw() {
         render: (b) => {
           let h = t.get(b.id);
           return (
-            <Gt
+            <TierBadge
               size="sm"
               tier={h?.finalTier ?? null}
               title={
@@ -119,7 +122,7 @@ export function Jw() {
               {b.startingClassName}
             </Comp_le>
           ) : (
-            <Pe v={b.startingClassName} />
+            <Value v={b.startingClassName} />
           ),
       },
       {
@@ -137,16 +140,16 @@ export function Jw() {
             </span>
           ) : (
             <span className="flex gap-1">
-              {Object.keys(Z).map((h) => (
+              {Object.keys(ROUTE_NAMES).map((h) => (
                 <span
-                  title={`${Z[h]}: ${b.routes.includes(h) ? 'recruitable' : 'not available'}`}
-                  className={H(
+                  title={`${ROUTE_NAMES[h]}: ${b.routes.includes(h) ? 'recruitable' : 'not available'}`}
+                  className={classNames(
                     'grid h-5 w-5 place-items-center rounded-full text-[10px] font-display',
                     b.routes.includes(h) ? 'bg-woad text-cloth' : 'bg-cloth-2 text-ink-faint',
                   )}
                   key={h}
                 >
-                  {Z[h][0]}
+                  {ROUTE_NAMES[h][0]}
                 </span>
               ))}
             </span>
@@ -156,7 +159,7 @@ export function Jw() {
         key: 'growth',
         label: 'Growth total',
         align: 'right',
-        value: (b) => (b.growths ? Fw(cn(b)) : null),
+        value: (b) => (b.growths ? sumGrowthTotals(getGrowthBreakdown(b)) : null),
       },
       {
         key: 'best',
@@ -166,13 +169,13 @@ export function Jw() {
           b.growths ? (
             <span className="flex gap-1">
               {Zw(b).map(([h, p]) => (
-                <K key={h}>
-                  {ft[h]} {p}
-                </K>
+                <Badge key={h}>
+                  {STAT_LABELS[h]} {p}
+                </Badge>
               ))}
             </span>
           ) : (
-            <Pe v={null} />
+            <Value v={null} />
           ),
       },
       {
@@ -181,7 +184,7 @@ export function Jw() {
         value: (b) => (b.skills.strengths ?? []).join(','),
         render: (b) => (
           <span className="text-sm text-ink-soft">
-            {(b.skills.strengths ?? []).map((h) => l2(h)).join(', ') || <Pe v={null} />}
+            {(b.skills.strengths ?? []).map((h) => l2(h)).join(', ') || <Value v={null} />}
           </span>
         ),
         className: 'max-w-[14rem]',
@@ -192,7 +195,7 @@ export function Jw() {
         value: (b) => b.personalAbility?.name,
         render: (b) => (
           <span title={b.personalAbility?.effect ?? ''}>
-            {b.personalAbility?.name ?? <Pe v={null} />}
+            {b.personalAbility?.name ?? <Value v={null} />}
           </span>
         ),
       },
@@ -206,25 +209,25 @@ export function Jw() {
         <Comp_ge
           tone="primary"
           disabled={o.length < 2}
-          onClick={() => St(`/compare?ids=${o.join(',')}`)}
+          onClick={() => navigate(`/compare?ids=${o.join(',')}`)}
         >
           {'Compare '}
           {o.length ? `(${o.length})` : ''}
         </Comp_ge>
       </Comp_ve>
       <div className="mb-4 flex flex-wrap items-center gap-3">
-        <Ce
+        <TextInput
           value={r}
           onChange={(b) => n(b.target.value)}
           placeholder="Filter by name, ability, faction"
           aria-label="Filter characters"
           className="w-64"
         />
-        <De
+        <SegmentedControl
           label="Route"
           value={l}
           onChange={(b) =>
-            Ve({
+            updateQuery({
               route: b === 'all' ? null : b,
             })
           }
@@ -233,17 +236,17 @@ export function Jw() {
               value: 'all',
               label: 'All routes',
             },
-            ...Object.entries(Z).map(([b, h]) => ({
+            ...Object.entries(ROUTE_NAMES).map(([b, h]) => ({
               value: b,
               label: h,
             })),
           ]}
         />
-        <De
+        <SegmentedControl
           label="Role"
           value={c}
           onChange={(b) =>
-            Ve({
+            updateQuery({
               role: b === 'all' ? null : b,
             })
           }
@@ -270,11 +273,11 @@ export function Jw() {
             },
           ]}
         />
-        <Ot
+        <SelectField
           label="Strong in"
           value={d}
           onChange={(b) =>
-            Ve({
+            updateQuery({
               strong: b || null,
             })
           }
@@ -287,12 +290,12 @@ export function Jw() {
                 {b.name}
               </option>
             ))}
-        </Ot>
-        <De
+        </SelectField>
+        <SegmentedControl
           label="Riding"
           value={u}
           onChange={(b) =>
-            Ve({
+            updateQuery({
               ride: b === 'any' ? null : b,
             })
           }
@@ -312,11 +315,11 @@ export function Jw() {
           ]}
         />
       </div>
-      <Ta
+      <DataTable
         rows={f}
         columns={y}
         rowKey={(b) => b.id}
-        onRow={(b) => St(`/characters/${b.id}`)}
+        onRow={(b) => navigate(`/characters/${b.id}`)}
         initialSort="name"
       />
       {!s.settings.portraits && (

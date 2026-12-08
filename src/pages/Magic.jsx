@@ -1,22 +1,22 @@
 import { useMemo, useState } from 'react';
 
 import {
-  Ae,
-  Ce,
-  De,
-  K,
-  P,
-  Pe,
-  Ta,
-  mi as Comp_mi,
-  ve as Comp_ve,
-  ze as Comp_ze,
+  RecordLink,
+  TextInput,
+  SegmentedControl,
+  Badge,
+  Section,
+  Value,
+  DataTable,
+  SourceLinks as Comp_mi,
+  PageHeader as Comp_ve,
+  Portrait as Comp_ze,
 } from '../components/ui';
-import { H, xf } from '../lib/format';
-import { Z, nt } from '../lib/labels';
-import { Bl } from '../lib/learnsets';
-import { St, Ve, ct, le as Comp_le } from '../lib/router';
-import { I } from '../state/AppProvider';
+import { classNames, formatBlazeArtCost } from '../lib/format';
+import { ROUTE_NAMES, SKILL_LABELS } from '../lib/labels';
+import { findLearners } from '../lib/learnsets';
+import { navigate, updateQuery, useRoute, Link as Comp_le } from '../lib/router';
+import { useApp } from '../state/AppProvider';
 var L2 = [
   {
     id: 'whiteMagic',
@@ -55,7 +55,7 @@ function Comp_bk({ tab: e }) {
           <Comp_le
             to={`/magic/${t.id}`}
             aria-current={e === t.id ? 'page' : undefined}
-            className={H(
+            className={classNames(
               '-mb-px border-b-2 px-4 py-2 text-[15px]',
               e === t.id
                 ? 'border-madder text-ink'
@@ -140,7 +140,7 @@ function M2(e) {
   ];
 }
 function wk() {
-  let { data: e } = I();
+  let { data: e } = useApp();
   return (0, useMemo)(() => {
     let t = new Map();
     for (let a of e.characters)
@@ -150,7 +150,7 @@ function wk() {
   }, [e.characters]);
 }
 function N2({ school: e }) {
-  let { data: t } = I(),
+  let { data: t } = useApp(),
     a = wk(),
     s = t.spells.filter((n) => n.school === e),
     i =
@@ -187,15 +187,15 @@ function N2({ school: e }) {
       {i
         .filter((n) => n.rows.length)
         .map((n) => (
-          <P title={n.title} aside={`${n.rows.length} spells`} key={n.title}>
-            <Ta
+          <Section title={n.title} aside={`${n.rows.length} spells`} key={n.title}>
+            <DataTable
               rows={n.rows}
               columns={r}
               rowKey={(l) => l.id}
-              onRow={(l) => St(`/magic/lookup?id=${l.id}`)}
+              onRow={(l) => navigate(`/magic/lookup?id=${l.id}`)}
               initialSort="might"
             />
-          </P>
+          </Section>
         ))}
       <p className="mt-4 text-sm text-ink-faint">
         Spell tables come from a fan wiki that marks most entries unverified; weight isn't published
@@ -205,8 +205,8 @@ function N2({ school: e }) {
   );
 }
 function Comp_j2() {
-  let { data: e } = I(),
-    { query: t } = ct(),
+  let { data: e } = useApp(),
+    { query: t } = useRoute(),
     a = wk(),
     s = t.get('skill') ?? 'all',
     [i, r] = (0, useState)(''),
@@ -227,7 +227,7 @@ function Comp_j2() {
         key: 'skill',
         label: 'Skill',
         value: (u) => u.skill,
-        render: (u) => nt[u.skill] ?? u.skill,
+        render: (u) => SKILL_LABELS[u.skill] ?? u.skill,
       },
       {
         key: 'might',
@@ -276,18 +276,18 @@ function Comp_j2() {
   return (
     <>
       <div className="mb-4 flex flex-wrap items-center gap-3">
-        <Ce
+        <TextInput
           value={i}
           onChange={(u) => r(u.target.value)}
           placeholder="Filter by name or effect"
           aria-label="Filter arts"
           className="w-60"
         />
-        <De
+        <SegmentedControl
           label="Skill"
           value={s}
           onChange={(u) =>
-            Ve({
+            updateQuery({
               skill: u === 'all' ? null : u,
             })
           }
@@ -298,16 +298,16 @@ function Comp_j2() {
             },
             ...n.map((u) => ({
               value: u,
-              label: nt[u] ?? u,
+              label: SKILL_LABELS[u] ?? u,
             })),
           ]}
         />
       </div>
-      <Ta
+      <DataTable
         rows={l}
         columns={c}
         rowKey={(u) => u.id}
-        onRow={(u) => St(`/magic/lookup?id=${u.id}`)}
+        onRow={(u) => navigate(`/magic/lookup?id=${u.id}`)}
         initialSort="skill"
       />
       <p className="mt-6 text-sm text-ink-soft">
@@ -321,7 +321,7 @@ function Comp_j2() {
   );
 }
 function R2() {
-  let { data: e } = I(),
+  let { data: e } = useApp(),
     t = [...new Set(e.blazeArts.map((s) => s.character).filter(Boolean))],
     a = e.blazeArts.filter((s) => !s.character);
   return (
@@ -335,26 +335,26 @@ function R2() {
         {t.map((s) => {
           let i = e.characters.find((r) => r.id === s);
           return (
-            <P title={i?.name ?? s} key={s}>
+            <Section title={i?.name ?? s} key={s}>
               <ul className="space-y-2 text-sm">
                 {e.blazeArts
                   .filter((r) => r.character === s)
                   .map((r) => (
                     <li title={r.unlock ? `Learned: ${r.unlock}` : undefined} key={r.id}>
                       <span className="font-medium">{r.name}</span>{' '}
-                      <span className="text-ink-faint">{xf(r)}</span>
+                      <span className="text-ink-faint">{formatBlazeArtCost(r)}</span>
                       <span className="block text-ink-soft">
                         {r.effect ?? 'Effect not recorded.'}
                       </span>
                     </li>
                   ))}
               </ul>
-            </P>
+            </Section>
           );
         })}
       </div>
       {a.length > 0 && (
-        <P title="Gauge abilities">
+        <Section title="Gauge abilities">
           <ul className="space-y-1.5 text-sm">
             {a.map((s) => (
               <li key={s.id}>
@@ -363,14 +363,14 @@ function R2() {
               </li>
             ))}
           </ul>
-        </P>
+        </Section>
       )}
     </>
   );
 }
 function D2() {
-  let { data: e } = I(),
-    { query: t } = ct(),
+  let { data: e } = useApp(),
+    { query: t } = useRoute(),
     a = t.get('id') ?? '',
     [s, i] = (0, useState)(''),
     r = (0, useMemo)(
@@ -384,14 +384,14 @@ function D2() {
           ...e.combatArts.map((m) => ({
             id: m.id,
             name: m.name,
-            kind: `${nt[m.skill] ?? m.skill} art`,
+            kind: `${SKILL_LABELS[m.skill] ?? m.skill} art`,
           })),
         ].sort((m, f) => m.name.localeCompare(f.name)),
       [e.spells, e.combatArts],
     ),
     n = e.spells.find((m) => m.id === a),
     l = e.combatArts.find((m) => m.id === a),
-    c = a ? Bl(e, a) : [],
+    c = a ? findLearners(e, a) : [],
     u = s ? r.filter((m) => m.name.toLowerCase().includes(s.toLowerCase())).slice(0, 30) : [],
     d = new Set(e.spells.filter((m) => m.category === 'heal').map((m) => m.id)),
     o = e.characters.filter(
@@ -400,7 +400,7 @@ function D2() {
   return (
     <div className="grid grid-cols-1 lg:grid-cols-[280px_minmax(0,1fr)] gap-8">
       <div>
-        <Ce
+        <TextInput
           value={s}
           onChange={(m) => i(m.target.value)}
           placeholder="Find a spell or art"
@@ -427,11 +427,11 @@ function D2() {
               <button
                 type="button"
                 onClick={() =>
-                  Ve({
+                  updateQuery({
                     id: m.id,
                   })
                 }
-                className={H(
+                className={classNames(
                   'flex w-full justify-between rounded-md px-2 py-1 text-left text-sm',
                   m.id === a ? 'bg-ink text-cloth' : 'hover:bg-cloth-2',
                 )}
@@ -455,20 +455,20 @@ function D2() {
             <p className="text-ink-soft">
               Pick a spell or art to see who learns it, at which rank and on which route.
             </p>
-            <P title="Units who will learn healing" aside={`${o.length} units`}>
+            <Section title="Units who will learn healing" aside={`${o.length} units`}>
               <p className="mb-2 text-sm text-ink-soft">
                 Counts only units whose own learnset includes a healing spell.
               </p>
               <ul className="flex flex-wrap gap-2">
                 {o.map((m) => (
                   <li key={m.id}>
-                    <Ae type="character" id={m.id} className="text-sm">
+                    <RecordLink type="character" id={m.id} className="text-sm">
                       {m.name}
-                    </Ae>
+                    </RecordLink>
                   </li>
                 ))}
               </ul>
-            </P>
+            </Section>
           </>
         ) : (
           <>
@@ -478,7 +478,7 @@ function D2() {
                 ? n.school === 'whiteMagic'
                   ? 'White Magic'
                   : 'Black Magic'
-                : `${nt[l.skill] ?? l.skill} combat art`}
+                : `${SKILL_LABELS[l.skill] ?? l.skill} combat art`}
               {', '}
               {n
                 ? n.category === 'heal'
@@ -491,8 +491,8 @@ function D2() {
               {(n ?? l).range ?? '\u2013'}
               {n ? `, ${n.uses ?? '?'} uses` : `, durability cost ${l.durabilityCost ?? '?'}`}
             </p>
-            <p className="mt-2 max-w-[70ch]">{(n ?? l).effect ?? <Pe v={null} />}</p>
-            <P title="Who learns it" aside={`${c.length} unit${c.length === 1 ? '' : 's'}`}>
+            <p className="mt-2 max-w-[70ch]">{(n ?? l).effect ?? <Value v={null} />}</p>
+            <Section title="Who learns it" aside={`${c.length} unit${c.length === 1 ? '' : 's'}`}>
               {c.length ? (
                 <table className="w-full text-sm">
                   <thead>
@@ -512,25 +512,25 @@ function D2() {
                           <td className="py-1.5">
                             <span className="flex items-center gap-2">
                               <Comp_ze name={f.name} url={f.portrait?.url} size={26} />
-                              <Ae type="character" id={f.id}>
+                              <RecordLink type="character" id={f.id}>
                                 {f.name}
-                              </Ae>
+                              </RecordLink>
                             </span>
                           </td>
                           <td className="py-1.5 font-display text-lg">{m.rank ?? '?'}</td>
-                          <td className="py-1.5">{nt[m.skill] ?? m.skill}</td>
+                          <td className="py-1.5">{SKILL_LABELS[m.skill] ?? m.skill}</td>
                           <td className="py-1.5 text-ink-soft">
                             {m.routes.length
-                              ? m.routes.map((g) => Z[g]).join(', ')
+                              ? m.routes.map((g) => ROUTE_NAMES[g]).join(', ')
                               : f.laterRecruitment
                                 ? 'Joins later'
                                 : '\u2013'}
                           </td>
                           <td className="py-1.5">
                             {m.status === 'verified' ? (
-                              <K tone="moss">Verified</K>
+                              <Badge tone="moss">Verified</Badge>
                             ) : m.status === 'unverified' ? (
-                              <K tone="warn">Unverified</K>
+                              <Badge tone="warn">Unverified</Badge>
                             ) : null}
                           </td>
                         </tr>
@@ -543,10 +543,10 @@ function D2() {
                   No recorded learnset includes it. It may come from a class, an item or a scroll.
                 </p>
               )}
-            </P>
-            <P title="Sources">
+            </Section>
+            <Section title="Sources">
               <Comp_mi sources={(n ?? l).sources} />
-            </P>
+            </Section>
           </>
         )}
       </div>
@@ -560,7 +560,7 @@ var vk = {
   armored: 'Armored',
 };
 function W2() {
-  let { data: e } = I(),
+  let { data: e } = useApp(),
     [t, a] = (0, useState)(''),
     [s, i] = (0, useState)('all'),
     [r, n] = (0, useState)('all'),
@@ -590,14 +590,14 @@ function W2() {
         Cavalry, Flying or Armored only work in a class of that type.
       </p>
       <div className="mb-4 flex flex-wrap items-center gap-3">
-        <Ce
+        <TextInput
           value={t}
           onChange={(o) => a(o.target.value)}
           placeholder="Filter by name, effect or unit"
           aria-label="Filter passive skills"
           className="w-64"
         />
-        <De
+        <SegmentedControl
           label="Works for"
           value={s}
           onChange={i}
@@ -639,7 +639,7 @@ function W2() {
             'general',
           ].map((o) => (
             <option value={o} key={o}>
-              {o === 'general' ? 'General' : (nt[o] ?? o)}
+              {o === 'general' ? 'General' : (SKILL_LABELS[o] ?? o)}
             </option>
           ))}
         </select>
@@ -652,13 +652,13 @@ function W2() {
               <span className="flex flex-wrap items-baseline gap-x-2">
                 <span className="font-medium text-ink">{o.name}</span>
                 {o.unitType && (
-                  <K tone="woad">
+                  <Badge tone="woad">
                     {vk[o.unitType]}
                     {' only'}
-                  </K>
+                  </Badge>
                 )}
                 <span className="text-ink-faint">
-                  {o.group === 'general' ? 'General' : (nt[o.group] ?? o.group)}
+                  {o.group === 'general' ? 'General' : (SKILL_LABELS[o.group] ?? o.group)}
                   {o.rank ? ` ${o.rank}` : ''}
                   {o.groupInferred ? ' (grouping inferred)' : ''}
                 </span>

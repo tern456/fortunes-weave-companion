@@ -1,21 +1,24 @@
-import { Ae, K, P, ve as Comp_ve } from '../components/ui';
-import { Tt } from '../hooks/useRouteState';
-import { Z } from '../lib/labels';
-import { Ft } from '../lib/routeState';
-import { ct } from '../lib/router';
-import { I } from '../state/AppProvider';
+import { RecordLink, Badge, Section, PageHeader as Comp_ve } from '../components/ui';
+import { useRouteState } from '../hooks/useRouteState';
+import { ROUTE_NAMES } from '../lib/labels';
+import { toggleInList } from '../lib/routeState';
+import { useRoute } from '../lib/router';
+import { useApp } from '../state/AppProvider';
 function Comp_gk() {
-  let { data: e, profile: t } = I(),
-    { query: a } = ct(),
+  let { data: e, profile: t } = useApp(),
+    { query: a } = useRoute(),
     s = a.get('q'),
-    { route: i, state: r, update: n } = Tt(t.route),
+    { route: i, state: r, update: n } = useRouteState(t.route),
     l = new Set(r.questsDone),
     c = (d, o) =>
       n((m) => ({
         ...m,
-        questsDone: Ft(m.questsDone, d.id, o),
-        unlockedClasses: d.unlocksClasses.reduce((f, g) => Ft(f, g, o), m.unlockedClasses),
-        recruited: d.unlocksCharacters.reduce((f, g) => Ft(f, g, o), m.recruited),
+        questsDone: toggleInList(m.questsDone, d.id, o),
+        unlockedClasses: d.unlocksClasses.reduce(
+          (f, g) => toggleInList(f, g, o),
+          m.unlockedClasses,
+        ),
+        recruited: d.unlocksCharacters.reduce((f, g) => toggleInList(f, g, o), m.recruited),
       })),
     u = [
       {
@@ -35,10 +38,10 @@ function Comp_gk() {
     <>
       <Comp_ve
         title="Quests"
-        sub={`Quests that unlock classes or units, and the paralogues that change Part II. Tick what you've done on ${Z[i]}'s Path: finished class quests unlock those classes in the planner and Fortune's Draw, and recruit quests add the unit to your roster.`}
+        sub={`Quests that unlock classes or units, and the paralogues that change Part II. Tick what you've done on ${ROUTE_NAMES[i]}'s Path: finished class quests unlock those classes in the planner and Fortune's Draw, and recruit quests add the unit to your roster.`}
       />
       {u.map((d) => (
-        <P title={d.title} key={d.title}>
+        <Section title={d.title} key={d.title}>
           <ul className="space-y-2">
             {d.rows.map((o) => (
               <li
@@ -66,25 +69,25 @@ function Comp_gk() {
                     {o.name}
                   </span>
                   <span className="text-sm text-ink-soft">
-                    {o.routes.map((m) => Z[m] ?? m).join(', ')}
+                    {o.routes.map((m) => ROUTE_NAMES[m] ?? m).join(', ')}
                   </span>
-                  {o.missable && <K tone="madder">Missable</K>}
+                  {o.missable && <Badge tone="madder">Missable</Badge>}
                   {o.unlocksClasses.map((m) => (
-                    <Ae type="class" id={m} className="text-sm" key={m}>
+                    <RecordLink type="class" id={m} className="text-sm" key={m}>
                       {e.classes.find((f) => f.id === m)?.name ?? m}
-                    </Ae>
+                    </RecordLink>
                   ))}
                   {o.unlocksCharacters.map((m) => (
-                    <Ae type="character" id={m} className="text-sm" key={m}>
+                    <RecordLink type="character" id={m} className="text-sm" key={m}>
                       {e.characters.find((f) => f.id === m)?.name ?? 'a unit'}
-                    </Ae>
+                    </RecordLink>
                   ))}
                 </div>
                 {o.note && <p className="mt-1 text-sm text-ink-soft">{o.note}</p>}
               </li>
             ))}
           </ul>
-        </P>
+        </Section>
       ))}
     </>
   );

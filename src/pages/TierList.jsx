@@ -1,13 +1,22 @@
 import { useMemo, useState } from 'react';
 
-import { Ce, De, Gt, K, P, ge as Comp_ge, ve as Comp_ve, ze as Comp_ze } from '../components/ui';
-import { Cs, Ga } from '../lib/classFit';
-import { $e, H, bf } from '../lib/format';
-import { Z, mn } from '../lib/labels';
-import { Ve, ct, le as Comp_le } from '../lib/router';
-import { Qm, _l } from '../lib/tiers';
+import {
+  TextInput,
+  SegmentedControl,
+  TierBadge,
+  Badge,
+  Section,
+  Button as Comp_ge,
+  PageHeader as Comp_ve,
+  Portrait as Comp_ze,
+} from '../components/ui';
+import { isCharacterOnRoute, isClassAvailableOnRoute } from '../lib/classFit';
+import { capitalize, classNames, formatSourceUrl } from '../lib/format';
+import { ROUTE_NAMES, TIER_STYLES } from '../lib/labels';
+import { updateQuery, useRoute, Link as Comp_le } from '../lib/router';
+import { TIER_POINTS, TIER_LETTERS } from '../lib/tiers';
 import { Kc } from './classes-shared';
-import { I } from '../state/AppProvider';
+import { useApp } from '../state/AppProvider';
 var z2 =
   /^[\s#>*_~|]*([SABCDF][+-]?)[*_~]*(?:\s*tier\b[*_~]*\s*[:|\-–—=]*|\s*[:|\-–—=]+|\s*$)\s*(.*)$/i;
 var Bf = (e) =>
@@ -94,8 +103,8 @@ export function Ak({ kind: e }) {
       user: r,
       update: n,
       profile: l,
-    } = I(),
-    { query: c } = ct(),
+    } = useApp(),
+    { query: c } = useRoute(),
     u = c.get('route') ?? 'all',
     [d, o] = (0, useState)(null),
     [m, f] = (0, useState)(false),
@@ -112,9 +121,9 @@ export function Ak({ kind: e }) {
                 name: S.name,
                 group: S.tier,
                 colorGroup: S.group,
-                dim: u !== 'all' && !Ga(S, u),
+                dim: u !== 'all' && !isClassAvailableOnRoute(S, u),
                 dimReason: S.unlock.routes.length
-                  ? `${S.unlock.routes.map((_) => Z[_]).join('/')} only`
+                  ? `${S.unlock.routes.map((_) => ROUTE_NAMES[_]).join('/')} only`
                   : undefined,
               }))
           : t.characters
@@ -124,7 +133,7 @@ export function Ak({ kind: e }) {
                 name: S.name,
                 group: 'all',
                 portrait: S.portrait?.url,
-                dim: u !== 'all' && !(S.id === u || Cs(S, u)),
+                dim: u !== 'all' && !(S.id === u || isCharacterOnRoute(S, u)),
                 dimReason: 'Not on this route',
               })),
       [e, t.classes, t.characters, u, g],
@@ -201,7 +210,7 @@ export function Ak({ kind: e }) {
         )}
       </Comp_ve>
       <div className="mb-5 flex flex-wrap items-center gap-3">
-        <De
+        <SegmentedControl
           label="Difficulty"
           value={r.settings.tierDifficulty}
           onChange={(S) =>
@@ -220,7 +229,7 @@ export function Ak({ kind: e }) {
             title: S.note,
           }))}
         />
-        <De
+        <SegmentedControl
           label="Game phase"
           value={r.settings.tierPhase}
           onChange={(S) =>
@@ -243,11 +252,11 @@ export function Ak({ kind: e }) {
             },
           ]}
         />
-        <De
+        <SegmentedControl
           label="Route"
           value={u}
           onChange={(S) =>
-            Ve({
+            updateQuery({
               route: S === 'all' ? null : S,
             })
           }
@@ -256,7 +265,7 @@ export function Ak({ kind: e }) {
               value: 'all',
               label: 'All routes',
             },
-            ...Object.entries(Z).map(([S, _]) => ({
+            ...Object.entries(ROUTE_NAMES).map(([S, _]) => ({
               value: S,
               label: _,
             })),
@@ -273,12 +282,12 @@ export function Ak({ kind: e }) {
             type="button"
             className="text-sm text-woad underline"
             onClick={() =>
-              Ve({
+              updateQuery({
                 route: l.route,
               })
             }
           >
-            Filter to my route ({Z[l.route]})
+            Filter to my route ({ROUTE_NAMES[l.route]})
           </button>
         )}
       </div>
@@ -300,7 +309,7 @@ export function Ak({ kind: e }) {
                   cons={b}
                   selected={d}
                   onSelect={o}
-                  onDropTier={(E, M) => w(E, M ? Qm[M] : null)}
+                  onDropTier={(E, M) => w(E, M ? TIER_POINTS[M] : null)}
                   kind={e}
                 />
               </div>
@@ -330,7 +339,7 @@ export function Ak({ kind: e }) {
 }
 function G2({ chips: e, cons: t, selected: a, onSelect: s, onDropTier: i, kind: r }) {
   let [n, l] = (0, useState)(null),
-    c = [..._l, null],
+    c = [...TIER_LETTERS, null],
     u = (d) => (o) => {
       o.preventDefault();
       let m = o.dataTransfer.getData('text/plain');
@@ -352,16 +361,16 @@ function G2({ chips: e, cons: t, selected: a, onSelect: s, onDropTier: i, kind: 
             onDragOver={(f) => (f.preventDefault(), l(m))}
             onDragLeave={() => l(null)}
             onDrop={u(d)}
-            className={H(
+            className={classNames(
               'grid grid-cols-[4.5rem_minmax(0,1fr)] border-b border-thread/70 last:border-0',
               n === m && 'bg-woad-soft/50',
             )}
             key={m}
           >
             <div
-              className={H(
+              className={classNames(
                 'grid place-items-center border-r border-thread/70 font-display',
-                d ? H('text-4xl', mn[d].fg) : 'text-sm text-ink-faint',
+                d ? classNames('text-4xl', TIER_STYLES[d].fg) : 'text-sm text-ink-faint',
               )}
             >
               {d ?? 'Unranked'}
@@ -369,7 +378,7 @@ function G2({ chips: e, cons: t, selected: a, onSelect: s, onDropTier: i, kind: 
             <div
               className="warp flex min-h-14 flex-wrap items-center gap-2 px-3 py-2.5"
               style={{
-                '--warp': d ? mn[d].warp : 'var(--thread)',
+                '--warp': d ? TIER_STYLES[d].warp : 'var(--thread)',
               }}
             >
               {o.length === 0 && (
@@ -393,7 +402,7 @@ function G2({ chips: e, cons: t, selected: a, onSelect: s, onDropTier: i, kind: 
                           ? `${g.final.toFixed(2)}${g.override ? ' (your score)' : ''}`
                           : 'Unranked'
                     }
-                    className={H(
+                    className={classNames(
                       'relative inline-flex items-center gap-2 rounded-full border bg-cloth py-1 pr-3 pl-1 text-sm shadow-sm',
                       r === 'class' && 'pl-3',
                       a === f.id
@@ -441,7 +450,7 @@ function O2({ r: e, chip: t, kind: a, onOverride: s }) {
         >
           {t.name}
         </Comp_le>
-        <Gt tier={e.finalTier} size="lg" />
+        <TierBadge tier={e.finalTier} size="lg" />
       </div>
       <p className="mt-1 text-sm text-ink-soft">
         {e.avg != null
@@ -486,14 +495,14 @@ function O2({ r: e, chip: t, kind: a, onOverride: s }) {
       <div className="mt-4 border-t border-thread pt-3">
         <p className="mb-2 text-sm font-medium">Your score</p>
         <div className="flex gap-1">
-          {_l.map((n) => (
+          {TIER_LETTERS.map((n) => (
             <button
               type="button"
-              onClick={() => s(Qm[n], i)}
-              className={H(
+              onClick={() => s(TIER_POINTS[n], i)}
+              className={classNames(
                 'h-8 w-8 rounded-full font-display',
                 e.override && e.finalTier === n
-                  ? H(mn[n].bg, mn[n].fg)
+                  ? classNames(TIER_STYLES[n].bg, TIER_STYLES[n].fg)
                   : 'bg-cloth-2 text-ink-soft hover:text-ink',
               )}
               aria-label={`Set ${n}`}
@@ -503,7 +512,7 @@ function O2({ r: e, chip: t, kind: a, onOverride: s }) {
             </button>
           ))}
         </div>
-        <Ce
+        <TextInput
           value={i}
           onChange={(n) => r(n.target.value)}
           onBlur={() => e.override && s(e.override.points, i)}
@@ -525,17 +534,20 @@ function O2({ r: e, chip: t, kind: a, onOverride: s }) {
   );
 }
 function Comp_q2({ kind: e }) {
-  let { full: t, user: a, update: s } = I(),
+  let { full: t, user: a, update: s } = useApp(),
     i = t.tierSources.filter((r) => r.kind === e || r.bestClassVotes.length);
   return (
-    <P title="Sources" aside={<span>Untick a source to leave it out; everything recomputes.</span>}>
+    <Section
+      title="Sources"
+      aside={<span>Untick a source to leave it out; everything recomputes.</span>}
+    >
       <P2 kind={e} />
       <ul className="mb-6 grid grid-cols-1 md:grid-cols-2 gap-3">
         {i.map((r) => {
           let n = a.sourceToggles[r.id] ?? r.enabled;
           return (
             <li
-              className={H(
+              className={classNames(
                 'rounded-md border border-thread bg-cloth px-3 py-2 text-sm',
                 !n && 'opacity-60',
               )}
@@ -559,25 +571,25 @@ function Comp_q2({ kind: e }) {
                 <span className="min-w-0">
                   <span className="font-medium text-ink">{r.site}</span>{' '}
                   <span className="text-ink-faint">{r.date ?? 'undated'}</span>{' '}
-                  <K tone={r.weight >= 1 ? 'moss' : 'warn'}>
+                  <Badge tone={r.weight >= 1 ? 'moss' : 'warn'}>
                     {'weight '}
                     {r.weight}
-                  </K>
-                  {r.kind !== e && <K>best-class votes only</K>}
+                  </Badge>
+                  {r.kind !== e && <Badge>best-class votes only</Badge>}
                   {r.focus === 'magic' && (
-                    <K
+                    <Badge
                       tone="woad"
                       title="Rates spell lists only, so it adjusts magic classes' fit instead of this ranking"
                     >
                       spell lists only
-                    </K>
+                    </Badge>
                   )}
-                  {r.id.startsWith('mine-') && <K tone="woad">Added by you</K>}
+                  {r.id.startsWith('mine-') && <Badge tone="woad">Added by you</Badge>}
                   <span className="block text-ink-soft">
                     {r.entries.length}
                     {' ranked'}
                     {r.bestClassVotes.length ? `, ${r.bestClassVotes.length} best-class votes` : ''}
-                    {r.difficulty ? `, ${$e(r.difficulty)}` : ''}
+                    {r.difficulty ? `, ${capitalize(r.difficulty)}` : ''}
                     {r.phase ? `, ${r.phase === 'part1-2' ? 'Parts I\u2013II' : 'Part III'}` : ''}
                   </span>
                   {r.notes && <span className="block text-xs text-ink-faint">{r.notes}</span>}
@@ -588,7 +600,7 @@ function Comp_q2({ kind: e }) {
                       rel="noreferrer"
                       className="block truncate text-xs text-woad underline"
                     >
-                      {bf(r.url)}
+                      {formatSourceUrl(r.url)}
                     </a>
                   )}
                   {r.id.startsWith('mine-') && (
@@ -611,11 +623,11 @@ function Comp_q2({ kind: e }) {
           );
         })}
       </ul>
-    </P>
+    </Section>
   );
 }
 function P2({ kind: e }) {
-  let { full: t, update: a } = I(),
+  let { full: t, update: a } = useApp(),
     [s, i] = (0, useState)(false),
     [r, n] = (0, useState)(''),
     [l, c] = (0, useState)(''),
@@ -667,7 +679,7 @@ function P2({ kind: e }) {
       <div className="grid grid-cols-1 gap-3 md:grid-cols-[1fr_1fr_auto]">
         <label className="text-sm text-ink-soft">
           Where it's from
-          <Ce
+          <TextInput
             value={r}
             onChange={(p) => n(p.target.value)}
             placeholder="e.g. r/fireemblem, u/someone"
@@ -676,7 +688,7 @@ function P2({ kind: e }) {
         </label>
         <label className="text-sm text-ink-soft">
           Link (optional)
-          <Ce
+          <TextInput
             value={l}
             onChange={(p) => c(p.target.value)}
             placeholder="https://…"

@@ -1,32 +1,37 @@
 import { useMemo, useState } from 'react';
 
 import {
-  Ae,
-  Ce,
-  Gt,
-  Hc,
-  Hw,
-  Ic,
-  K,
-  Ot,
-  P,
-  Pe,
-  Uc,
-  ge as Comp_ge,
-  mi as Comp_mi,
-  ve as Comp_ve,
-  ze as Comp_ze,
+  RecordLink,
+  TextInput,
+  TierBadge,
+  NotesField,
+  GrowthBar,
+  FavoriteButton,
+  Badge,
+  SelectField,
+  Section,
+  Value,
+  VerifiedToggle,
+  Button as Comp_ge,
+  SourceLinks as Comp_mi,
+  PageHeader as Comp_ve,
+  Portrait as Comp_ze,
 } from '../components/ui';
-import { Cl, Lc, cn, za } from '../lib/classFit';
-import { $e, H, xf } from '../lib/format';
-import { Z, ft, nt } from '../lib/labels';
-import { El } from '../lib/learnsets';
-import { fn } from '../lib/routeState';
-import { le as Comp_le } from '../lib/router';
-import { ar, tr } from '../lib/supports';
-import { I } from '../state/AppProvider';
+import {
+  getExamDifficulty,
+  rankClassesForCharacter,
+  getGrowthBreakdown,
+  GROWTH_STATS,
+} from '../lib/classFit';
+import { capitalize, classNames, formatBlazeArtCost } from '../lib/format';
+import { ROUTE_NAMES, STAT_LABELS, SKILL_LABELS } from '../lib/labels';
+import { getLearnsetSteps } from '../lib/learnsets';
+import { getRosterUnit } from '../lib/routeState';
+import { Link as Comp_le } from '../lib/router';
+import { getGiftPreferences, getSupportPartners } from '../lib/supports';
+import { useApp } from '../state/AppProvider';
 function Comp_ek({ id: e }) {
-  let { data: t, full: a, characterConsensus: s } = I(),
+  let { data: t, full: a, characterConsensus: s } = useApp(),
     i = t.characters.find((n) => n.id === e);
   if (!i) {
     let n = a.characters.some((l) => l.id === e);
@@ -58,21 +63,21 @@ function Comp_ek({ id: e }) {
           </p>
           <h1 className="font-display text-5xl leading-none text-ink">{i.name}</h1>
           <p className="mt-2 flex flex-wrap items-center gap-2 text-ink-soft">
-            {i.isFlameLord && <K tone="madder">Flame Lord</K>}
-            {i.isProtagonist && <K tone="madder">Protagonist</K>}
-            {i.isGuest && <K>Guest</K>}
+            {i.isFlameLord && <Badge tone="madder">Flame Lord</Badge>}
+            {i.isProtagonist && <Badge tone="madder">Protagonist</Badge>}
+            {i.isGuest && <Badge>Guest</Badge>}
             {i.faction && <span>{i.faction}</span>}
-            {i.gender && <span>{$e(i.gender)}</span>}
+            {i.gender && <span>{capitalize(i.gender)}</span>}
             {i.startingClass && (
               <span>
                 {'Starts as '}
-                <Ae type="class" id={i.startingClass}>
+                <RecordLink type="class" id={i.startingClass}>
                   {i.startingClassName}
-                </Ae>
+                </RecordLink>
                 {i.startingLevel ? `, level ${i.startingLevel}` : ''}
               </span>
             )}
-            {i.canRide === false && <K tone="weld">Can't ride</K>}
+            {i.canRide === false && <Badge tone="weld">Can't ride</Badge>}
           </p>
           {i.personalAbility && (
             <p className="mt-3 max-w-[70ch]">
@@ -92,10 +97,10 @@ function Comp_ek({ id: e }) {
             <span className="text-sm text-ink-soft">
               {r?.final != null ? `Consensus ${r.final.toFixed(2)}` : 'Not ranked yet'}
             </span>
-            <Gt tier={r?.finalTier ?? null} size="lg" />
+            <TierBadge tier={r?.finalTier ?? null} size="lg" />
           </div>
-          <Ic k={`characters:${i.id}`} label={i.name} />
-          <Uc type="characters" id={i.id} />
+          <FavoriteButton k={`characters:${i.id}`} label={i.name} />
+          <VerifiedToggle type="characters" id={i.id} />
         </div>
       </div>
       <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_340px] gap-10">
@@ -109,11 +114,11 @@ function Comp_ek({ id: e }) {
         <aside className="min-w-0">
           <Comp_m2 ch={i} />
           <Comp_b2 ch={i} />
-          <P title="Likes">
+          <Section title="Likes">
             {i.likes?.length ? (
               <p className="text-ink-soft">{i.likes.join(', ')}</p>
             ) : (
-              <Pe v={null} />
+              <Value v={null} />
             )}
             {i.birthday && (
               <p className="mt-2 text-sm text-ink-soft">
@@ -121,10 +126,10 @@ function Comp_ek({ id: e }) {
                 {h2(i.birthday)}; birthday gifts always count as really liked.
               </p>
             )}
-          </P>
+          </Section>
           <Comp_y2 ch={i} />
           {(i.notes || i.conflicts != null) && (
-            <P title="Data notes">
+            <Section title="Data notes">
               {i.notes && <p className="text-sm text-ink-soft">{i.notes}</p>}
               {i.conflicts != null && (
                 <p className="mt-2 text-sm text-weld">
@@ -132,15 +137,15 @@ function Comp_ek({ id: e }) {
                   {typeof i.conflicts == 'string' ? i.conflicts : JSON.stringify(i.conflicts)}
                 </p>
               )}
-            </P>
+            </Section>
           )}
-          <P title="Your notes">
-            <Hc
+          <Section title="Your notes">
+            <NotesField
               k={`characters:${i.id}`}
               placeholder={`Builds, plans, what happened to ${i.name} on your run\u2026`}
             />
-          </P>
-          <P title="Sources">
+          </Section>
+          <Section title="Sources">
             <Comp_mi sources={i.sources} />
             {i.portrait && (
               <p className="mt-2 text-xs text-ink-faint">
@@ -154,7 +159,7 @@ function Comp_ek({ id: e }) {
                 Edit this record
               </Comp_le>
             </p>
-          </P>
+          </Section>
         </aside>
       </div>
     </>
@@ -162,19 +167,19 @@ function Comp_ek({ id: e }) {
 }
 export { Comp_ek as ek };
 function Comp_c2({ ch: e }) {
-  let { data: t } = I(),
+  let { data: t } = useApp(),
     [a, s] = (0, useState)(''),
     [i, r] = (0, useState)(''),
     n = t.classes.find((d) => d.id === a) ?? null,
     l = t.mounts.find((d) => d.id === i) ?? null,
-    c = cn(e, n, l),
+    c = getGrowthBreakdown(e, n, l),
     u = c.every((d) => d.total != null) ? c.reduce((d, o) => d + (o.total ?? 0), 0) : null;
   return (
-    <P
+    <Section
       title="Growth rates"
       aside={
         <span className="flex flex-wrap gap-3">
-          <Ot label="In class" value={a} onChange={s}>
+          <SelectField label="In class" value={a} onChange={s}>
             <option value="">Personal only</option>
             {t.classes
               .filter((d) => !d.enemyOnly)
@@ -183,15 +188,15 @@ function Comp_c2({ ch: e }) {
                   {d.name}
                 </option>
               ))}
-          </Ot>
-          <Ot label="Mount" value={i} onChange={r}>
+          </SelectField>
+          <SelectField label="Mount" value={i} onChange={r}>
             <option value="">None</option>
             {t.mounts.map((d) => (
               <option value={d.id} key={d.id}>
                 {d.name}
               </option>
             ))}
-          </Ot>
+          </SelectField>
         </span>
       }
     >
@@ -200,8 +205,8 @@ function Comp_c2({ ch: e }) {
           <div className="grid grid-cols-[3rem_1fr] items-center gap-x-3 gap-y-1.5">
             {c.map((d) => (
               <div className="contents" key={d.stat}>
-                <span className="text-sm text-ink-soft">{ft[d.stat]}</span>
-                <Hw
+                <span className="text-sm text-ink-soft">{STAT_LABELS[d.stat]}</span>
+                <GrowthBar
                   base={d.character}
                   cls={d.cls}
                   mount={d.mount}
@@ -251,11 +256,11 @@ function Comp_c2({ ch: e }) {
           {" aren't published yet. Add them in the data editor once you have them."}
         </p>
       )}
-    </P>
+    </Section>
   );
 }
 function Xw({ stats: e, bonuses: t }) {
-  let { data: a } = I();
+  let { data: a } = useApp();
   return (
     <table className="w-full text-center text-sm">
       <thead>
@@ -273,7 +278,7 @@ function Xw({ stats: e, bonuses: t }) {
             let i = t?.[s.id];
             return (
               <td className="py-1" key={s.id}>
-                <Pe v={e[s.id] ?? null} />
+                <Value v={e[s.id] ?? null} />
                 {i ? <span className="text-sm text-moss">+{i}</span> : null}
               </td>
             );
@@ -295,7 +300,7 @@ function Comp_u2({ ch: e }) {
         : null),
     s = t.guestStats;
   return (
-    <P
+    <Section
       title="Base stats"
       aside={
         e.baseStats && a
@@ -317,12 +322,12 @@ function Comp_u2({ ch: e }) {
           <Xw stats={s.stats} bonuses={s.bonuses} />
         </div>
       )}
-    </P>
+    </Section>
   );
 }
 function Comp_d2({ ch: e }) {
-  let { data: t, profile: a } = I(),
-    s = fn(a, a.route, e.id).ranks,
+  let { data: t, profile: a } = useApp(),
+    s = getRosterUnit(a, a.route, e.id).ranks,
     i = new Set(e.passives ?? []),
     r = (b) =>
       t.abilities
@@ -342,21 +347,21 @@ function Comp_d2({ ch: e }) {
     d = (0, useMemo)(() => new Map(t.combatArts.map((b) => [b.id, b])), [t.combatArts]);
   if (!n.length)
     return (
-      <P title="Skill ladders">
+      <Section title="Skill ladders">
         <p className="text-ink-soft">
           {'No learnset recorded for '}
           {e.name}
           {' yet.'}
         </p>
-      </P>
+      </Section>
     );
-  let o = El(e, l, t.meta.ranks),
+  let o = getLearnsetSteps(e, l, t.meta.ranks),
     m = r(l),
     f = s[l],
     g = f ? t.meta.ranks.indexOf(f) : -1,
     y = (b) => g >= 0 && b != null && t.meta.ranks.indexOf(b) <= g;
   return (
-    <P
+    <Section
       title="Skill ladders"
       aside={
         f ? (
@@ -376,7 +381,7 @@ function Comp_d2({ ch: e }) {
             type="button"
             aria-selected={l === b.id}
             onClick={() => c(b.id)}
-            className={H(
+            className={classNames(
               'rounded-md px-3 py-1 text-sm',
               l === b.id ? 'bg-ink text-cloth' : 'bg-cloth text-ink-soft hover:text-ink',
             )}
@@ -396,7 +401,7 @@ function Comp_d2({ ch: e }) {
             w = p?.name ?? v?.name ?? b.id;
           return (
             <li
-              className={H(
+              className={classNames(
                 'grid grid-cols-[3rem_minmax(0,1fr)_auto] items-baseline gap-3 px-3 py-2',
                 y(b.rank) && 'bg-moss-soft/40',
               )}
@@ -448,17 +453,17 @@ function Comp_d2({ ch: e }) {
               <span className="text-xs">
                 {y(b.rank) && (
                   <span className="mr-1">
-                    <K tone="moss">Learned</K>
+                    <Badge tone="moss">Learned</Badge>
                   </span>
                 )}
                 {b.confirmedBy?.length ? (
-                  <K tone="moss" title={b.confirmedBy.join(', ')}>
+                  <Badge tone="moss" title={b.confirmedBy.join(', ')}>
                     Confirmed
-                  </K>
+                  </Badge>
                 ) : b.status === 'verified' ? (
-                  <K tone="moss">Verified</K>
+                  <Badge tone="moss">Verified</Badge>
                 ) : b.status === 'unverified' ? (
-                  <K tone="warn">Unverified</K>
+                  <Badge tone="warn">Unverified</Badge>
                 ) : null}
               </span>
             </li>
@@ -466,7 +471,7 @@ function Comp_d2({ ch: e }) {
         })}
         {m.map((b) => (
           <li
-            className={H(
+            className={classNames(
               'grid grid-cols-[3rem_minmax(0,1fr)_auto] items-baseline gap-3 px-3 py-2',
               y(b.rank) && 'bg-moss-soft/40',
             )}
@@ -483,10 +488,10 @@ function Comp_d2({ ch: e }) {
               <span className="font-medium text-ink">{b.name}</span>
               {b.unitType && (
                 <span className="ml-2">
-                  <K tone="woad">
+                  <Badge tone="woad">
                     {tk[b.unitType]}
                     {' only'}
-                  </K>
+                  </Badge>
                 </span>
               )}
               <span className="block text-sm text-ink-faint">{_f(b.effect)}</span>
@@ -494,10 +499,10 @@ function Comp_d2({ ch: e }) {
             <span className="text-xs">
               {y(b.rank) && (
                 <span className="mr-1">
-                  <K tone="moss">Learned</K>
+                  <Badge tone="moss">Learned</Badge>
                 </span>
               )}
-              <K>Passive</K>
+              <Badge>Passive</Badge>
             </span>
           </li>
         ))}
@@ -513,15 +518,15 @@ function Comp_d2({ ch: e }) {
         {'Ranks: '}
         {t.meta.ranks.join(' ')}. A “?” means the source lists the unlock without a rank.
       </p>
-    </P>
+    </Section>
   );
 }
 function Comp_m2({ ch: e }) {
   return (
-    <P title="Where to recruit">
+    <Section title="Where to recruit">
       {e.recruitment ? (
         <ul className="space-y-2">
-          {Object.entries(Z).map(([t, a]) => {
+          {Object.entries(ROUTE_NAMES).map(([t, a]) => {
             let s = e.recruitment?.[t];
             return (
               <li className="rounded-md border border-thread bg-cloth px-3 py-2 text-sm" key={t}>
@@ -552,7 +557,7 @@ function Comp_m2({ ch: e }) {
           {e.isGuest ? "Guest combatant; can't be recruited." : 'Not recorded.'}
         </p>
       )}
-    </P>
+    </Section>
   );
 }
 var f2 = [
@@ -574,7 +579,7 @@ function h2(e) {
   return t && a ? `${f2[t - 1]} ${a}` : e;
 }
 function Comp_p2({ ch: e }) {
-  let { data: t } = I(),
+  let { data: t } = useApp(),
     a = (r) => t.meta.skills.find((n) => n.id === r)?.name ?? r,
     { strengths: s, weaknesses: i } = e.skills;
   return !s && !i ? null : (
@@ -583,16 +588,16 @@ function Comp_p2({ ch: e }) {
       title={e.skillConflicts ?? undefined}
     >
       {s?.map((r) => (
-        <K tone="moss" title="Strength: faster skill growth" key={r}>
+        <Badge tone="moss" title="Strength: faster skill growth" key={r}>
           {'\u25B2 '}
           {a(r)}
-        </K>
+        </Badge>
       ))}
       {i?.map((r) => (
-        <K tone="madder" title="Weakness: slower skill growth" key={r}>
+        <Badge tone="madder" title="Weakness: slower skill growth" key={r}>
           {'\u25BC '}
           {a(r)}
-        </K>
+        </Badge>
       ))}
       {i && !i.length && <span className="text-ink-faint">No weaknesses</span>}
     </p>
@@ -622,16 +627,16 @@ var g2 = [
 var yf = new Set(['infantry', 'riding', 'flying', 'heavyArmor', 'authority']);
 var _f = (e) => e?.replace(/^\((Infantry|Cavalry|Flying|Armored)\)\s*/, '');
 function Comp_v2({ ch: e }) {
-  let { data: t, profile: a } = I(),
+  let { data: t, profile: a } = useApp(),
     s = e,
-    i = fn(a, a.route, e.id).ranks,
+    i = getRosterUnit(a, a.route, e.id).ranks,
     r = t.meta.ranks,
     n = new Set(s.passives ?? []),
     l = (g, y) => !!g && !!y && !!i[g] && r.indexOf(i[g]) >= r.indexOf(y),
     c = (g) => (g.rank ? r.indexOf(g.rank) : 99),
     u = new Set(e.skills.strengths ?? []),
     d = new Set(e.skills.weaknesses ?? []),
-    o = (g) => (g === 'general' ? 'General' : (nt[g] ?? g)),
+    o = (g) => (g === 'general' ? 'General' : (SKILL_LABELS[g] ?? g)),
     m = g2
       .map((g) => {
         let y = t.abilities
@@ -647,21 +652,21 @@ function Comp_v2({ ch: e }) {
     f = (g) => (
       <>
         {g.unitType && (
-          <K tone="woad">
+          <Badge tone="woad">
             {tk[g.unitType]}
             {' only'}
-          </K>
+          </Badge>
         )}
         {g.rank && <span className="ml-1 text-xs text-ink-faint">{g.rank}</span>}
         {l(g.skill, g.rank) && (
           <span className="ml-1">
-            <K tone="moss">Learned</K>
+            <Badge tone="moss">Learned</Badge>
           </span>
         )}
       </>
     );
   return (
-    <P
+    <Section
       title="Passive skills"
       aside={
         <Comp_le to="/magic/passives" className="underline">
@@ -675,7 +680,7 @@ function Comp_v2({ ch: e }) {
             <span className="text-sm text-ink-soft">Personal</span>
             <span>
               <span className="font-medium text-ink">{e.personalAbility.name}</span>{' '}
-              <K tone="weld">Always on</K>
+              <Badge tone="weld">Always on</Badge>
               {e.personalAbility.effect && (
                 <span className="block text-sm text-ink-soft">{e.personalAbility.effect}</span>
               )}
@@ -725,7 +730,7 @@ function Comp_v2({ ch: e }) {
               <ul className="space-y-1">
                 {y.map((h) => (
                   <li
-                    className={H(
+                    className={classNames(
                       'rounded-md px-2 py-1 text-sm',
                       l(h.skill, h.rank) && 'bg-moss-soft/40',
                     )}
@@ -769,19 +774,19 @@ function Comp_v2({ ch: e }) {
           ? "Confirmed passives come from Game8's list for this unit, which is partial. Infantry, Riding, Flying and Heavy Armor groups follow the game's own class tags; Authority grouping is inferred except for Rein. No source publishes the rank for unit-specific passives yet."
           : `${e.name}'s skill passive list isn't published yet; the groups above show every passive of each class type.`}
       </p>
-    </P>
+    </Section>
   );
 }
 function Comp_b2({ ch: e }) {
-  let { data: t } = I(),
+  let { data: t } = useApp(),
     a = t.blazeArts.filter((s) => s.character === e.id);
   return a.length ? (
-    <P title="Blaze Arts" aside="Cost in Blaze gauge points">
+    <Section title="Blaze Arts" aside="Cost in Blaze gauge points">
       <ul className="space-y-2 text-sm">
         {a.map((s) => (
           <li key={s.id}>
             <span className="font-medium text-ink">{s.name}</span>
-            <span className="ml-2 text-ink-faint">{xf(s)}</span>
+            <span className="ml-2 text-ink-faint">{formatBlazeArtCost(s)}</span>
             {s.effect && <span className="block text-ink-soft">{s.effect}</span>}
             {s.unlock && (
               <span className="block text-xs text-ink-faint">
@@ -792,7 +797,7 @@ function Comp_b2({ ch: e }) {
           </li>
         ))}
       </ul>
-    </P>
+    </Section>
   ) : null;
 }
 function Comp_w2({ ch: e }) {
@@ -804,7 +809,7 @@ function Comp_w2({ ch: e }) {
       update: r,
       profile: n,
       updateProfile: l,
-    } = I(),
+    } = useApp(),
     [c, u] = (0, useState)(null),
     [d, o] = (0, useState)(false),
     m = (0, useMemo)(
@@ -813,7 +818,7 @@ function Comp_w2({ ch: e }) {
     ),
     f = (0, useMemo)(
       () =>
-        Lc(e, t.classes, {
+        rankClassesForCharacter(e, t.classes, {
           classConsensus: s,
           votes: m,
           overrides: {
@@ -828,7 +833,7 @@ function Comp_w2({ ch: e }) {
     b = f.some((p) => p.partial),
     h = new Map(t.classes.map((p) => [p.id, p]));
   return (
-    <P
+    <Section
       title="Best classes"
       aside={
         <label className="inline-flex items-center gap-2">
@@ -872,9 +877,9 @@ function Comp_w2({ ch: e }) {
                     {e.recommendedPath.byTier[p].map((w, A) => (
                       <span key={w}>
                         {A ? ' or ' : ''}
-                        <Ae type="class" id={w}>
+                        <RecordLink type="class" id={w}>
                           {h.get(w)?.name ?? w}
-                        </Ae>
+                        </RecordLink>
                       </span>
                     ))}
                   </span>
@@ -889,9 +894,9 @@ function Comp_w2({ ch: e }) {
           {g.map((p, v) => (
             <span key={p}>
               {v ? ' \u2192 ' : ''}
-              <Ae type="class" id={p}>
+              <RecordLink type="class" id={p}>
                 {h.get(p)?.name ?? p}
-              </Ae>
+              </RecordLink>
             </span>
           ))}{' '}
           <button
@@ -914,10 +919,10 @@ function Comp_w2({ ch: e }) {
       <ol className="divide-y divide-thread/70 rounded-lg border border-thread bg-cloth">
         {y.map((p, v) => {
           let w = h.get(p.classId),
-            A = Cl(w, t.meta.ranks),
+            A = getExamDifficulty(w, t.meta.ranks),
             C = c === p.classId;
           return (
-            <li className={H(p.blocked && 'opacity-55')} key={p.classId}>
+            <li className={classNames(p.blocked && 'opacity-55')} key={p.classId}>
               <button
                 type="button"
                 onClick={() => u(C ? null : p.classId)}
@@ -925,18 +930,21 @@ function Comp_w2({ ch: e }) {
                 className="grid w-full grid-cols-[2rem_2rem_minmax(0,1fr)_auto_auto] items-center gap-3 px-3 py-2 text-left hover:bg-cloth-2"
               >
                 <span className="tabular text-sm text-ink-faint">{p.blocked ? '' : v + 1}</span>
-                <Gt tier={p.tier} size="sm" />
+                <TierBadge tier={p.tier} size="sm" />
                 <span className="min-w-0">
                   <span className="font-medium text-ink">{w.name}</span>
-                  <span className="ml-2 text-sm text-ink-soft">{$e(w.tier)}</span>
+                  <span className="ml-2 text-sm text-ink-soft">{capitalize(w.tier)}</span>
                   {p.blocked && <span className="ml-2 text-sm text-madder">{p.blocked}</span>}
                   {p.votes.length > 0 && (
-                    <K tone="woad" title={p.votes.map((B) => `${B.source}: ${B.text}`).join('; ')}>
+                    <Badge
+                      tone="woad"
+                      title={p.votes.map((B) => `${B.source}: ${B.text}`).join('; ')}
+                    >
                       Guide pick
-                    </K>
+                    </Badge>
                   )}
-                  {g.includes(w.id) && <K tone="madder">Pinned</K>}
-                  {p.override && <K tone="weld">Your score</K>}
+                  {g.includes(w.id) && <Badge tone="madder">Pinned</Badge>}
+                  {p.override && <Badge tone="weld">Your score</Badge>}
                 </span>
                 <span
                   className="text-sm text-ink-soft"
@@ -999,7 +1007,7 @@ function Comp_w2({ ch: e }) {
         })}
       </ol>
       {b && <p className="mt-2 text-sm text-ink-faint">* partial data</p>}
-    </P>
+    </Section>
   );
 }
 function Comp_k2({ r: e, chName: t, className: a, onPin: s, pinned: i, onOverride: r }) {
@@ -1048,22 +1056,20 @@ function Comp_k2({ r: e, chName: t, className: a, onPin: s, pinned: i, onOverrid
         <p className="mt-3 text-ink-soft">
           {a}
           {' leans on '}
-          {o.map(([m, f]) => `${ft[m] ?? m} ${Math.round(f * 100)}%`).join(', ')}
+          {o.map(([m, f]) => `${STAT_LABELS[m] ?? m} ${Math.round(f * 100)}%`).join(', ')}
           {'. '}
           {t}'s effective growths here:{' '}
-          {za
-            .map((m) => {
-              let f = e.growths.find((g) => g.stat === m);
-              return `${ft[m]} ${f.total ?? '\u2013'}`;
-            })
-            .join(', ')}
+          {GROWTH_STATS.map((m) => {
+            let f = e.growths.find((g) => g.stat === m);
+            return `${STAT_LABELS[m]} ${f.total ?? '\u2013'}`;
+          }).join(', ')}
           .
         </p>
       </div>
       <div className="space-y-2">
         <Comp_ge onClick={s}>{i ? 'Unpin from my path' : 'Pin to my path'}</Comp_ge>
         <div className="flex items-center gap-2">
-          <Ce
+          <TextInput
             type="number"
             min={0}
             max={5}
@@ -1078,7 +1084,7 @@ function Comp_k2({ r: e, chName: t, className: a, onPin: s, pinned: i, onOverrid
             Set my score
           </Comp_ge>
         </div>
-        <Ce
+        <TextInput
           value={c}
           onChange={(m) => u(m.target.value)}
           placeholder="Why (optional)"
@@ -1095,13 +1101,13 @@ function Comp_k2({ r: e, chName: t, className: a, onPin: s, pinned: i, onOverrid
   );
 }
 function Comp_y2({ ch: e }) {
-  let { data: t, profile: a } = I(),
-    s = tr(t, e.id),
-    i = ar(t, e.id);
+  let { data: t, profile: a } = useApp(),
+    s = getSupportPartners(t, e.id),
+    i = getGiftPreferences(t, e.id);
   if (!s.length && !i.liked.length && !i.unsure.length) return null;
   let r = (n) => t.characters.find((l) => l.id === n)?.name ?? n;
   return (
-    <P
+    <Section
       title="Supports and gifts"
       aside={
         <Comp_le to={`/supports?c=${e.id}`} className="underline">
@@ -1141,6 +1147,6 @@ function Comp_y2({ ch: e }) {
           <span className="text-ink-soft">{i.disliked.map((n) => n.name).join(', ')}</span>
         </p>
       )}
-    </P>
+    </Section>
   );
 }

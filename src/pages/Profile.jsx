@@ -1,11 +1,19 @@
 import { useRef, useState } from 'react';
 
-import { Ce, De, K, Ot, P, ge as Comp_ge, ve as Comp_ve } from '../components/ui';
-import { H } from '../lib/format';
-import { Z } from '../lib/labels';
-import { $c } from '../lib/routeState';
-import { Ea, af, ln, xc } from '../lib/userState';
-import { I } from '../state/AppProvider';
+import {
+  TextInput,
+  SegmentedControl,
+  Badge,
+  SelectField,
+  Section,
+  Button as Comp_ge,
+  PageHeader as Comp_ve,
+} from '../components/ui';
+import { classNames } from '../lib/format';
+import { ROUTE_NAMES } from '../lib/labels';
+import { switchRoute } from '../lib/routeState';
+import { ROUTE_IDS, isUserStateBackup, normalizeUserState, createProfile } from '../lib/userState';
+import { useApp } from '../state/AppProvider';
 var Af = 'fortunes-weave-backup.json';
 function kk(e) {
   return JSON.stringify(
@@ -93,7 +101,7 @@ export function Sk() {
       snapshots: n,
       restore: l,
       hidden: c,
-    } = I(),
+    } = useApp(),
     u = (0, useRef)(null),
     [d, o] = (0, useState)(null),
     [m, f] = (0, useState)(false),
@@ -118,10 +126,10 @@ export function Sk() {
     h = async (v) => {
       try {
         let w = JSON.parse(await v.text());
-        if (!af(w)) throw new Error("not a Fortune's Weave Companion backup");
+        if (!isUserStateBackup(w)) throw new Error("not a Fortune's Weave Companion backup");
         if (!confirm('Replace everything on this device with that backup?')) return;
         (l(
-          ln({
+          normalizeUserState({
             ...w,
             backup: {
               ...w.backup,
@@ -150,10 +158,10 @@ export function Sk() {
             o('Pushed to your private gist.'));
         } else {
           let w = await xk(e);
-          if (!af(w)) throw new Error("the gist doesn't hold a backup");
+          if (!isUserStateBackup(w)) throw new Error("the gist doesn't hold a backup");
           if (!confirm("Replace this device's data with the gist's copy?")) return;
           (l(
-            ln({
+            normalizeUserState({
               ...w,
               backup: {
                 ...w.backup,
@@ -179,12 +187,12 @@ export function Sk() {
       />
       <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_380px] gap-10">
         <div className="min-w-0">
-          <P
+          <Section
             title="Playthroughs"
             aside={
               <Comp_ge
                 onClick={() => {
-                  let v = xc(`Run ${e.profiles.length + 1}`, a.route);
+                  let v = createProfile(`Run ${e.profiles.length + 1}`, a.route);
                   t((w) => ({
                     ...w,
                     profiles: [...w.profiles, v],
@@ -199,7 +207,7 @@ export function Sk() {
             <ul className="space-y-2">
               {e.profiles.map((v) => (
                 <li
-                  className={H(
+                  className={classNames(
                     'flex items-center justify-between gap-3 rounded-md border px-3 py-2',
                     v.id === a.id ? 'border-ink bg-cloth' : 'border-thread',
                   )}
@@ -217,7 +225,7 @@ export function Sk() {
                   >
                     <span className="font-medium">{v.name}</span>{' '}
                     <span className="text-sm text-ink-soft">
-                      {Z[v.route]}
+                      {ROUTE_NAMES[v.route]}
                       {', '}
                       {v.difficulty === 'hard'
                         ? 'Hard'
@@ -229,7 +237,7 @@ export function Sk() {
                     </span>
                   </button>
                   {v.id === a.id ? (
-                    <K tone="moss">Active</K>
+                    <Badge tone="moss">Active</Badge>
                   ) : (
                     <button
                       type="button"
@@ -248,12 +256,12 @@ export function Sk() {
                 </li>
               ))}
             </ul>
-          </P>
-          <P title="This playthrough">
+          </Section>
+          <Section title="This playthrough">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <label className="block text-sm text-ink-soft">
                 Name
-                <Ce
+                <TextInput
                   value={a.name}
                   onChange={(v) =>
                     s((w) => ({
@@ -264,16 +272,20 @@ export function Sk() {
                   className="mt-1 block w-full"
                 />
               </label>
-              <Ot label="Playing as" value={a.route} onChange={(v) => s((w) => $c(w, v))}>
-                {Ea.map((v) => (
+              <SelectField
+                label="Playing as"
+                value={a.route}
+                onChange={(v) => s((w) => switchRoute(w, v))}
+              >
+                {ROUTE_IDS.map((v) => (
                   <option value={v} key={v}>
-                    {Z[v]}
+                    {ROUTE_NAMES[v]}
                   </option>
                 ))}
-              </Ot>
+              </SelectField>
               <div className="flex items-center gap-2 text-sm text-ink-soft">
                 Difficulty
-                <De
+                <SegmentedControl
                   label="Difficulty"
                   value={a.difficulty}
                   onChange={(v) =>
@@ -291,7 +303,7 @@ export function Sk() {
               </div>
               <div className="flex items-center gap-2 text-sm text-ink-soft">
                 Mode
-                <De
+                <SegmentedControl
                   label="Mode"
                   value={a.mode}
                   onChange={(v) =>
@@ -328,15 +340,15 @@ export function Sk() {
                 </tr>
               </thead>
               <tbody>
-                {Ea.map((v) => {
+                {ROUTE_IDS.map((v) => {
                   let w = a.progress[v],
                     A = w ? y(v, w.part) : [];
                   return (
                     <tr className="border-t border-thread/60" key={v}>
-                      <td className="py-2 font-medium">{Z[v]}</td>
+                      <td className="py-2 font-medium">{ROUTE_NAMES[v]}</td>
                       <td className="py-2">
                         <select
-                          aria-label={`${Z[v]} part`}
+                          aria-label={`${ROUTE_NAMES[v]} part`}
                           value={w?.part ?? 0}
                           onChange={(C) => {
                             let B = Number(C.target.value);
@@ -366,7 +378,7 @@ export function Sk() {
                       <td className="py-2">
                         {w && (
                           <select
-                            aria-label={`${Z[v]} chapter`}
+                            aria-label={`${ROUTE_NAMES[v]} chapter`}
                             value={w.chapter}
                             onChange={(C) => b(v, w.part, Number(C.target.value))}
                             className="max-w-[18rem] rounded border border-thread bg-cloth px-2 py-1"
@@ -382,7 +394,7 @@ export function Sk() {
                       <td className="py-2">
                         <input
                           type="checkbox"
-                          aria-label={`${Z[v]} Part I finished`}
+                          aria-label={`${ROUTE_NAMES[v]} Part I finished`}
                           checked={a.finishedRoutes.includes(v)}
                           onChange={(C) =>
                             s((B) => ({
@@ -413,14 +425,14 @@ export function Sk() {
                 className="mt-1 w-full rounded-md border border-thread bg-cloth px-3 py-2 text-ink"
               />
             </label>
-          </P>
+          </Section>
         </div>
         <aside className="min-w-0">
-          <P title="Display">
+          <Section title="Display">
             <div className="space-y-3 text-sm">
               <div className="flex items-center justify-between gap-2">
                 <span className="text-ink-soft">Spoiler shield</span>
-                <De
+                <SegmentedControl
                   label="Spoiler shield"
                   value={e.settings.spoilerMode}
                   onChange={(v) =>
@@ -451,7 +463,7 @@ export function Sk() {
               </p>
               <div className="flex items-center justify-between gap-2">
                 <span className="text-ink-soft">Theme</span>
-                <De
+                <SegmentedControl
                   label="Theme"
                   value={e.settings.theme}
                   onChange={(v) =>
@@ -497,8 +509,8 @@ export function Sk() {
                 />
               </label>
             </div>
-          </P>
-          <P title="Backup">
+          </Section>
+          <Section title="Backup">
             <p className="text-sm text-ink-soft">
               {'Last exported: '}
               {e.backup.lastExportAt
@@ -558,13 +570,13 @@ export function Sk() {
                 </ul>
               </div>
             )}
-          </P>
-          <P title="Sync with a private gist">
+          </Section>
+          <Section title="Sync with a private gist">
             <p className="text-sm text-ink-soft">
               Optional. Paste a GitHub token with only the “gist” scope; it's stored on this device
               and never included in backups.
             </p>
-            <Ce
+            <TextInput
               type="password"
               value={e.backup.gistToken ?? ''}
               onChange={(v) =>
@@ -580,7 +592,7 @@ export function Sk() {
               aria-label="GitHub token"
               className="mt-2 w-full"
             />
-            <Ce
+            <TextInput
               value={e.backup.gistId ?? ''}
               onChange={(v) =>
                 t((w) => ({
@@ -612,7 +624,7 @@ export function Sk() {
                 {new Date(e.backup.lastGistSyncAt).toLocaleString()}
               </p>
             )}
-          </P>
+          </Section>
           {d && <p className="mt-4 rounded-md bg-woad-soft px-3 py-2 text-sm">{d}</p>}
         </aside>
       </div>

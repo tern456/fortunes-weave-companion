@@ -1,5 +1,5 @@
-import { $e } from '../lib/format';
-import { nt } from '../lib/labels';
+import { capitalize } from '../lib/format';
+import { SKILL_LABELS } from '../lib/labels';
 var _2 = {
   red: '#b4383f',
   yellow: '#b8892b',
@@ -10,7 +10,7 @@ var _2 = {
 export function Kc({ group: e }) {
   return e ? (
     <span
-      title={`${$e(e)} group`}
+      title={`${capitalize(e)} group`}
       className="inline-block h-2.5 w-2.5 rounded-full align-middle"
       style={{
         background: _2[e] ?? 'var(--slate)',
@@ -20,8 +20,8 @@ export function Kc({ group: e }) {
 }
 export function sk(e) {
   if (!e.exam) return '\u2014';
-  let t = Object.entries(e.exam.skillReqs.allOf).map(([i, r]) => `${nt[i] ?? i} ${r}`),
-    a = Object.entries(e.exam.skillReqs.anyOf).map(([i, r]) => `${nt[i] ?? i} ${r}`),
+  let t = Object.entries(e.exam.skillReqs.allOf).map(([i, r]) => `${SKILL_LABELS[i] ?? i} ${r}`),
+    a = Object.entries(e.exam.skillReqs.anyOf).map(([i, r]) => `${SKILL_LABELS[i] ?? i} ${r}`),
     s = [...t, a.length ? `one of ${a.join(' / ')}` : ''].filter(Boolean);
   return s.length ? s.join(', ') : 'No skill requirement';
 }

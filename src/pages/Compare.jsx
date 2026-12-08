@@ -1,14 +1,21 @@
 import { useMemo } from 'react';
 
-import { Ae, Gt, Ot, Pe, ve as Comp_ve, ze as Comp_ze } from '../components/ui';
-import { Lc, za } from '../lib/classFit';
-import { H } from '../lib/format';
-import { Z, ft } from '../lib/labels';
-import { Ve, ct } from '../lib/router';
-import { I } from '../state/AppProvider';
+import {
+  RecordLink,
+  TierBadge,
+  SelectField,
+  Value,
+  PageHeader as Comp_ve,
+  Portrait as Comp_ze,
+} from '../components/ui';
+import { rankClassesForCharacter, GROWTH_STATS } from '../lib/classFit';
+import { classNames } from '../lib/format';
+import { ROUTE_NAMES, STAT_LABELS } from '../lib/labels';
+import { updateQuery, useRoute } from '../lib/router';
+import { useApp } from '../state/AppProvider';
 function Comp_rk() {
-  let { data: e, characterConsensus: t, classConsensus: a, full: s, user: i } = I(),
-    { query: r } = ct(),
+  let { data: e, characterConsensus: t, classConsensus: a, full: s, user: i } = useApp(),
+    { query: r } = useRoute(),
     n = (r.get('ids') ?? '').split(',').filter(Boolean).slice(0, 3),
     l = n.map((g) => e.characters.find((y) => y.id === g)).filter((g) => !!g),
     c = (0, useMemo)(
@@ -20,7 +27,7 @@ function Comp_rk() {
         new Map(
           l.map((g) => [
             g.id,
-            Lc(g, e.classes, {
+            rankClassesForCharacter(g, e.classes, {
               classConsensus: a,
               votes: c,
               overrides: i.overrides.fit,
@@ -34,7 +41,7 @@ function Comp_rk() {
     d = (g, y) => {
       let b = [...n];
       (y ? (b[g] = y) : b.splice(g, 1),
-        Ve({
+        updateQuery({
           ids: b.filter(Boolean).join(','),
         }));
     },
@@ -63,7 +70,7 @@ function Comp_rk() {
       />
       <div className="mb-6 flex flex-wrap gap-4">
         {[0, 1, 2].map((g) => (
-          <Ot label={`Unit ${g + 1}`} value={n[g] ?? ''} onChange={(y) => d(g, y)} key={g}>
+          <SelectField label={`Unit ${g + 1}`} value={n[g] ?? ''} onChange={(y) => d(g, y)} key={g}>
             <option value="">—</option>
             {e.characters
               .filter((y) => !y.isGuest)
@@ -72,7 +79,7 @@ function Comp_rk() {
                   {y.name}
                 </option>
               ))}
-          </Ot>
+          </SelectField>
         ))}
       </div>
       {l.length === 0 ? (
@@ -90,11 +97,15 @@ function Comp_rk() {
               <span className="flex items-center gap-3 px-2" key={g.id}>
                 <Comp_ze name={g.name} url={g.portrait?.url} size={56} />
                 <span>
-                  <Ae type="character" id={g.id} className="font-display text-2xl no-underline">
+                  <RecordLink
+                    type="character"
+                    id={g.id}
+                    className="font-display text-2xl no-underline"
+                  >
                     {g.name}
-                  </Ae>
+                  </RecordLink>
                   <span className="mt-1 flex items-center gap-2">
-                    <Gt size="sm" tier={t.get(g.id)?.finalTier ?? null} />
+                    <TierBadge size="sm" tier={t.get(g.id)?.finalTier ?? null} />
                     <span className="text-sm text-ink-soft">{g.startingClassName ?? ''}</span>
                   </span>
                 </span>
@@ -106,7 +117,7 @@ function Comp_rk() {
             cells={l.map((g) => (
               <span className="text-sm">
                 {g.routes.length
-                  ? g.routes.map((y) => Z[y]).join(', ')
+                  ? g.routes.map((y) => ROUTE_NAMES[y]).join(', ')
                   : (g.laterRecruitment?.text.split(' - ')[0] ?? '\u2013')}
               </span>
             ))}
@@ -120,20 +131,20 @@ function Comp_rk() {
               </span>
             ))}
           />
-          {za.map((g) => {
+          {GROWTH_STATS.map((g) => {
             let y = l.map((h) => h.growths?.[g] ?? null),
               b = o(y);
             return (
               <Comp_f
-                label={`${ft[g]} growth`}
+                label={`${STAT_LABELS[g]} growth`}
                 cells={y.map((h) => (
                   <span
-                    className={H(
+                    className={classNames(
                       'tabular',
                       h != null && h === b && l.length > 1 && 'font-semibold text-madder',
                     )}
                   >
-                    <Pe v={h} suffix={h != null ? '%' : ''} />
+                    <Value v={h} suffix={h != null ? '%' : ''} />
                   </span>
                 ))}
                 key={g}
@@ -144,7 +155,7 @@ function Comp_rk() {
             <Comp_f
               label={`Base ${g.short ?? g.name}`}
               cells={l.map((y) => (
-                <Pe v={y.baseStats?.[g.id] ?? null} />
+                <Value v={y.baseStats?.[g.id] ?? null} />
               ))}
               key={g.id}
             />
@@ -157,9 +168,9 @@ function Comp_rk() {
                   <span className="block" key={y.classId}>
                     {b + 1}
                     {'. '}
-                    <Ae type="class" id={y.classId}>
+                    <RecordLink type="class" id={y.classId}>
                       {e.classes.find((h) => h.id === y.classId)?.name}
-                    </Ae>{' '}
+                    </RecordLink>{' '}
                     <span className="text-ink-faint">{y.score?.toFixed(2)}</span>
                   </span>
                 ))}

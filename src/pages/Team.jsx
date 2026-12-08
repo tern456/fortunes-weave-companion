@@ -1,18 +1,25 @@
 import { useMemo, useState } from 'react';
 
-import { Ae, K, P, ge as Comp_ge, ve as Comp_ve, ze as Comp_ze } from '../components/ui';
-import { Tt } from '../hooks/useRouteState';
-import { Na } from '../hooks/useViewRoute';
-import { H } from '../lib/format';
-import { Z } from '../lib/labels';
-import { le as Comp_le } from '../lib/router';
-import { Tl } from '../lib/team';
+import {
+  RecordLink,
+  Badge,
+  Section,
+  Button as Comp_ge,
+  PageHeader as Comp_ve,
+  Portrait as Comp_ze,
+} from '../components/ui';
+import { useRouteState } from '../hooks/useRouteState';
+import { useViewRoute } from '../hooks/useViewRoute';
+import { classNames } from '../lib/format';
+import { ROUTE_NAMES } from '../lib/labels';
+import { Link as Comp_le } from '../lib/router';
+import { analyzeTeam } from '../lib/team';
 import { Pa } from './Roster';
-import { I } from '../state/AppProvider';
+import { useApp } from '../state/AppProvider';
 function Comp_iy() {
-  let { data: e, profile: t } = I(),
-    a = Na(),
-    { state: s, update: i, updateUnit: r } = Tt(a),
+  let { data: e, profile: t } = useApp(),
+    a = useViewRoute(),
+    { state: s, update: i, updateUnit: r } = useRouteState(a),
     [n, l] = (0, useState)(''),
     c = a === 'theodora' ? 14 : 13,
     u = s.team.filter((p) => e.characters.some((v) => v.id === p)),
@@ -25,7 +32,7 @@ function Comp_iy() {
         cls: A ? (e.classes.find((C) => C.id === A) ?? null) : null,
       };
     }),
-    o = (0, useMemo)(() => Tl(d, e), [d, e]),
+    o = (0, useMemo)(() => analyzeTeam(d, e), [d, e]),
     m = (p) => e.characters.find((v) => v.id === p)?.name ?? p,
     f = [...new Set([a, ...s.recruited, ...Object.keys(s.roster)])].filter((p) =>
       e.characters.some((v) => v.id === p),
@@ -49,13 +56,13 @@ function Comp_iy() {
     <>
       <Comp_ve
         title="Team analyzer"
-        sub={`Checks weapon and magic coverage, healing, mobility and armor for the team you plan to take, and flags the gaps. Part II deploys ${c} on ${Z[a]}'s Path.`}
+        sub={`Checks weapon and magic coverage, healing, mobility and armor for the team you plan to take, and flags the gaps. Part II deploys ${c} on ${ROUTE_NAMES[a]}'s Path.`}
       >
         <Pa route={a} />
       </Comp_ve>
       <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_380px]">
         <div className="min-w-0">
-          <P
+          <Section
             title={`Team (${u.length})`}
             aside={
               <span className="flex flex-wrap items-center gap-2">
@@ -80,9 +87,9 @@ function Comp_iy() {
                   return (
                     <li className="flex flex-wrap items-center gap-3 px-3 py-2" key={p.ch.id}>
                       <Comp_ze name={p.ch.name} url={p.ch.portrait?.url} size={32} />
-                      <Ae type="character" id={p.ch.id} className="min-w-24 font-medium">
+                      <RecordLink type="character" id={p.ch.id} className="min-w-24 font-medium">
                         {p.ch.name}
-                      </Ae>
+                      </RecordLink>
                       <select
                         aria-label={`${p.ch.name}'s class`}
                         value={p.cls?.id ?? ''}
@@ -155,10 +162,10 @@ function Comp_iy() {
               Class changes here set the unit's planned class on the roster, so the planner and
               projection follow.
             </p>
-          </P>
+          </Section>
         </div>
         <aside className="min-w-0">
-          <P title="Gaps">
+          <Section title="Gaps">
             {u.length === 0 ? (
               <p className="text-sm text-ink-soft">Nothing to check yet.</p>
             ) : o.gaps.length === 0 ? (
@@ -167,7 +174,7 @@ function Comp_iy() {
               <ul className="space-y-2 text-sm">
                 {o.gaps.map((p) => (
                   <li
-                    className={H(
+                    className={classNames(
                       'rounded-md border px-3 py-2',
                       p.level === 'warn'
                         ? 'border-madder/40 bg-madder-soft/40'
@@ -180,10 +187,10 @@ function Comp_iy() {
                 ))}
               </ul>
             )}
-          </P>
-          <P title="Movement">
+          </Section>
+          <Section title="Movement">
             <Comp_kS m={o.movement} />
-          </P>
+          </Section>
         </aside>
       </div>
       {u.length > 0 && (
@@ -210,7 +217,7 @@ function Comp_iy() {
 export { Comp_iy as iy };
 function Df({ title: e, rows: t, name: a }) {
   return (
-    <P title={e}>
+    <Section title={e}>
       <ul className="space-y-1.5 text-sm">
         {t.map((s) => (
           <li className="grid grid-cols-[10rem_1fr] gap-2" key={s.key}>
@@ -218,12 +225,12 @@ function Df({ title: e, rows: t, name: a }) {
               {s.label} <span className="tabular text-ink-faint">{s.ids.length}</span>
             </span>
             <span className="text-ink-soft">
-              {s.ids.length ? s.ids.map(a).join(', ') : <K tone="madder">None</K>}
+              {s.ids.length ? s.ids.map(a).join(', ') : <Badge tone="madder">None</Badge>}
             </span>
           </li>
         ))}
       </ul>
-    </P>
+    </Section>
   );
 }
 function Comp_kS({ m: e }) {
@@ -271,7 +278,7 @@ function Comp_kS({ m: e }) {
       <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm text-ink-soft">
         {t.map((a) => (
           <li className="flex items-center gap-1.5" key={a.k}>
-            <span className={H('inline-block h-2.5 w-2.5 rounded-sm', a.cls)} />
+            <span className={classNames('inline-block h-2.5 w-2.5 rounded-sm', a.cls)} />
             {a.label} {Math.round(e[a.k] * 100)}%
           </li>
         ))}

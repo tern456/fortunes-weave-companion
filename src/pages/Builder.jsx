@@ -1,18 +1,42 @@
 import { useMemo, useState } from 'react';
 
-import { Ae, Ce, De, K, ge as Comp_ge, ve as Comp_ve, ze as Comp_ze } from '../components/ui';
-import { H } from '../lib/format';
-import { Z } from '../lib/labels';
-import { Ac, Ba, Bc, Cc, Ec, Sw, Xi, _w, lf, li, nf, on, rf, xw, yw } from '../lib/recruitment';
-import { Vc } from '../lib/routeState';
-import { St } from '../lib/router';
-import { I } from '../state/AppProvider';
+import {
+  RecordLink,
+  TextInput,
+  SegmentedControl,
+  Badge,
+  Button as Comp_ge,
+  PageHeader as Comp_ve,
+  Portrait as Comp_ze,
+} from '../components/ui';
+import { classNames } from '../lib/format';
+import { ROUTE_NAMES } from '../lib/labels';
+import {
+  getRecruitmentRequirement,
+  getRecruitingLords,
+  isFixedRouteMember,
+  canRecruitOnRoute,
+  getFixedRouteMembers,
+  autoAssignRoutes,
+  getRouteCapacity,
+  getLateJoiningCharacters,
+  getPlacementSummary,
+  FLAME_LORD_IDS,
+  assignToRoute,
+  getRouteMembers,
+  describeRecruitmentRequirement,
+  removeFromRoute,
+  getPlannableCharacters,
+} from '../lib/recruitment';
+import { updateRouteState } from '../lib/routeState';
+import { navigate } from '../lib/router';
+import { useApp } from '../state/AppProvider';
 export function Ek() {
-  let { data: e, full: t, profile: a, updateProfile: s } = I(),
+  let { data: e, full: t, profile: a, updateProfile: s } = useApp(),
     i = a.routePlan,
-    r = (0, useMemo)(() => yw(e), [e]),
-    n = (0, useMemo)(() => _w(e), [e]),
-    l = lf(i, r),
+    r = (0, useMemo)(() => getPlannableCharacters(e), [e]),
+    n = (0, useMemo)(() => getLateJoiningCharacters(e), [e]),
+    l = getPlacementSummary(i, r),
     [c, u] = (0, useState)(null),
     [d, o] = (0, useState)(null),
     [m, f] = (0, useState)(null),
@@ -30,38 +54,48 @@ export function Ek() {
           text: `${E.name} is a Flame Lord and only leads their own route.`,
           tone: 'bad',
         });
-      if (Bc(r, E.id, M))
+      if (isFixedRouteMember(r, E.id, M))
         return f({
-          text: `${E.name} is already on ${Z[M]}'s Path: they join automatically.`,
+          text: `${E.name} is already on ${ROUTE_NAMES[M]}'s Path: they join automatically.`,
           tone: 'ok',
         });
-      let j = nf(i, E, M, O);
+      let j = assignToRoute(i, E, M, O);
       if (j.error)
         return f({
           text: j.error,
           tone: 'bad',
         });
-      (!(i[M] ?? []).includes(E.id) && on(i, M, r).length >= Xi(M)
+      (!(i[M] ?? []).includes(E.id) && getRouteMembers(i, M, r).length >= getRouteCapacity(M)
         ? f({
-            text: `${Z[M]}'s team is past ${Xi(M)}, the Part II deployment limit.`,
+            text: `${ROUTE_NAMES[M]}'s team is past ${getRouteCapacity(M)}, the Part II deployment limit.`,
             tone: 'bad',
           })
         : f({
-            text: `${E.name} \u2192 ${Z[M]}'s Path.`,
+            text: `${E.name} \u2192 ${ROUTE_NAMES[M]}'s Path.`,
             tone: 'ok',
           }),
         v(() => j.plan));
     },
-    A = (E, M) => v((O) => xw(O, E, M)),
-    C = (E) => li.filter((M) => on(i, M, r).includes(E)),
-    B = r.filter((E) => !E.isFlameLord && Ba(E).every((M) => Bc(r, E.id, M))),
+    A = (E, M) => v((O) => removeFromRoute(O, E, M)),
+    C = (E) => FLAME_LORD_IDS.filter((M) => getRouteMembers(i, M, r).includes(E)),
+    B = r.filter(
+      (E) => !E.isFlameLord && getRecruitingLords(E).every((M) => isFixedRouteMember(r, E.id, M)),
+    ),
     L = r
       .filter((E) => !E.isFlameLord && !B.includes(E))
       .filter((E) =>
-        g === 'unplaced' ? C(E.id).length === 0 : g === 'few' ? Ba(E).length <= 2 : true,
+        g === 'unplaced'
+          ? C(E.id).length === 0
+          : g === 'few'
+            ? getRecruitingLords(E).length <= 2
+            : true,
       )
       .filter((E) => !b.trim() || E.name.toLowerCase().includes(b.trim().toLowerCase()))
-      .sort((E, M) => Ba(E).length - Ba(M).length || E.name.localeCompare(M.name)),
+      .sort(
+        (E, M) =>
+          getRecruitingLords(E).length - getRecruitingLords(M).length ||
+          E.name.localeCompare(M.name),
+      ),
     S = (E, M) => {
       (E.preventDefault(), o(null));
       let O =
@@ -80,7 +114,7 @@ export function Ek() {
     _ = (E) => {
       if (!c || d !== E) return '';
       let M = p(c.id);
-      return M && Cc(M, E) && !(M.isFlameLord && M.id !== E)
+      return M && canRecruitOnRoute(M, E) && !(M.isFlameLord && M.id !== E)
         ? 'ring-2 ring-[var(--moss)]'
         : 'ring-2 ring-[var(--madder)]';
     };
@@ -113,7 +147,7 @@ export function Ek() {
             aria-label="Units used"
           >
             <div
-              className={H('h-full', l.placed === l.total ? 'bg-moss' : 'bg-madder')}
+              className={classNames('h-full', l.placed === l.total ? 'bg-moss' : 'bg-madder')}
               style={{
                 width: `${(l.placed / Math.max(1, l.total)) * 100}%`,
               }}
@@ -124,7 +158,7 @@ export function Ek() {
           tone="primary"
           disabled={l.placed === l.total}
           onClick={() => {
-            let E = Sw(i, r, e);
+            let E = autoAssignRoutes(i, r, e);
             (v(() => E.plan),
               f(
                 E.leftover.length
@@ -152,14 +186,17 @@ export function Ek() {
       </div>
       <p
         aria-live="polite"
-        className={H('mb-4 min-h-6 text-sm', m?.tone === 'bad' ? 'text-madder' : 'text-moss')}
+        className={classNames(
+          'mb-4 min-h-6 text-sm',
+          m?.tone === 'bad' ? 'text-madder' : 'text-moss',
+        )}
       >
         {m?.text}
       </p>
       <div className="grid grid-cols-1 gap-8 xl:grid-cols-[300px_minmax(0,1fr)]">
         <section aria-label="Units to place" className="min-w-0">
           <div className="mb-2 flex flex-wrap items-center gap-2">
-            <De
+            <SegmentedControl
               label="Show"
               value={g}
               onChange={y}
@@ -179,7 +216,7 @@ export function Ek() {
               ]}
             />
           </div>
-          <Ce
+          <TextInput
             placeholder="Find a unit"
             aria-label="Find a unit"
             value={b}
@@ -193,7 +230,7 @@ export function Ek() {
           ) : (
             <ul className="max-h-[70vh] space-y-1 overflow-y-auto pr-1">
               {L.map((E) => {
-                let M = Ba(E),
+                let M = getRecruitingLords(E),
                   O = C(E.id);
                 return (
                   <li
@@ -213,7 +250,7 @@ export function Ek() {
                     onDragEnd={() => {
                       (u(null), o(null));
                     }}
-                    className={H(
+                    className={classNames(
                       'flex cursor-grab items-center gap-2 rounded-md border bg-cloth px-2 py-1.5',
                       O.length ? 'border-thread' : 'border-madder/40',
                     )}
@@ -223,12 +260,12 @@ export function Ek() {
                     <span className="min-w-0 flex-1">
                       <span className="block truncate text-sm font-medium text-ink">{E.name}</span>
                       <span className="block text-xs text-ink-faint">
-                        {M.length === 1 ? `Only ${Z[M[0]]}` : `${M.length} routes`}
+                        {M.length === 1 ? `Only ${ROUTE_NAMES[M[0]]}` : `${M.length} routes`}
                       </span>
                     </span>
                     <span className="flex gap-0.5">
-                      {li.map((j) => {
-                        let ae = Bc(r, E.id, j),
+                      {FLAME_LORD_IDS.map((j) => {
+                        let ae = isFixedRouteMember(r, E.id, j),
                           Y = M.includes(j) && !ae,
                           T = O.includes(j);
                         return (
@@ -238,18 +275,18 @@ export function Ek() {
                             aria-pressed={T}
                             aria-label={
                               ae
-                                ? `Joins ${Z[j]}'s Path automatically`
-                                : `${T ? 'Remove from' : 'Add to'} ${Z[j]}'s Path`
+                                ? `Joins ${ROUTE_NAMES[j]}'s Path automatically`
+                                : `${T ? 'Remove from' : 'Add to'} ${ROUTE_NAMES[j]}'s Path`
                             }
                             title={
                               ae
-                                ? `Joins ${Z[j]}'s Path automatically`
+                                ? `Joins ${ROUTE_NAMES[j]}'s Path automatically`
                                 : Y
-                                  ? `${Z[j]}: ${rf(Ac(E, j, e), Z[j])}`
-                                  : `Can't join ${Z[j]}'s Path`
+                                  ? `${ROUTE_NAMES[j]}: ${describeRecruitmentRequirement(getRecruitmentRequirement(E, j, e), ROUTE_NAMES[j])}`
+                                  : `Can't join ${ROUTE_NAMES[j]}'s Path`
                             }
                             onClick={() => (T ? A(E.id, j) : w(E, j))}
-                            className={H(
+                            className={classNames(
                               'h-6 w-6 rounded font-display text-xs',
                               ae
                                 ? 'cursor-default bg-moss text-cloth'
@@ -261,7 +298,7 @@ export function Ek() {
                             )}
                             key={j}
                           >
-                            {Z[j][0]}
+                            {ROUTE_NAMES[j][0]}
                           </button>
                         );
                       })}
@@ -273,20 +310,20 @@ export function Ek() {
           )}
         </section>
         <div className="grid min-w-0 grid-cols-1 gap-4 md:grid-cols-2 2xl:grid-cols-4">
-          {li.map((E) => {
+          {FLAME_LORD_IDS.map((E) => {
             let M = p(E),
-              O = on(i, E, r),
-              j = new Map(Ec(r, E).map((U) => [U.id, U.why])),
-              ae = Xi(E),
+              O = getRouteMembers(i, E, r),
+              j = new Map(getFixedRouteMembers(r, E).map((U) => [U.id, U.why])),
+              ae = getRouteCapacity(E),
               Y = O.map((U) => ({
                 id: U,
                 ch: p(U),
-                req: p(U) ? Ac(p(U), E, e) : null,
+                req: p(U) ? getRecruitmentRequirement(p(U), E, e) : null,
               })),
               T = Math.max(0, ...Y.map((U) => U.req?.renown ?? 0));
             return (
               <section
-                aria-label={`${Z[E]}'s Path team`}
+                aria-label={`${ROUTE_NAMES[E]}'s Path team`}
                 onDragOver={(U) => {
                   (U.preventDefault(), o(E));
                 }}
@@ -294,7 +331,7 @@ export function Ek() {
                   U.currentTarget.contains(U.relatedTarget) || o(null);
                 }}
                 onDrop={(U) => S(U, E)}
-                className={H(
+                className={classNames(
                   'flex min-w-0 flex-col rounded-lg border border-thread bg-cloth/60 p-3',
                   _(E),
                 )}
@@ -304,10 +341,10 @@ export function Ek() {
                   <Comp_ze name={M?.name ?? E} url={M?.portrait?.url} size={36} />
                   <span className="min-w-0 flex-1">
                     <span className="block font-display text-lg leading-tight text-ink">
-                      {Z[E]}'s Path
+                      {ROUTE_NAMES[E]}'s Path
                     </span>
                     <span
-                      className={H(
+                      className={classNames(
                         'block text-xs tabular',
                         O.length > ae ? 'text-madder' : 'text-ink-faint',
                       )}
@@ -345,7 +382,7 @@ export function Ek() {
                         onDragEnd={() => {
                           (u(null), o(null));
                         }}
-                        className={H(
+                        className={classNames(
                           'rounded-md border px-2 py-1.5 text-sm',
                           tt
                             ? 'border-weld/50 bg-cloth'
@@ -356,15 +393,15 @@ export function Ek() {
                         key={U}
                       >
                         <div className="flex items-center gap-2">
-                          <Ae
+                          <RecordLink
                             type="character"
                             id={ce.id}
                             className="min-w-0 flex-1 truncate font-medium"
                           >
                             {ce.name}
-                          </Ae>
+                          </RecordLink>
                           {Ge ? (
-                            <K
+                            <Badge
                               tone={Ge === 'lord' ? 'weld' : 'moss'}
                               title={
                                 Ge === 'only'
@@ -375,11 +412,11 @@ export function Ek() {
                               }
                             >
                               {Ge === 'lord' ? 'Lord' : Ge === 'auto' ? 'Auto' : 'Only here'}
-                            </K>
+                            </Badge>
                           ) : (
                             <button
                               type="button"
-                              aria-label={`Remove ${ce.name} from ${Z[E]}'s Path`}
+                              aria-label={`Remove ${ce.name} from ${ROUTE_NAMES[E]}'s Path`}
                               onClick={() => A(U, E)}
                               className="text-ink-faint hover:text-madder"
                             >
@@ -388,11 +425,16 @@ export function Ek() {
                           )}
                         </div>
                         {Ct && !tt && Ge !== 'auto' && (
-                          <p className={H('text-xs', Ct.auto ? 'text-moss' : 'text-ink-soft')}>
-                            {rf(Ct, Z[E])}
+                          <p
+                            className={classNames(
+                              'text-xs',
+                              Ct.auto ? 'text-moss' : 'text-ink-soft',
+                            )}
+                          >
+                            {describeRecruitmentRequirement(Ct, ROUTE_NAMES[E])}
                             {Ct.missable && (
                               <span className="ml-1">
-                                <K tone="madder">Missable</K>
+                                <Badge tone="madder">Missable</Badge>
                               </span>
                             )}
                           </p>
@@ -410,12 +452,12 @@ export function Ek() {
                   type="button"
                   onClick={() => {
                     (s((U) =>
-                      Vc(U, E, (ce) => ({
+                      updateRouteState(U, E, (ce) => ({
                         ...ce,
                         team: O,
                       })),
                     ),
-                      St(`/team?route=${E}`));
+                      navigate(`/team?route=${E}`));
                   }}
                   className="mt-3 text-left text-sm text-woad underline"
                 >

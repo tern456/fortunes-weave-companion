@@ -1,23 +1,29 @@
 import { useState } from 'react';
 
-import { Ce, K, P, ge as Comp_ge, ve as Comp_ve } from '../components/ui';
-import { Tt } from '../hooks/useRouteState';
-import { Na } from '../hooks/useViewRoute';
-import { H } from '../lib/format';
-import { Z, ft } from '../lib/labels';
+import {
+  TextInput,
+  Badge,
+  Section,
+  Button as Comp_ge,
+  PageHeader as Comp_ve,
+} from '../components/ui';
+import { useRouteState } from '../hooks/useRouteState';
+import { useViewRoute } from '../hooks/useViewRoute';
+import { classNames } from '../lib/format';
+import { ROUTE_NAMES, STAT_LABELS } from '../lib/labels';
 import { Pa } from './Roster';
-import { I } from '../state/AppProvider';
+import { useApp } from '../state/AppProvider';
 var ey = (e) =>
   e
     ? Object.entries(e)
         .filter(([, t]) => t)
-        .map(([t, a]) => `${ft[t] ?? t} +${a}`)
+        .map(([t, a]) => `${STAT_LABELS[t] ?? t} +${a}`)
         .join(', ') || 'None'
     : 'Unknown';
 function Comp_ay() {
-  let { data: e } = I(),
-    t = Na(),
-    { state: a, update: s, updateUnit: i } = Tt(t),
+  let { data: e } = useApp(),
+    t = useViewRoute(),
+    { state: a, update: s, updateUnit: i } = useRouteState(t),
     [r, n] = (0, useState)(''),
     l = [...new Set([t, ...a.recruited, ...Object.keys(a.roster)])]
       .map((m) => e.characters.find((f) => f.id === m))
@@ -61,7 +67,7 @@ function Comp_ay() {
     <>
       <Comp_ve
         title="Stable"
-        sub={`Mounts you own on ${Z[t]}'s Path and who rides which. Bond bonuses only apply when the rider is in a matching mounted class.`}
+        sub={`Mounts you own on ${ROUTE_NAMES[t]}'s Path and who rides which. Bond bonuses only apply when the rider is in a matching mounted class.`}
       >
         <Pa route={t} />
       </Comp_ve>
@@ -121,7 +127,7 @@ function Comp_ay() {
             return (
               <li className="rounded-lg border border-thread bg-cloth p-3 text-sm" key={m.id}>
                 <div className="flex items-center gap-2">
-                  <Ce
+                  <TextInput
                     aria-label="Nickname"
                     value={m.nickname}
                     onChange={(y) =>
@@ -168,7 +174,7 @@ function Comp_ay() {
                               bond: h.bond === b + 1 ? b : b + 1,
                             }))
                           }
-                          className={H(
+                          className={classNames(
                             'h-4 w-4 rounded-full border',
                             b < m.bond ? 'border-madder bg-madder' : 'border-thread',
                           )}
@@ -199,7 +205,7 @@ function Comp_ay() {
                           </span>
                           {' \xB7 '}
                           <span className="font-medium">{y.name}</span>{' '}
-                          {b && <K tone="moss">Unlocked</K>}
+                          {b && <Badge tone="moss">Unlocked</Badge>}
                           <span className="block text-xs">{y.effect}</span>
                         </li>
                       );
@@ -226,10 +232,10 @@ function Comp_ay() {
                 </label>
                 {f?.uniqueOwner && (
                   <p className="mt-1">
-                    <K tone="weld">
+                    <Badge tone="weld">
                       {'Unique to '}
                       {c(f.uniqueOwner)}
-                    </K>
+                    </Badge>
                   </p>
                 )}
               </li>
@@ -237,14 +243,17 @@ function Comp_ay() {
           })}
         </ul>
       )}
-      <P title="How mounts work" aside={o.maxOwned ? `Stable holds ${o.maxOwned}` : undefined}>
+      <Section
+        title="How mounts work"
+        aside={o.maxOwned ? `Stable holds ${o.maxOwned}` : undefined}
+      >
         <p className="max-w-[75ch] text-sm text-ink-soft">{o.summary}</p>
         <ul className="mt-2 list-disc space-y-1 pl-5 text-sm text-ink-soft">
           {o.rules.map((m) => (
             <li key={m.rule}>{m.rule}</li>
           ))}
         </ul>
-      </P>
+      </Section>
     </>
   );
 }

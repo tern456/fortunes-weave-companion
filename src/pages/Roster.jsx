@@ -2,29 +2,29 @@ import { useMemo, useState } from 'react';
 
 import { Gk } from '../components/LoadoutEditor';
 import {
-  Ae,
-  Ce,
-  De,
-  K,
-  Ot,
-  P,
-  Pe,
-  ge as Comp_ge,
-  ve as Comp_ve,
-  ze as Comp_ze,
+  RecordLink,
+  TextInput,
+  SegmentedControl,
+  Badge,
+  SelectField,
+  Section,
+  Value,
+  Button as Comp_ge,
+  PageHeader as Comp_ve,
+  Portrait as Comp_ze,
 } from '../components/ui';
-import { Tt } from '../hooks/useRouteState';
-import { Na } from '../hooks/useViewRoute';
-import { za } from '../lib/classFit';
-import { ck } from '../lib/exams';
-import { $e, H } from '../lib/format';
-import { Z, ft, nt } from '../lib/labels';
-import { ff } from '../lib/learnsets';
-import { Jc, pn } from '../lib/recruitment';
-import { Ft } from '../lib/routeState';
-import { St, Ve, le as Comp_le } from '../lib/router';
-import { Ea } from '../lib/userState';
-import { I } from '../state/AppProvider';
+import { useRouteState } from '../hooks/useRouteState';
+import { useViewRoute } from '../hooks/useViewRoute';
+import { GROWTH_STATS } from '../lib/classFit';
+import { checkClassExam } from '../lib/exams';
+import { capitalize, classNames } from '../lib/format';
+import { ROUTE_NAMES, STAT_LABELS, SKILL_LABELS } from '../lib/labels';
+import { getNextLearnsetStep } from '../lib/learnsets';
+import { getRenownMilestones, getRouteRecruits } from '../lib/recruitment';
+import { toggleInList } from '../lib/routeState';
+import { navigate, updateQuery, Link as Comp_le } from '../lib/router';
+import { ROUTE_IDS } from '../lib/userState';
+import { useApp } from '../state/AppProvider';
 function uk(e) {
   return e == null
     ? {
@@ -64,7 +64,7 @@ function jk(e) {
       "No starting stats: showing expected gains only. Add your unit's current stats on the Roster to see totals.",
     );
   let o = a.get(Nk(i, r) ?? '') ?? null,
-    m = za.map((f) => {
+    m = GROWTH_STATS.map((f) => {
       let g = 0,
         y = false;
       for (let w = l + 1; w <= r; w++) {
@@ -108,7 +108,7 @@ function jk(e) {
   );
 }
 function Rk(e, t, a, s) {
-  let i = za.map((u) => {
+  let i = GROWTH_STATS.map((u) => {
       let d = 0,
         o = 0;
       for (let m of t) {
@@ -165,17 +165,17 @@ var $2 = [
 ];
 export function Pa({ route: e }) {
   return (
-    <De
+    <SegmentedControl
       label="Route"
       value={e}
       onChange={(t) =>
-        Ve({
+        updateQuery({
           route: t,
         })
       }
-      options={Ea.map((t) => ({
+      options={ROUTE_IDS.map((t) => ({
         value: t,
-        label: `${Z[t]}'s Path`,
+        label: `${ROUTE_NAMES[t]}'s Path`,
       }))}
     />
   );
@@ -191,7 +191,7 @@ function Comp_jl({ value: e, onChange: t, label: a, min: s = 0, max: i = 99, cla
       onChange={(n) =>
         t(n.target.value === '' ? null : Math.max(s, Math.min(i, Number(n.target.value))))
       }
-      className={H(
+      className={classNames(
         'rounded-md border border-thread bg-cloth py-1 text-sm tabular text-ink',
         r ?? 'w-16 px-2 text-right',
       )}
@@ -202,11 +202,14 @@ export function Ok({ id: e }) {
   return e ? <J2 id={e} key={e} /> : <K2 />;
 }
 function K2() {
-  let { data: e, profile: t } = I(),
-    a = Na(),
-    { state: s, update: i } = Tt(a),
+  let { data: e, profile: t } = useApp(),
+    a = useViewRoute(),
+    { state: s, update: i } = useRouteState(a),
     [r, n] = (0, useState)(''),
-    l = (0, useMemo)(() => pn(e, a, s.renown, s.recruited), [e, a, s.renown, s.recruited]),
+    l = (0, useMemo)(
+      () => getRouteRecruits(e, a, s.renown, s.recruited),
+      [e, a, s.renown, s.recruited],
+    ),
     c = a,
     u = [...new Set([c, ...s.recruited, ...Object.keys(s.roster)])].filter((m) =>
       e.characters.some((f) => f.id === m),
@@ -223,8 +226,8 @@ function K2() {
       </Comp_ve>
       <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_340px]">
         <div className="min-w-0">
-          <P
-            title={`${Z[a]}'s army`}
+          <Section
+            title={`${ROUTE_NAMES[a]}'s army`}
             aside={
               <span className="flex items-center gap-2">
                 <select
@@ -245,7 +248,7 @@ function K2() {
                   onClick={() => (
                     i((m) => ({
                       ...m,
-                      recruited: Ft(m.recruited, r, true),
+                      recruited: toggleInList(m.recruited, r, true),
                     })),
                     n('')
                   )}
@@ -272,7 +275,7 @@ function K2() {
                 Add the units you've recruited, or tick them on the Recruitment screen.
               </p>
             )}
-          </P>
+          </Section>
           <Z2 route={a} />
         </div>
         <aside className="min-w-0">
@@ -283,14 +286,14 @@ function K2() {
   );
 }
 function Y2({ id: e, route: t, unit: a, fallen: s, isLord: i }) {
-  let { data: r } = I(),
+  let { data: r } = useApp(),
     n = r.characters.find((d) => d.id === e),
     l = a?.classId ? r.classes.find((d) => d.id === a.classId) : null,
     c = (0, useMemo)(() => {
       if (!a) return [];
       let d = [];
       for (let [o, m] of Object.entries(a.ranks)) {
-        let f = ff(n, o, m, r.meta.ranks);
+        let f = getNextLearnsetStep(n, o, m, r.meta.ranks);
         if (f && f.step.kind === 'spell') {
           let g = r.spells.find((y) => y.id === f.step.id)?.name ?? f.step.id;
           d.push(`${f.ranksAway} rank${f.ranksAway > 1 ? 's' : ''} to ${g}`);
@@ -307,7 +310,7 @@ function Y2({ id: e, route: t, unit: a, fallen: s, isLord: i }) {
     <li>
       <Comp_le
         to={`/roster/${e}?route=${t}`}
-        className={H(
+        className={classNames(
           'grid grid-cols-[2.5rem_minmax(0,1fr)_auto] items-center gap-3 px-3 py-2 hover:bg-cloth-2',
           s && 'opacity-50',
         )}
@@ -317,14 +320,14 @@ function Y2({ id: e, route: t, unit: a, fallen: s, isLord: i }) {
           <span className="font-medium text-ink">{n.name}</span>
           {i && (
             <span className="ml-2">
-              <K tone="madder">Lord</K>
+              <Badge tone="madder">Lord</Badge>
             </span>
           )}
-          {s && <K>Fallen</K>}
+          {s && <Badge>Fallen</Badge>}
           <span className="block truncate text-sm text-ink-soft">
             {a?.level != null ? `Lv ${a.level}` : 'Level not set'}
             {l ? `, ${l.name}` : ''}
-            {u.length ? `; ${u.map(([d, o]) => `${nt[d] ?? d} ${o}`).join(', ')}` : ''}
+            {u.length ? `; ${u.map(([d, o]) => `${SKILL_LABELS[d] ?? d} ${o}`).join(', ')}` : ''}
           </span>
         </span>
         <span className="hidden text-right text-sm text-woad sm:block">{c.join('; ')}</span>
@@ -333,15 +336,16 @@ function Y2({ id: e, route: t, unit: a, fallen: s, isLord: i }) {
   );
 }
 function Q2({ route: e }) {
-  let { data: t } = I(),
-    { state: a, update: s } = Tt(e),
+  let { data: t } = useApp(),
+    { state: a, update: s } = useRouteState(e),
     i = (0, useMemo)(
-      () => (a.renown != null ? Jc(t, e, a.renown, Math.min(12, a.renown + 4)) : []),
+      () =>
+        a.renown != null ? getRenownMilestones(t, e, a.renown, Math.min(12, a.renown + 4)) : [],
       [t, e, a.renown],
     ),
     r = (n) => t.characters.find((l) => l.id === n)?.name ?? n;
   return (
-    <P title="Renown and Licenses">
+    <Section title="Renown and Licenses">
       <label className="flex items-center justify-between gap-3 text-sm text-ink-soft">
         Renown level
         <Comp_jl
@@ -360,7 +364,7 @@ function Q2({ route: e }) {
         {V2.map((n) => (
           <div className="flex items-center justify-between gap-3 text-sm" key={n}>
             <span className="text-ink-soft">
-              {$e(n)}
+              {capitalize(n)}
               {' Licenses'}
             </span>
             <span className="flex items-center gap-1">
@@ -418,7 +422,7 @@ function Q2({ route: e }) {
               </span>
               {n.exams.length > 0 && (
                 <span className="block text-ink-soft">
-                  {n.exams.map($e).join(', ')}
+                  {n.exams.map(capitalize).join(', ')}
                   {' exams open'}
                 </span>
               )}
@@ -443,19 +447,19 @@ function Q2({ route: e }) {
           ))}
         </ol>
       )}
-    </P>
+    </Section>
   );
 }
 function Z2({ route: e }) {
-  let { data: t, profile: a, updateProfile: s } = I(),
-    { state: i } = Tt(e),
+  let { data: t, profile: a, updateProfile: s } = useApp(),
+    { state: i } = useRouteState(e),
     [r, n] = (0, useState)(''),
     [l, c] = (0, useState)(''),
     [u, d] = (0, useState)(''),
     o = a.fallen.filter((f) => f.route === e),
     m = [...new Set([e, ...i.recruited, ...Object.keys(i.roster)])];
   return (
-    <P
+    <Section
       title="Fallen units"
       aside={
         a.mode === 'classic' ? 'Classic: deaths are permanent' : 'Casual: units retreat instead'
@@ -510,14 +514,14 @@ function Z2({ route: e }) {
             </option>
           ))}
         </select>
-        <Ce
+        <TextInput
           value={l}
           onChange={(f) => c(f.target.value)}
           placeholder="Chapter"
           aria-label="Chapter"
           className="w-40"
         />
-        <Ce
+        <TextInput
           value={u}
           onChange={(f) => d(f.target.value)}
           placeholder="Killed by"
@@ -552,13 +556,13 @@ function Z2({ route: e }) {
           Log death
         </Comp_ge>
       </div>
-    </P>
+    </Section>
   );
 }
 function J2({ id: e }) {
-  let { data: t, profile: a } = I(),
-    s = Na(),
-    { unit: i, updateUnit: r, update: n } = Tt(s),
+  let { data: t, profile: a } = useApp(),
+    s = useViewRoute(),
+    { unit: i, updateUnit: r, update: n } = useRouteState(s),
     l = t.characters.find((o) => o.id === e);
   if (!l)
     return (
@@ -581,16 +585,16 @@ function J2({ id: e }) {
           Roster
         </Comp_le>{' '}
         {'\xB7 '}
-        {Z[s]}'s Path
+        {ROUTE_NAMES[s]}'s Path
       </p>
       <div className="mb-6 flex flex-wrap items-center gap-5">
         <Comp_ze name={l.name} url={l.portrait?.url} size={72} />
         <div className="min-w-[12rem] flex-1">
           <h1 className="font-display text-4xl leading-none">{l.name}</h1>
           <p className="mt-1 text-sm">
-            <Ae type="character" id={l.id}>
+            <RecordLink type="character" id={l.id}>
               Character page
-            </Ae>
+            </RecordLink>
           </p>
         </div>
         <Comp_ge
@@ -609,7 +613,7 @@ function J2({ id: e }) {
                 }
               );
             }),
-              St(`/roster?route=${s}`));
+              navigate(`/roster?route=${s}`));
           }}
         >
           Remove from this route
@@ -617,7 +621,7 @@ function J2({ id: e }) {
       </div>
       <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <div className="min-w-0">
-          <P title="Now">
+          <Section title="Now">
             <div className="flex flex-wrap items-center gap-4 text-sm">
               <label className="flex items-center gap-2 text-ink-soft">
                 {'Level '}
@@ -633,7 +637,7 @@ function J2({ id: e }) {
                   max={99}
                 />
               </label>
-              <Ot
+              <SelectField
                 label="Class"
                 value={c.classId ?? ''}
                 onChange={(o) =>
@@ -649,8 +653,8 @@ function J2({ id: e }) {
                     {o.name}
                   </option>
                 ))}
-              </Ot>
-              <Ot
+              </SelectField>
+              <SelectField
                 label="Mount"
                 value={c.mountId ?? ''}
                 onChange={(o) =>
@@ -666,7 +670,7 @@ function J2({ id: e }) {
                     {o.name}
                   </option>
                 ))}
-              </Ot>
+              </SelectField>
             </div>
             <div className="mt-4 grid grid-cols-5 gap-x-2 gap-y-3">
               {t.meta.stats.map((o) => (
@@ -692,12 +696,12 @@ function J2({ id: e }) {
                 </label>
               ))}
             </div>
-          </P>
-          <P title="Skill ranks" aside="Next unlock shown beside each">
+          </Section>
+          <Section title="Skill ranks" aside="Next unlock shown beside each">
             <div className="grid grid-cols-1 gap-x-6 gap-y-1.5 sm:grid-cols-2">
               {$2.map((o) => {
                 let m = c.ranks[o] ?? '',
-                  f = m ? ff(l, o, m, t.meta.ranks) : null,
+                  f = m ? getNextLearnsetStep(l, o, m, t.meta.ranks) : null,
                   g = f
                     ? (t.spells.find((h) => h.id === f.step.id)?.name ??
                       t.combatArts.find((h) => h.id === f.step.id)?.name ??
@@ -708,14 +712,17 @@ function J2({ id: e }) {
                 return (
                   <div className="flex items-center gap-2 text-sm" key={o}>
                     <span
-                      className={H('w-28', y ? 'text-moss' : b ? 'text-madder' : 'text-ink-soft')}
+                      className={classNames(
+                        'w-28',
+                        y ? 'text-moss' : b ? 'text-madder' : 'text-ink-soft',
+                      )}
                       title={y ? 'Strength' : b ? 'Weakness' : undefined}
                     >
                       {y ? '\u25B2 ' : b ? '\u25BC ' : ''}
-                      {nt[o] ?? o}
+                      {SKILL_LABELS[o] ?? o}
                     </span>
                     <select
-                      aria-label={`${nt[o] ?? o} rank`}
+                      aria-label={`${SKILL_LABELS[o] ?? o} rank`}
                       value={m}
                       onChange={(h) =>
                         u((p) => ({
@@ -746,7 +753,7 @@ function J2({ id: e }) {
                 );
               })}
             </div>
-          </P>
+          </Section>
           <X2 id={e} unit={c} set={u} />
           <Gk id={e} unit={c} set={u} />
         </div>
@@ -760,13 +767,13 @@ function J2({ id: e }) {
   );
 }
 function X2({ unit: e, set: t }) {
-  let { data: a } = I(),
+  let { data: a } = useApp(),
     [s, i] = (0, useState)(''),
     r = (c) => a.classes.find((u) => u.id === c)?.name ?? c,
     n = e.mastered.map((c) => a.classes.find((u) => u.id === c)).filter((c) => !!c && c.mastery),
     l = e.certified.filter((c) => !e.mastered.includes(c));
   return (
-    <P title="Certified and mastered" aside="Mastered abilities carry over to every class">
+    <Section title="Certified and mastered" aside="Mastered abilities carry over to every class">
       <div className="flex flex-wrap items-center gap-2 text-sm">
         <select
           aria-label="Add a certified class"
@@ -788,7 +795,7 @@ function X2({ unit: e, set: t }) {
           onClick={() => (
             t((c) => ({
               ...c,
-              certified: Ft(c.certified, s, true),
+              certified: toggleInList(c.certified, s, true),
             })),
             i('')
           )}
@@ -800,9 +807,9 @@ function X2({ unit: e, set: t }) {
         <ul className="mt-3 space-y-1.5 text-sm">
           {e.certified.map((c) => (
             <li className="flex flex-wrap items-center gap-2" key={c}>
-              <Ae type="class" id={c}>
+              <RecordLink type="class" id={c}>
                 {r(c)}
-              </Ae>
+              </RecordLink>
               <label className="inline-flex items-center gap-1 text-ink-soft">
                 <input
                   type="checkbox"
@@ -810,7 +817,7 @@ function X2({ unit: e, set: t }) {
                   onChange={(u) =>
                     t((d) => ({
                       ...d,
-                      mastered: Ft(d.mastered, c, u.target.checked),
+                      mastered: toggleInList(d.mastered, c, u.target.checked),
                     }))
                   }
                 />
@@ -853,18 +860,18 @@ function X2({ unit: e, set: t }) {
           {l.map(r).join(', ')}.
         </p>
       )}
-    </P>
+    </Section>
   );
 }
 function Comp_eS({ id: e, unit: t, set: a, route: s }) {
-  let { data: i, profile: r } = I(),
-    { state: n } = Tt(s),
+  let { data: i, profile: r } = useApp(),
+    { state: n } = useRouteState(s),
     l = i.characters.find((b) => b.id === e),
     c = r.pinnedPaths[e] ?? [],
     u = t.plannedClass ?? c[c.length - 1] ?? '',
     d = i.classes.find((b) => b.id === u),
     o = d
-      ? ck(
+      ? checkClassExam(
           l,
           d,
           {
@@ -898,8 +905,8 @@ function Comp_eS({ id: e, unit: t, set: a, route: s }) {
         ? i.spells.find((p) => p.id === h)?.name
         : i.combatArts.find((p) => p.id === h)?.name) ?? h;
   return (
-    <P title="Class path planner">
-      <Ot
+    <Section title="Class path planner">
+      <SelectField
         label="Target class"
         value={u}
         onChange={(b) =>
@@ -916,10 +923,10 @@ function Comp_eS({ id: e, unit: t, set: a, route: s }) {
             <option value={b.id} key={b.id}>
               {b.name}
               {' ('}
-              {$e(b.tier)})
+              {capitalize(b.tier)})
             </option>
           ))}
-      </Ot>
+      </SelectField>
       {c.length > 0 && !t.plannedClass && (
         <p className="mt-1 text-xs text-ink-faint">
           {'From the path you pinned on '}
@@ -935,7 +942,7 @@ function Comp_eS({ id: e, unit: t, set: a, route: s }) {
               {o.skills.map((b) => (
                 <tr className="border-b border-thread/60" key={b.skill}>
                   <td className="py-1">
-                    {g(b.short === 0)} {nt[b.skill] ?? b.skill} {b.need}
+                    {g(b.short === 0)} {SKILL_LABELS[b.skill] ?? b.skill} {b.need}
                     {b.anyOf && <span className="text-ink-faint">{' (one of)'}</span>}
                   </td>
                   <td className="py-1 text-right text-ink-soft">
@@ -971,7 +978,7 @@ function Comp_eS({ id: e, unit: t, set: a, route: s }) {
                 <td className="py-1">
                   {o.license.tier ? g(o.license.ok) : g(null)}{' '}
                   {o.license.tier
-                    ? `${$e(o.license.tier)} License`
+                    ? `${capitalize(o.license.tier)} License`
                     : (o.license.item ?? 'No License')}
                 </td>
                 <td className="py-1 text-right text-ink-soft">
@@ -986,7 +993,7 @@ function Comp_eS({ id: e, unit: t, set: a, route: s }) {
                   </td>
                   <td className="py-1 text-right text-ink-soft">
                     {o.unlock.ok === false
-                      ? `not on ${Z[s]}'s route`
+                      ? `not on ${ROUTE_NAMES[s]}'s route`
                       : o.unlock.ok
                         ? 'unlocked'
                         : 'tick it on Quests when done'}
@@ -1003,7 +1010,7 @@ function Comp_eS({ id: e, unit: t, set: a, route: s }) {
                   {h ? ', ' : ''}
                   {y(b.kind, b.id)}
                   {' ('}
-                  {nt[b.skill]} {b.rank})
+                  {SKILL_LABELS[b.skill]} {b.rank})
                 </span>
               ))}
             </p>
@@ -1038,7 +1045,7 @@ function Comp_eS({ id: e, unit: t, set: a, route: s }) {
               />
             </label>
             <p
-              className={H(
+              className={classNames(
                 'mt-1',
                 f.level === 'risky'
                   ? 'text-madder'
@@ -1050,16 +1057,16 @@ function Comp_eS({ id: e, unit: t, set: a, route: s }) {
               {f.text}
             </p>
           </div>
-          <p className={H('font-medium', o.ready ? 'text-moss' : 'text-ink')}>
+          <p className={classNames('font-medium', o.ready ? 'text-moss' : 'text-ink')}>
             {o.ready ? 'Ready for the exam.' : `Still needed: ${o.missing.join(', ')}.`}
           </p>
         </div>
       )}
-    </P>
+    </Section>
   );
 }
 function Comp_tS({ id: e, unit: t, pinned: a }) {
-  let { data: s } = I(),
+  let { data: s } = useApp(),
     i = s.characters.find((h) => h.id === e),
     [r, n] = (0, useState)(null),
     l = (0, useMemo)(() => new Map(s.classes.map((h) => [h.id, h])), [s.classes]),
@@ -1114,7 +1121,7 @@ function Comp_tS({ id: e, unit: t, pinned: a }) {
     }),
     b = [...f].reverse().find((h) => h.fromLevel <= g);
   return (
-    <P
+    <Section
       title="Stat projection"
       aside={
         <span className="flex items-center gap-2">
@@ -1149,19 +1156,19 @@ function Comp_tS({ id: e, unit: t, pinned: a }) {
         <tbody>
           {y.stats.map((h) => (
             <tr className="border-t border-thread/60" key={h.stat}>
-              <td className="py-1">{ft[h.stat]}</td>
+              <td className="py-1">{STAT_LABELS[h.stat]}</td>
               <td className="py-1 text-right tabular">
-                <Pe v={h.start} />
+                <Value v={h.start} />
               </td>
               <td className="py-1 text-right tabular">
                 +{h.expectedGain.toFixed(1)}
                 {h.partial ? '*' : ''}
               </td>
               <td className="py-1 text-right tabular font-medium">
-                {h.expected == null ? <Pe v={null} /> : h.expected.toFixed(1)}
+                {h.expected == null ? <Value v={null} /> : h.expected.toFixed(1)}
               </td>
               <td className="py-1 text-right tabular">
-                {h.inClass == null ? <Pe v={null} /> : h.inClass.toFixed(1)}
+                {h.inClass == null ? <Value v={null} /> : h.inClass.toFixed(1)}
               </td>
             </tr>
           ))}
@@ -1172,11 +1179,11 @@ function Comp_tS({ id: e, unit: t, pinned: a }) {
           {h}
         </p>
       ))}
-    </P>
+    </Section>
   );
 }
 function Comp_aS({ id: e, unit: t, set: a }) {
-  let { data: s } = I(),
+  let { data: s } = useApp(),
     i = s.characters.find((o) => o.id === e),
     r = (0, useMemo)(() => new Map(s.classes.map((o) => [o.id, o])), [s.classes]),
     [n, l] = (0, useState)({}),
@@ -1191,12 +1198,12 @@ function Comp_aS({ id: e, unit: t, set: a }) {
       unknown: 'text-ink-faint',
     }[c.verdict];
   return (
-    <P
+    <Section
       title="Level-up log"
       aside={
         c.levels ? (
           <span className={d}>
-            {$e(c.verdict)}
+            {capitalize(c.verdict)}
             {' over '}
             {c.levels}
             {' level'}
@@ -1212,9 +1219,9 @@ function Comp_aS({ id: e, unit: t, set: a }) {
           {t.classId ? ` as ${r.get(t.classId)?.name}` : ''}: tick what went up
         </p>
         <div className="flex flex-wrap gap-2">
-          {za.map((o) => (
+          {GROWTH_STATS.map((o) => (
             <label
-              className={H(
+              className={classNames(
                 'inline-flex cursor-pointer items-center gap-1 rounded-md border px-2 py-1',
                 n[o] ? 'border-moss bg-moss-soft' : 'border-thread',
               )}
@@ -1231,7 +1238,7 @@ function Comp_aS({ id: e, unit: t, set: a }) {
                 }
                 className="sr-only"
               />
-              {ft[o]}
+              {STAT_LABELS[o]}
             </label>
           ))}
           <Comp_ge
@@ -1270,7 +1277,7 @@ function Comp_aS({ id: e, unit: t, set: a }) {
                 <th />
                 {c.stats.map((o) => (
                   <th className="py-1 font-medium" key={o.stat}>
-                    {ft[o.stat]}
+                    {STAT_LABELS[o.stat]}
                   </th>
                 ))}
               </tr>
@@ -1296,7 +1303,7 @@ function Comp_aS({ id: e, unit: t, set: a }) {
                 <th className="py-1 text-left font-medium text-ink-soft">Luck</th>
                 {c.stats.map((o) => (
                   <td
-                    className={H(
+                    className={classNames(
                       'tabular',
                       o.diff != null && o.diff >= 1 && 'text-moss',
                       o.diff != null && o.diff <= -1 && 'text-madder',
@@ -1323,6 +1330,6 @@ function Comp_aS({ id: e, unit: t, set: a }) {
           </button>
         </>
       )}
-    </P>
+    </Section>
   );
 }

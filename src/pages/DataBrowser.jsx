@@ -1,14 +1,20 @@
 import { useMemo, useState } from 'react';
 
-import { Ce, K, P, ge as Comp_ge, ve as Comp_ve } from '../components/ui';
+import {
+  TextInput,
+  Badge,
+  Section,
+  Button as Comp_ge,
+  PageHeader as Comp_ve,
+} from '../components/ui';
 
 import { COLLECTIONS, buildEditedFiles } from '../data/collections';
-import { Yc } from '../lib/coverage';
-import { H } from '../lib/format';
-import { St, le as Comp_le } from '../lib/router';
-import { I } from '../state/AppProvider';
+import { computeCoverage } from '../lib/coverage';
+import { classNames } from '../lib/format';
+import { navigate, Link as Comp_le } from '../lib/router';
+import { useApp } from '../state/AppProvider';
 function Comp_ok({ type: e, id: t }) {
-  let { data: a, full: s, bundled: i, user: r, editProblems: n } = I(),
+  let { data: a, full: s, bundled: i, user: r, editProblems: n } = useApp(),
     l = COLLECTIONS.find((o) => o.key === e),
     c = l ? (a[l.key] ?? []) : [],
     u = r.dataEdits,
@@ -48,7 +54,7 @@ function Comp_ok({ type: e, id: t }) {
                 <li key={o.key}>
                   <Comp_le
                     to={`/data/${o.key}`}
-                    className={H(
+                    className={classNames(
                       'flex justify-between rounded-md px-3 py-1.5 text-sm',
                       o.key === e ? 'bg-ink text-cloth' : 'text-ink-soft hover:bg-cloth',
                     )}
@@ -99,29 +105,29 @@ function Comp_x2({ type: e, list: t, selected: a, edited: s }) {
   return (
     <div>
       <div className="flex gap-2">
-        <Ce
+        <TextInput
           value={i}
           onChange={(l) => r(l.target.value)}
           placeholder="Filter"
           aria-label="Filter records"
           className="min-w-0 flex-1"
         />
-        <Comp_ge onClick={() => St(`/data/${e}/new`)}>New</Comp_ge>
+        <Comp_ge onClick={() => navigate(`/data/${e}/new`)}>New</Comp_ge>
       </div>
       <ul className="mt-2 max-h-[70vh] overflow-y-auto rounded-md border border-thread bg-cloth">
         {n.map((l) => (
           <li key={l.id}>
             <Comp_le
               to={`/data/${e}/${l.id}`}
-              className={H(
+              className={classNames(
                 'flex items-center justify-between gap-2 px-3 py-1.5 text-sm',
                 l.id === a ? 'bg-woad-soft' : 'hover:bg-cloth-2',
               )}
             >
               <span className="truncate">{l.name ?? l.id}</span>
               <span className="flex shrink-0 gap-1">
-                {l.id in s && <K tone="weld">edited</K>}
-                {l.verified === true && <K tone="moss">checked</K>}
+                {l.id in s && <Badge tone="weld">edited</Badge>}
+                {l.verified === true && <Badge tone="moss">checked</Badge>}
               </span>
             </Comp_le>
           </li>
@@ -147,7 +153,7 @@ function Zc(e) {
         : null;
 }
 function S2({ type: e, id: t, list: a, original: s, current: i }) {
-  let { update: r, user: n } = I(),
+  let { update: r, user: n } = useApp(),
     l = COLLECTIONS.find((C) => C.key === e),
     c = t === 'new',
     u = (0, useMemo)(
@@ -205,7 +211,7 @@ function S2({ type: e, id: t, list: a, original: s, current: i }) {
         })),
         h(true),
         setTimeout(() => h(false), 1600),
-        c && St(`/data/${e}/${L}`));
+        c && navigate(`/data/${e}/${L}`));
     },
     w = () => {
       (r((C) => {
@@ -223,7 +229,7 @@ function S2({ type: e, id: t, list: a, original: s, current: i }) {
           }
         );
       }),
-        s ? o(structuredClone(s)) : St(`/data/${e}`));
+        s ? o(structuredClone(s)) : navigate(`/data/${e}`));
     },
     A = () => {
       confirm(
@@ -239,7 +245,7 @@ function S2({ type: e, id: t, list: a, original: s, current: i }) {
             },
           },
         })),
-        St(`/data/${e}`));
+        navigate(`/data/${e}`));
     };
   return (
     <div>
@@ -404,7 +410,7 @@ function Ff({ value: e, onChange: t, templates: a, path: s, top: i }) {
   return (
     <div className="space-y-3">
       <div
-        className={H(
+        className={classNames(
           'grid gap-x-6 gap-y-2',
           i ? 'grid-cols-1 md:grid-cols-2' : 'grid-cols-1 md:grid-cols-3',
         )}
@@ -523,10 +529,10 @@ function F2({ k: e, value: t, onChange: a, templates: s, path: i }) {
   );
 }
 function C2() {
-  let { full: e } = I(),
-    t = Yc(e);
+  let { full: e } = useApp(),
+    t = computeCoverage(e);
   return (
-    <P title="What's still unknown" aside="Fill these from guides or your own game">
+    <Section title="What's still unknown" aside="Fill these from guides or your own game">
       <table className="w-full max-w-xl text-sm">
         <tbody>
           {t.map((a) => (
@@ -557,7 +563,7 @@ function C2() {
         {'. '}
         {e.manifest.generatedFrom}.
       </p>
-    </P>
+    </Section>
   );
 }
 var A2 = () =>
@@ -566,7 +572,7 @@ var A2 = () =>
     id: 'fw-data',
   });
 function E2() {
-  let { bundled: e, full: t, user: a, update: s } = I(),
+  let { bundled: e, full: t, user: a, update: s } = useApp(),
     [i, r] = (0, useState)(null),
     n = (0, useMemo)(() => buildEditedFiles(e, t, a.dataEdits), [e, t, a.dataEdits]),
     l = Object.keys(n).length,

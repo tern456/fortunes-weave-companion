@@ -1,23 +1,28 @@
 import { useMemo, useState } from 'react';
 
 import {
-  Ae,
-  Ce,
-  De,
-  K,
-  Ot,
-  P,
-  ge as Comp_ge,
-  ve as Comp_ve,
-  ze as Comp_ze,
+  RecordLink,
+  TextInput,
+  SegmentedControl,
+  Badge,
+  SelectField,
+  Section,
+  Button as Comp_ge,
+  PageHeader as Comp_ve,
+  Portrait as Comp_ze,
 } from '../components/ui';
-import { Fs, Ga, ci, oi } from '../lib/classFit';
-import { H } from '../lib/format';
-import { Z, nt } from '../lib/labels';
-import { Nc } from '../lib/learnsets';
-import { As, Ft } from '../lib/routeState';
-import { Ea } from '../lib/userState';
-import { I } from '../state/AppProvider';
+import {
+  isMountedClass,
+  isClassAvailableOnRoute,
+  scoreClassFit,
+  getClassRestriction,
+} from '../lib/classFit';
+import { classNames } from '../lib/format';
+import { ROUTE_NAMES, SKILL_LABELS } from '../lib/labels';
+import { learnsAnyWhiteMagic } from '../lib/learnsets';
+import { getRouteState, toggleInList } from '../lib/routeState';
+import { ROUTE_IDS } from '../lib/userState';
+import { useApp } from '../state/AppProvider';
 var Nf = [
   {
     id: 'anything',
@@ -236,8 +241,8 @@ function lS(e, t, a) {
 function oS(e, t) {
   for (let a of t)
     if (
-      (a.kind === 'infantryOnly' && Fs(e)) ||
-      (a.kind === 'mountedOnly' && !Fs(e)) ||
+      (a.kind === 'infantryOnly' && isMountedClass(e)) ||
+      (a.kind === 'mountedOnly' && !isMountedClass(e)) ||
       (a.kind === 'fliersOnly' && !nS(e)) ||
       (a.kind === 'armoredOnly' && !rS(e)) ||
       (a.kind === 'weapon' && !(a.value in e.weaponSkills)) ||
@@ -293,8 +298,8 @@ function dS(e, t, a, s) {
         r.enemyOnly ||
         r.tier === 'base' ||
         tu.indexOf(r.tier) > tu.indexOf(i) ||
-        oi(e, r) ||
-        (a.target === 'part2' && s && !Ga(r, s)) ||
+        getClassRestriction(e, r) ||
+        (a.target === 'part2' && s && !isClassAvailableOnRoute(r, s)) ||
         (a.target === 'part3' &&
           r.unlock.routes.length &&
           !r.unlock.routes.some((n) => a.finishedRoutes.includes(n))) ||
@@ -369,7 +374,7 @@ function Kk(e, t) {
       code: '',
     };
   let n = new Set(i.spells.filter((S) => S.category === 'heal').map((S) => S.id)),
-    l = new Set(i.characters.filter((S) => Nc(S, n)).map((S) => S.id)),
+    l = new Set(i.characters.filter((S) => learnsAnyWhiteMagic(S, n)).map((S) => S.id)),
     c = (() => {
       let S = [...t.characterConsensus.values()]
         .map((_) => _.final)
@@ -387,7 +392,7 @@ function Kk(e, t) {
     g = (S) => {
       let _ = dS(S, i.classes, e, r).filter((M) => oS(M, e.rules));
       if (!_.length) return null;
-      let E = _.map((M) => ci(S, M, t.fitContext).score ?? 2.5);
+      let E = _.map((M) => scoreClassFit(S, M, t.fitContext).score ?? 2.5);
       return {
         ch: S,
         classes: _,
@@ -415,7 +420,7 @@ function Kk(e, t) {
     p = new Set(),
     v = new Map(),
     w = (S, _, E, M, O) => {
-      let j = ci(_.ch, E, t.fitContext);
+      let j = scoreClassFit(_.ch, E, t.fitContext);
       (p.add(_.ch.id), v.set(E.id, (v.get(E.id) ?? 0) + 1));
       let ae = j.parts.growth.detail[0] ?? j.parts.consensus.detail[0] ?? '';
       h.push({
@@ -599,7 +604,7 @@ export function Jk() {
       updateProfile: i,
       classConsensus: r,
       characterConsensus: n,
-    } = I(),
+    } = useApp(),
     l = t.lastDraw,
     [c, u] = (0, useState)(() =>
       l?.options
@@ -634,7 +639,7 @@ export function Jk() {
       })),
     A = (T) => {
       let U = T.target === 'part2' ? [T.route ?? t.route] : T.finishedRoutes;
-      return [...new Set(U.flatMap((ce) => As(t, ce).unlockedClasses))];
+      return [...new Set(U.flatMap((ce) => getRouteState(t, ce).unlockedClasses))];
     },
     C = (T, U) => {
       let ce = {
@@ -722,7 +727,7 @@ export function Jk() {
     },
     _ = () => {
       let T = $k(d);
-      if (!T || !T.seed || (T.target === 'part2' && !Ea.includes(T.route ?? ''))) {
+      if (!T || !T.seed || (T.target === 'part2' && !ROUTE_IDS.includes(T.route ?? ''))) {
         f("That doesn't look like a draw code.");
         return;
       }
@@ -795,7 +800,7 @@ export function Jk() {
       <div className="grid grid-cols-1 gap-10 lg:grid-cols-[320px_minmax(0,1fr)]">
         <aside className="space-y-6 text-sm">
           <div className="space-y-2">
-            <De
+            <SegmentedControl
               label="Draw for"
               value={c.target}
               onChange={(T) =>
@@ -816,7 +821,7 @@ export function Jk() {
               ]}
             />
             {c.target === 'part2' ? (
-              <Ot
+              <SelectField
                 label="Part II route"
                 value={c.route ?? ''}
                 onChange={(T) =>
@@ -830,12 +835,12 @@ export function Jk() {
                   })
                 }
               >
-                {Ea.map((T) => (
+                {ROUTE_IDS.map((T) => (
                   <option value={T} key={T}>
-                    {Z[T]}'s Path
+                    {ROUTE_NAMES[T]}'s Path
                   </option>
                 ))}
-              </Ot>
+              </SelectField>
             ) : null}
           </div>
           <fieldset>
@@ -846,19 +851,19 @@ export function Jk() {
                 : 'Used by the Random lord rule.'}
             </p>
             <div className="flex flex-wrap gap-3">
-              {Ea.map((T) => (
+              {ROUTE_IDS.map((T) => (
                 <label className="flex items-center gap-1.5" key={T}>
                   <input
                     type="checkbox"
                     checked={c.finishedRoutes.includes(T)}
                     onChange={(U) =>
                       w({
-                        finishedRoutes: Ft(c.finishedRoutes, T, U.target.checked),
+                        finishedRoutes: toggleInList(c.finishedRoutes, T, U.target.checked),
                       })
                     }
                     className="accent-madder"
                   />
-                  {Z[T]}
+                  {ROUTE_NAMES[T]}
                 </label>
               ))}
             </div>
@@ -941,7 +946,7 @@ export function Jk() {
             </label>
           </div>
           <div className="space-y-2 border-t border-thread pt-4">
-            <Ot
+            <SelectField
               label="Theme"
               value={v?.id ?? ''}
               onChange={(T) => {
@@ -969,7 +974,7 @@ export function Jk() {
                   ))}
                 </optgroup>
               )}
-            </Ot>
+            </SelectField>
             <details className="rounded-md border border-thread bg-cloth px-3 py-2">
               <summary className="cursor-pointer font-display text-ink">
                 Rules ({c.rules.length})
@@ -988,7 +993,7 @@ export function Jk() {
                   label="One weapon type"
                   value={ae('weapon')}
                   onChange={(T) => Y('weapon', T)}
-                  options={gS.map((T) => [T, nt[T] ?? T])}
+                  options={gS.map((T) => [T, SKILL_LABELS[T] ?? T])}
                 />
                 <Rf
                   label="Tier cap"
@@ -1016,7 +1021,7 @@ export function Jk() {
                 ))}
               </div>
               <div className="mt-3 flex gap-2">
-                <Ce
+                <TextInput
                   aria-label="Preset name"
                   placeholder="Save these rules as…"
                   value={g}
@@ -1059,7 +1064,7 @@ export function Jk() {
               Load a draw code
             </label>
             <div className="flex gap-2">
-              <Ce
+              <TextInput
                 id="draw-code"
                 placeholder="leda.13.3.a.-.k2f9qx"
                 value={d}
@@ -1107,7 +1112,7 @@ function Rf({ label: e, value: t, onChange: a, options: s }) {
   );
 }
 function Comp_bS({ result: e, onLock: t, onReroll: a }) {
-  let { data: s } = I(),
+  let { data: s } = useApp(),
     [i, r] = (0, useState)(false),
     n = async () => {
       try {
@@ -1118,7 +1123,7 @@ function Comp_bS({ result: e, onLock: t, onReroll: a }) {
     <>
       <div className="mb-4 flex flex-wrap items-baseline justify-between gap-3">
         <h2 className="font-display text-3xl text-ink">
-          {e.route ? `${Z[e.route]}'s army` : 'Part III army'}
+          {e.route ? `${ROUTE_NAMES[e.route]}'s army` : 'Part III army'}
         </h2>
         <span className="flex items-center gap-2 text-sm text-ink-soft">
           {e.cards.length}
@@ -1143,7 +1148,7 @@ function Comp_bS({ result: e, onLock: t, onReroll: a }) {
             u = s.classes.find((d) => d.id === l.classId);
           return !c || !u ? null : (
             <li
-              className={H(
+              className={classNames(
                 'flex flex-col rounded-lg border bg-cloth p-3',
                 l.locked ? 'border-madder' : 'border-thread',
               )}
@@ -1152,18 +1157,18 @@ function Comp_bS({ result: e, onLock: t, onReroll: a }) {
               <div className="flex items-start gap-3">
                 <Comp_ze name={c.name} url={c.portrait?.url} size={48} />
                 <div className="min-w-0 flex-1">
-                  <Ae type="character" id={c.id} className="font-medium">
+                  <RecordLink type="character" id={c.id} className="font-medium">
                     {c.name}
-                  </Ae>
+                  </RecordLink>
                   {l.isLord && (
                     <span className="ml-2">
-                      <K tone="weld">Lord</K>
+                      <Badge tone="weld">Lord</Badge>
                     </span>
                   )}
                   <div>
-                    <Ae type="class" id={u.id} className="font-display text-lg">
+                    <RecordLink type="class" id={u.id} className="font-display text-lg">
                       {u.name}
-                    </Ae>
+                    </RecordLink>
                     <span className="ml-2 text-sm text-ink-faint">{u.tier}</span>
                   </div>
                 </div>
@@ -1184,7 +1189,7 @@ function Comp_bS({ result: e, onLock: t, onReroll: a }) {
                   type="button"
                   onClick={() => t(l)}
                   aria-pressed={l.locked}
-                  className={H('underline', l.locked ? 'text-madder' : 'text-ink-soft')}
+                  className={classNames('underline', l.locked ? 'text-madder' : 'text-ink-soft')}
                 >
                   {l.locked ? 'Locked' : 'Lock'}
                 </button>
@@ -1198,13 +1203,13 @@ function Comp_bS({ result: e, onLock: t, onReroll: a }) {
           );
         })}
       </ol>
-      <P title="Next steps">
+      <Section title="Next steps">
         <p className="text-sm text-ink-soft">
           Lock the picks you like and draw again to fill the rest. Each card's class page has the
           full exam path and growth fit; the roster's class planner tracks the skill ranks you still
           need.
         </p>
-      </P>
+      </Section>
     </>
   );
 }

@@ -1,10 +1,10 @@
 import { useMemo } from 'react';
 
-import { K, P } from './ui';
-import { Fs } from '../lib/classFit';
-import { H } from '../lib/format';
-import { Ft } from '../lib/routeState';
-import { I } from '../state/AppProvider';
+import { Badge, Section } from './ui';
+import { isMountedClass } from '../lib/classFit';
+import { classNames } from '../lib/format';
+import { toggleInList } from '../lib/routeState';
+import { useApp } from '../state/AppProvider';
 var U2 = {
   bow: 'bows',
   sword: 'swords',
@@ -127,7 +127,7 @@ function Wk(e, t, a, s = 5) {
   let i = [],
     r = t.filter((u) => e.find((d) => d.id === u)?.slotted);
   r.length > s && i.push(`${r.length} abilities equipped; only ${s} fit.`);
-  let n = a ? Fs(a) : false,
+  let n = a ? isMountedClass(a) : false,
     l = t.map((u) => {
       let d = e.find((o) => o.id === u);
       if (!d)
@@ -201,7 +201,7 @@ function Wk(e, t, a, s = 5) {
   );
 }
 export function Gk({ id: e, unit: t, set: a }) {
-  let { data: s } = I(),
+  let { data: s } = useApp(),
     i = s.characters.find((g) => g.id === e),
     r = s.rules.loadout.abilitySlots ?? 5,
     n = t.classId ? (s.classes.find((g) => g.id === t.classId) ?? null) : null,
@@ -212,7 +212,7 @@ export function Gk({ id: e, unit: t, set: a }) {
     m = l.filter((g) => !g.slotted),
     f = l.filter((g) => g.slotted);
   return (
-    <P title="Ability loadout" aside={`${o} of ${r} slots${n ? ` \xB7 as ${n.name}` : ''}`}>
+    <Section title="Ability loadout" aside={`${o} of ${r} slots${n ? ` \xB7 as ${n.name}` : ''}`}>
       {m.map((g) => (
         <p className="mb-2 text-sm" key={g.id}>
           <span className="font-medium text-ink">{g.name}</span>{' '}
@@ -234,7 +234,7 @@ export function Gk({ id: e, unit: t, set: a }) {
             return (
               <li key={g.id}>
                 <label
-                  className={H(
+                  className={classNames(
                     'flex items-start gap-2 rounded-md border px-3 py-2 text-sm',
                     y
                       ? b?.active === false
@@ -251,7 +251,7 @@ export function Gk({ id: e, unit: t, set: a }) {
                     onChange={(p) =>
                       a((v) => ({
                         ...v,
-                        equipped: Ft(v.equipped, g.id, p.target.checked),
+                        equipped: toggleInList(v.equipped, g.id, p.target.checked),
                       }))
                     }
                     className="mt-1 accent-madder"
@@ -261,7 +261,7 @@ export function Gk({ id: e, unit: t, set: a }) {
                     <span className="text-ink-faint">{g.fromLabel}</span>
                     {g.conditions.map((p, v) => (
                       <span className="ml-1.5" key={v}>
-                        <K tone="woad" title="Read from the ability's wording">
+                        <Badge tone="woad" title="Read from the ability's wording">
                           {p.kind === 'weapon'
                             ? `${p.skill} only`
                             : p.kind === 'mounted'
@@ -273,7 +273,7 @@ export function Gk({ id: e, unit: t, set: a }) {
                                   : p.kind === 'class'
                                     ? p.text
                                     : p.command}
-                        </K>
+                        </Badge>
                       </span>
                     ))}
                     {g.effect && <span className="block text-ink-soft">{g.effect}</span>}
@@ -299,6 +299,6 @@ export function Gk({ id: e, unit: t, set: a }) {
           " equipped; class abilities are free. Passives tagged Infantry, Cavalry, Flying or Armored only work in a class of that type; the tags are the game's own (via Game8)."
         }
       </p>
-    </P>
+    </Section>
   );
 }

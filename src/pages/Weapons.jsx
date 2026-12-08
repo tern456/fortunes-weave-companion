@@ -1,29 +1,29 @@
 import { useMemo, useState } from 'react';
 
 import {
-  Ae,
-  Ce,
-  De,
-  K,
-  P,
-  Pe,
-  Ta,
-  mi as Comp_mi,
-  ve as Comp_ve,
-  ze as Comp_ze,
+  RecordLink,
+  TextInput,
+  SegmentedControl,
+  Badge,
+  Section,
+  Value,
+  DataTable,
+  SourceLinks as Comp_mi,
+  PageHeader as Comp_ve,
+  Portrait as Comp_ze,
 } from '../components/ui';
-import { of, uf } from '../lib/classFit';
-import { $e } from '../lib/format';
-import { Ve, ct } from '../lib/router';
-import { I } from '../state/AppProvider';
+import { SKILL_STAT_WEIGHTS, growthToScore } from '../lib/classFit';
+import { capitalize } from '../lib/format';
+import { updateQuery, useRoute } from '../lib/router';
+import { useApp } from '../state/AppProvider';
 function yS(e, t, a) {
   let s = [],
     i = 0,
-    r = of[t];
+    r = SKILL_STAT_WEIGHTS[t];
   if (e.growths && r) {
     let l = Object.values(r).reduce((u, d) => u + (d ?? 0), 0),
       c = Object.entries(r).reduce((u, [d, o]) => u + (e.growths?.[d] ?? 0) * (o ?? 0), 0) / l;
-    ((i += uf(c + 10)), s.push(`${Math.round(c)}% average growth in what ${t} uses`));
+    ((i += growthToScore(c + 10)), s.push(`${Math.round(c)}% average growth in what ${t} uses`));
   }
   let n = (e.learnset[t] ?? []).length;
   return (
@@ -62,8 +62,8 @@ var _S = {
   other: 'Other',
 };
 function Comp_oy() {
-  let { data: e } = I(),
-    { query: t } = ct(),
+  let { data: e } = useApp(),
+    { query: t } = useRoute(),
     a = t.get('type') ?? 'all',
     s = t.get('rank') ?? 'all',
     i = t.get('w'),
@@ -91,13 +91,13 @@ function Comp_oy() {
         key: 'type',
         label: 'Type',
         value: (o) => o.type,
-        render: (o) => $e(o.type),
+        render: (o) => capitalize(o.type),
       },
       {
         key: 'rank',
         label: 'Rank',
         value: (o) => (o.rank ? u.indexOf(o.rank) : null),
-        render: (o) => <Pe v={o.rank} />,
+        render: (o) => <Value v={o.rank} />,
       },
       {
         key: 'might',
@@ -149,18 +149,18 @@ function Comp_oy() {
         sub={`${e.weapons.length} swords, spears, axes, bows and gauntlets. Click a row for where to get it and who uses it well.`}
       />
       <div className="mb-4 flex flex-wrap items-center gap-3">
-        <Ce
+        <TextInput
           value={r}
           onChange={(o) => n(o.target.value)}
           placeholder="Filter by name or effect"
           aria-label="Filter weapons"
           className="w-60"
         />
-        <De
+        <SegmentedControl
           label="Type"
           value={a}
           onChange={(o) =>
-            Ve({
+            updateQuery({
               type: o === 'all' ? null : o,
             })
           }
@@ -175,11 +175,11 @@ function Comp_oy() {
             })),
           ]}
         />
-        <De
+        <SegmentedControl
           label="Rank"
           value={s}
           onChange={(o) =>
-            Ve({
+            updateQuery({
               rank: o === 'all' ? null : o,
             })
           }
@@ -200,12 +200,12 @@ function Comp_oy() {
         />
       </div>
       <div className={c ? 'grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_340px] gap-6' : ''}>
-        <Ta
+        <DataTable
           rows={l}
           columns={d}
           rowKey={(o) => o.id}
           onRow={(o) =>
-            Ve({
+            updateQuery({
               w: o.id === i ? null : o.id,
             })
           }
@@ -216,7 +216,7 @@ function Comp_oy() {
           <Comp_xS
             w={c}
             onClose={() =>
-              Ve({
+              updateQuery({
                 w: null,
               })
             }
@@ -228,7 +228,7 @@ function Comp_oy() {
 }
 export { Comp_oy as oy };
 function Comp_xS({ w: e, onClose: t }) {
-  let { data: a } = I(),
+  let { data: a } = useApp(),
     s = ly(a.characters, e.type, e.prf);
   return (
     <aside className="sticky top-4 self-start rounded-lg border border-thread bg-cloth p-4">
@@ -244,32 +244,33 @@ function Comp_xS({ w: e, onClose: t }) {
         </button>
       </div>
       <p className="text-sm text-ink-soft">
-        {$e(e.type)}
+        {capitalize(e.type)}
         {', rank '}
         {e.rank ?? 'unknown'}
         {e.price != null ? `, ${e.price} gold` : ''}
         {e.curse ? (
-          <K tone="madder">
+          <Badge tone="madder">
             {'Curse '}
             {e.curse}
-          </K>
+          </Badge>
         ) : null}
       </p>
       {e.notes && <p className="mt-2 text-sm text-ink-faint">{e.notes}</p>}
-      <P title="Where to get it">
+      <Section title="Where to get it">
         {e.obtain.length ? (
           <ul className="space-y-1.5 text-sm">
             {e.obtain.map((i, r) => (
               <li key={r}>
-                <K>{_S[i.type] ?? i.type}</K> <span className="text-ink-soft">{i.where}</span>
+                <Badge>{_S[i.type] ?? i.type}</Badge>{' '}
+                <span className="text-ink-soft">{i.where}</span>
               </li>
             ))}
           </ul>
         ) : (
           <p className="text-sm text-ink-soft">Not recorded yet.</p>
         )}
-      </P>
-      <P title="Who uses it well">
+      </Section>
+      <Section title="Who uses it well">
         <ol className="space-y-1.5">
           {s.map((i) => {
             let r = a.characters.find((n) => n.id === i.characterId);
@@ -280,9 +281,9 @@ function Comp_xS({ w: e, onClose: t }) {
                 key={r.id}
               >
                 <Comp_ze name={r.name} url={r.portrait?.url} size={26} />
-                <Ae type="character" id={r.id}>
+                <RecordLink type="character" id={r.id}>
                   {r.name}
-                </Ae>
+                </RecordLink>
                 <span className="ml-auto truncate text-xs text-ink-faint">
                   {i.reasons.join(', ')}
                 </span>
@@ -293,10 +294,10 @@ function Comp_xS({ w: e, onClose: t }) {
         <p className="mt-2 text-xs text-ink-faint">
           From growths in the stats this weapon type uses, plus personal combat arts in it.
         </p>
-      </P>
-      <P title="Sources">
+      </Section>
+      <Section title="Sources">
         <Comp_mi sources={e.sources} />
-      </P>
+      </Section>
     </aside>
   );
 }

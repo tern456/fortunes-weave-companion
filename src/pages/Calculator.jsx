@@ -1,11 +1,11 @@
 import { useMemo, useState } from 'react';
 
-import { De, K, P, ve as Comp_ve } from '../components/ui';
-import { Mc, mf } from '../lib/combat';
-import { H } from '../lib/format';
-import { ft } from '../lib/labels';
-import { fn } from '../lib/routeState';
-import { I } from '../state/AppProvider';
+import { SegmentedControl, Badge, Section, PageHeader as Comp_ve } from '../components/ui';
+import { forecastCombat, ATTACK_SPEED_MODES } from '../lib/combat';
+import { classNames } from '../lib/format';
+import { STAT_LABELS } from '../lib/labels';
+import { getRosterUnit } from '../lib/routeState';
+import { useApp } from '../state/AppProvider';
 var Bk = ['hp', 'str', 'mag', 'spd', 'dex', 'def', 'res', 'lck', 'bld'];
 var I2 = ['infantry', 'cavalry', 'flying', 'armored', 'beast', 'monster'];
 var Tk = () => ({
@@ -28,7 +28,7 @@ var Tk = () => ({
   types: ['infantry'],
 });
 export function Mk() {
-  let { data: e, profile: t } = I(),
+  let { data: e, profile: t } = useApp(),
     [a, s] = (0, useState)(Tk),
     [i, r] = (0, useState)(() => ({
       ...Tk(),
@@ -72,7 +72,7 @@ export function Mk() {
       unitTypes: y.types,
       terrainAvo: y.terrain,
     }),
-    f = Mc(m(a, 'Attacker'), m(i, 'Defender'), {
+    f = forecastCombat(m(a, 'Attacker'), m(i, 'Defender'), {
       asMode: n,
       distance: Number(c),
     }),
@@ -84,7 +84,7 @@ export function Mk() {
         sub="Pick a unit, a weapon and an enemy to see attack speed, doubling, hit, crit and damage. Doubling, effective damage and ×3 crits are confirmed for Fortune's Weave; damage, hit and crit math is borrowed from Three Houses until someone confirms it."
       />
       <div className="mb-6 flex flex-wrap items-center gap-4 text-sm">
-        <De
+        <SegmentedControl
           label="Distance"
           value={c}
           onChange={u}
@@ -107,9 +107,9 @@ export function Mk() {
             onChange={(y) => l(y.target.value)}
             className="min-w-0 max-w-full rounded-md border border-thread bg-cloth px-2 py-1 text-ink"
           >
-            {Object.keys(mf).map((y) => (
+            {Object.keys(ATTACK_SPEED_MODES).map((y) => (
               <option value={y} key={y}>
-                {mf[y]}
+                {ATTACK_SPEED_MODES[y]}
               </option>
             ))}
           </select>
@@ -122,7 +122,7 @@ export function Mk() {
           set={s}
           arms={d}
           route={t.route}
-          rosterOf={(y) => fn(t, t.route, y)}
+          rosterOf={(y) => getRosterUnit(t, t.route, y)}
         />
         <H2
           f={f}
@@ -137,15 +137,19 @@ export function Mk() {
           set={r}
           arms={d}
           route={t.route}
-          rosterOf={(y) => fn(t, t.route, y)}
+          rosterOf={(y) => getRosterUnit(t, t.route, y)}
         />
       </div>
-      <P title="How it's calculated" aside="Sources in each line">
+      <Section title="How it's calculated" aside="Sources in each line">
         <ul className="space-y-2 text-sm">
           {g.map((y, b) => (
             <li className="rounded-md border border-thread bg-cloth px-3 py-2" key={b}>
               <span className="flex flex-wrap items-baseline gap-2">
-                {y.confirmed ? <K tone="moss">Confirmed</K> : <K tone="warn">Assumed</K>}
+                {y.confirmed ? (
+                  <Badge tone="moss">Confirmed</Badge>
+                ) : (
+                  <Badge tone="warn">Assumed</Badge>
+                )}
                 <span className="font-mono text-[13px] text-ink">{y.formula}</span>
               </span>
               {y.note && <span className="mt-1 block text-ink-soft">{y.note}</span>}
@@ -160,12 +164,12 @@ export function Mk() {
             </li>
           ))}
         </ul>
-      </P>
+      </Section>
     </>
   );
 }
 function Lk({ title: e, s: t, set: a, arms: s, rosterOf: i }) {
-  let { data: r } = I(),
+  let { data: r } = useApp(),
     n = (c) => {
       let u = r.characters.find((h) => h.id === c);
       if (!u)
@@ -271,7 +275,7 @@ function Lk({ title: e, s: t, set: a, arms: s, rosterOf: i }) {
                       types: u ? d.types.filter((o) => o !== c) : [...d.types, c],
                     }))
                   }
-                  className={H(
+                  className={classNames(
                     'rounded-md border px-2 py-0.5 text-xs',
                     u ? 'border-ink bg-ink text-cloth' : 'border-thread text-ink-soft',
                   )}
@@ -286,7 +290,7 @@ function Lk({ title: e, s: t, set: a, arms: s, rosterOf: i }) {
         <div className="grid grid-cols-5 gap-x-2 gap-y-2 pt-1">
           {t.characterId && t.statSource && (
             <p
-              className={H(
+              className={classNames(
                 'col-span-5 text-xs',
                 t.statSource === 'none' ? 'text-weld' : 'text-ink-faint',
               )}
@@ -303,10 +307,10 @@ function Lk({ title: e, s: t, set: a, arms: s, rosterOf: i }) {
               className="flex min-w-0 flex-col items-center gap-0.5 text-xs text-ink-soft"
               key={c}
             >
-              {ft[c]}
+              {STAT_LABELS[c]}
               <input
                 type="number"
-                aria-label={`${e} ${ft[c]}`}
+                aria-label={`${e} ${STAT_LABELS[c]}`}
                 value={t.stats[c]}
                 onChange={(u) =>
                   a((d) => ({
@@ -401,7 +405,7 @@ function H2({ f: e, aName: t, dName: a, hpA: s, hpD: i }) {
           {' this exchange: '}
         </span>
         <span
-          className={H(
+          className={classNames(
             'font-display text-2xl tabular',
             e.killChance >= 90 ? 'text-moss' : e.killChance > 0 ? 'text-weld' : 'text-ink-faint',
           )}
